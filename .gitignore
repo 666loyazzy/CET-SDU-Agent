@@ -1,0 +1,67 @@
+# ---- Secrets (API keys must NEVER be committed) ----
+.env
+.env.*
+!.env.example
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ---- Node / frontend ----
+node_modules/
+dist/
+build/
+.next/
+.vite/
+
+# ---- Runtime data / database ----
+data/
+*.db
+*.sqlite3
+*.db.*
+
+# ---- Temp / editor / OS ----
+.codex-tmp/
+.tmp-*/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+# Local profiles, secrets and working copies
+backups/
+*.db-*
+*.sqlite*
+*.dat
+*.pem
+*.pfx
+*.key
+*.p12
+*.log
+*.bak
+*.tmp
+*.tsbuildinfo
+*.local
+*.zip
+*.rar
+*.7z
+*.pptx
+*.ppt
+/cet-agent/frontend/vocab/
+.uv-cache/
+.npm-cache/
+coverage/
+test-results/
+playwright-report/
+/cet-agent/speech_service/word_assets/generation-errors.json

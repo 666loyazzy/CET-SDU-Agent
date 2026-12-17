@@ -1,0 +1,61 @@
+[project]
+name = "cet-agent"
+version = "2.1.0"
+description = "CET-4/CET-6 AI training agent based on the cet-skill knowledge base"
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "cet-agent contributors" }]
+
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "python-dotenv>=1.0",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "anthropic>=0.39",
+    "av>=14",
+    "openai>=1.54",
+    "httpx>=0.27",
+    "sqlalchemy>=2.0",
+    "greenlet>=3.0",
+    "aiosqlite>=0.20",
+    "sqlite-vec>=0.1.6",
+    "faster-whisper>=1.2.1",
+    "rapidfuzz>=3.14.6",
+    "dashscope>=1.20.0",
+    "python-multipart>=0.0.9",
+    "langgraph>=0.6",
+    "edge-tts>=7.2,<8",
+    "langmem>=0.0.30,<0.1",
+    "langchain-openai>=0.3,<2",
+    "defusedxml>=0.7.1,<1",
+    "pillow>=12,<13",
+    "pypdfium2>=5,<6",
+    "pyobjc-framework-Vision>=11.1,<13; sys_platform == 'darwin'",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "pytest-asyncio>=0.24",
+    "ruff>=0.7",
+]
+
+[tool.uv]
+package = false
+
+[tool.setuptools.packages.find]
+include = ["backend*", "speech_service*"]
+
+[tool.setuptools.package-data]
+backend = ["vocab/*.json"]
+speech_service = ["samples/*.wav", "word_assets/*.json", "word_assets/*.txt", "word_assets/references/*.flac"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

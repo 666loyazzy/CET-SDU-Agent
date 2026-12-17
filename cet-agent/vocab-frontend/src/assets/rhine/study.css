@@ -1,0 +1,339 @@
+/* Rhine Lab · vocabulary, reading, listening and timed papers */
+html[data-rhine] #app :is(.typing, .phrase-practice, .dictation, .library-shell, .reading-shell, .lis-shell, .exam-page, main.coach) {
+  --study-pass: color-mix(in srgb, var(--rl-teal) 15%, var(--rl-panel));
+  --study-fail: color-mix(in srgb, var(--rl-error) 9%, var(--rl-panel));
+  --study-grid: color-mix(in srgb, var(--rl-ink) 4%, transparent);
+  --study-rule: repeating-linear-gradient(90deg, var(--rl-line) 0 1px, transparent 1px 8px);
+  color: var(--rl-ink);
+  background: transparent !important;
+}
+html[data-rhine] #app :is(.reading-page, .lis-workspace) .sky {
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  min-height: 0 !important;
+  color: var(--rl-ink) !important;
+  background: var(--rl-panel) var(--rl-stripe) top left / 100% 3px no-repeat !important;
+  border: 1px solid var(--rl-line);
+  border-radius: 2px !important;
+  box-shadow: none;
+}
+html[data-rhine] #app .sky:is(.sky-reading, .sky-sound) :is(.sky-print,.loose-pages,.radio) { display: none; }
+html[data-rhine] #app .sky-reading { --study-art: url('./rhine-folio.svg'); }
+html[data-rhine] #app .sky-sound { --study-art: url('./rhine-signal.svg'); }
+html[data-rhine] #app .sky:is(.sky-reading, .sky-sound)::after {
+  content: "";
+  position: absolute;
+  inset: 12px 2% 12px 53%;
+  mask: var(--study-art) center / contain no-repeat;
+  background: var(--rl-ink);
+  opacity: .38;
+  pointer-events: none;
+}
+html[data-rhine] #app :is(.reading-page,.lis-workspace) .sky .sky-copy {
+  margin: clamp(20px,2.3vw,32px);
+  max-width: 48%;
+  color: inherit;
+}
+html[data-rhine] #app .reading-page .sky .exam-summary { flex-wrap: wrap; }
+html[data-rhine] #app .reading-page .sky .exam-summary strong { font-family: var(--rl-mono); font-weight: 600; }
+html[data-rhine] #app .reading-page .sky .exam-summary span { color: var(--rl-muted); }
+html[data-rhine] #app :is(.library-title h1,.phrase-header h1,.exam-hero h1,.coach-heading h1,.typing-title span:first-child,.dict-title,.sky-reading h1,.sky-sound h1) {
+  color: var(--rl-ink) !important;
+  font: 800 clamp(23px, 2.5vw, 34px)/1.25 var(--rl-sans) !important;
+  letter-spacing: -.025em;
+}
+html[data-rhine] #app :is(.library-title h1,.phrase-header h1,.exam-hero h1,.coach-heading h1,.typing-title span:first-child,.dict-title,.sky-reading h1,.sky-sound h1)::before {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--rl-link);
+  font: 600 11px/1.3 var(--rl-mono);
+  letter-spacing: .13em;
+}
+html[data-rhine] #app .library-title h1::before { content: "WORD LIBRARY"; }
+html[data-rhine] #app .typing-title span:first-child::before { content: "SPELLING"; }
+html[data-rhine] #app .dict-title::before { content: "DICTATION"; }
+html[data-rhine] #app .phrase-header h1::before { content: "PHRASE PRACTICE"; }
+html[data-rhine] #app .phrase-practice:has(.cloze-question) h1::before { content: "SENTENCE CLOZE"; }
+html[data-rhine] #app .sky-reading h1::before { content: "READING"; }
+html[data-rhine] #app .sky-sound h1::before { content: "LISTENING"; }
+html[data-rhine] #app .coach-heading h1::before { content: "GUIDED READING"; }
+html[data-rhine] #app .exam-hero h1::before { content: "TIMED EXAM"; }
+html[data-rhine] #app .library-title img { display: none; }
+html[data-rhine] #app :is(.mastery-model,.reading-book-model,.listening-headphone-model,.exam-watch) :is(canvas,.model-poster) {
+  filter: grayscale(.9) sepia(.26) brightness(.86);
+}
+html[data-rhine] #app :is(.typing,.dictation,.phrase-practice,.library-page,.reading-page,.lis-workspace,.exam-page,main.coach) :is(
+  .mode-btns,.typing-controls,.progress-track,.key,.key-action,kbd,.word-stage,.hint-tag,.verdict,.answer-row,.phrase-reference,.custom-cloze,
+  .calendar-link,.exam-letter,.vqa-word-list span,.study .card,.coach .feedback,.lis-practice-actions,.lis-history,.lis-detail-empty,
+  .collection-switch,.plan-day,.saved-source-tag,.plan-finished,.level-tag,.word-number,.mastery-check,.mastery-meter,.story-targets span,
+  .level-badge,.topic-selected,.source-icon,.original-tag,.exam-instruction,.paper-card,.word-bank span,.result-row,.matching-evidence,
+  .lis-passage-icon,.lis-answer-progress,.lis-question-no,.lis-option,.lis-panel-bubble,.lis-panel-handle,.lis-mini-tag,.lis-set-count,
+  .lis-source-count,.lis-tag-count,.lis-speaker-badge,.lis-player-badge,.lis-evidence-card,.subtitle-controls,.subtitle-row,
+  .option-row,.phase-chip,.pool-state,.launch-icon,.transition-icon,.instructions,.rule-grid div,.result-grid div,.translation-source,.process i,.paper aside
+) {
+  border-radius: 2px !important;
+  box-shadow: none;
+}
+html[data-rhine] #app :is(
+  .typing .card,.study-companion,.vocabulary-mastery,.vqa,.dictation .card,.phrase-card,.library-page .plan-panel,
+  .library-page .story-builder,.daily-word-row,.library-page .word-card,.day-complete-panel,.reading-page .config-card,
+  .reading-page .topic-section,.reading-page .workspace,.reading-page .real-workspace,.reading-page .result-card,
+  .lis-toolbar,.lis-sidebar,.lis-detail,.lis-player-card,.lis-question,.lis-analysis-panel,.lis-workspace .study,.lis-workspace .coach,
+  .exam-page .launch-card,.exam-page .paper-card,.exam-page .timer-panel,main.coach .paper
+) {
+  color: var(--rl-ink);
+  background: var(--rl-panel) !important;
+  border: 1px solid var(--rl-line);
+  border-radius: 2px !important;
+  box-shadow: none !important;
+}
+html[data-rhine] #app :is(.typing .playground,.phrase-card,.dictation .card,.library-page .plan-panel,.exam-page .launch-card,.exam-page .timer-panel,main.coach .paper) {
+  background-image: var(--rl-stripe) !important;
+  background-position: top left !important;
+  background-repeat: no-repeat !important;
+  background-size: 100% 3px !important;
+}
+html[data-rhine] #app :is(
+  .stat,.dict-title span,.typing-title span + span,.exam-digits,.mastery-count,.practice-caption,.vqa-value,.word-number,
+  .phrase-progress,.library-head .summary strong,.plan-day,.paper-label,.exam-module-number,.timer-preview strong,
+  .lis-question-no,.lis-option-letter,.lis-passage-meta,.lis-set-count,.lis-source-count,.lis-tag-count,
+  .exam-page .timer-value,.module-timer,.soft-timer,main.coach time,main.coach .process i
+) {
+  font-family: var(--rl-mono) !important;
+  font-variant-numeric: tabular-nums;
+}
+html[data-rhine] #app :is(
+  .vocab-tab,.typing .mode-btn,.dictation .mode-btn,.collection-switch button,.day-navigation button,.review-picker button,
+  .reading-page .source-switch button,.exam-module,.reading-page .topic-card,.reading-page .type-card,.lis-passage-item,
+  .lis-set-tab,.lis-source-tab,.lis-chip,.lis-reveal-btn,.exam-page .mode-tabs button,.exam-page .reading-tabs button
+).active,
+html[data-rhine] #app :is(.lis-option.selected,.exam-page .option-row.selected,main.coach .pick.chosen,.daily-word-row.revealed) {
+  background: var(--rl-tint) !important;
+  color: var(--rl-link) !important;
+  border-color: var(--rl-strong-line) !important;
+  box-shadow: inset 3px 0 var(--rl-orange) !important;
+}
+html[data-rhine] #app :is(.vocab-tab,.daily-word-row,.word-card,.lis-passage-item,.lis-option,.topic-card,.exam-module):hover {
+  transform: none !important;
+  border-color: var(--rl-orange) !important;
+}
+html[data-rhine] #app :is(.vqa-primary,.exam-page .primary-btn,.reading-page .coach-link,.reading-page .submit-reading,.lis-submit-btn,.lis-panel-send,.phrase-btn.primary,main.coach .next) {
+  color: var(--rl-bg) !important;
+  background: var(--rl-ink) !important;
+  border-color: var(--rl-ink) !important;
+}
+html[data-rhine] #app :is(.vqa-primary,.exam-page .primary-btn,.reading-page .coach-link,.reading-page .submit-reading,.lis-submit-btn,.lis-panel-send,.phrase-btn.primary,main.coach .next):hover:not(:disabled) {
+  border-color: var(--rl-orange) !important;
+  box-shadow: inset 3px 0 var(--rl-orange) !important;
+}
+
+/* Vocabulary and typing feedback. Keep animationend on burst-ring for cleanup. */
+html[data-rhine] #app .vocab-tabs { background: var(--rl-panel); gap: 0; }
+html[data-rhine] #app .vocab-tab { border-radius: 0; }
+html[data-rhine] #app .typing .typing-title { align-items: baseline; }
+html[data-rhine] #app .typing-title > span + span { align-self: flex-end; padding-bottom: 3px; }
+html[data-rhine] #app :is(.typing,.phrase-practice,.dictation) {
+  --typing-hit: var(--rl-ok);
+  --typing-hit-tint: var(--study-pass);
+  --typing-error: var(--rl-error);
+  --typing-error-tint: var(--study-fail);
+  --typing-light: var(--rl-raised);
+  --typing-halo: transparent;
+  --typing-shadow: transparent;
+  --typing-silver: var(--rl-line);
+  --typing-gold: var(--rl-gold);
+  --dict-blue: var(--rl-link);
+  --phrase-error: var(--rl-error);
+}
+html[data-rhine] #app .typing .word-stage {
+  background: var(--rl-raised);
+  background-image: linear-gradient(var(--study-grid) 1px, transparent 1px),
+    linear-gradient(90deg,var(--study-grid) 1px, transparent 1px);
+  background-size: 24px 24px;
+  border-color: var(--rl-line);
+  box-shadow: none;
+}
+html[data-rhine] #app .typing .word-stage::after {
+  background: var(--study-rule);
+  height: 6px;
+  opacity: 1;
+}
+html[data-rhine] #app .typing .word-stage .char {
+  font-family: var(--rl-sans);
+  font-weight: 700;
+}
+html[data-rhine] #app .typing .word-stage .char.blank-char.current-char {
+  color: var(--rl-link);
+}
+html[data-rhine] #app .typing .word-stage .char.blank-char.current-char::before { background: var(--rl-tint); }
+html[data-rhine] #app .typing .word-stage .char.filled-char { color: var(--rl-ok); }
+html[data-rhine] #app .typing .spelling-wrong .word-stage .char.current-char { color: var(--rl-error); }
+html[data-rhine] #app .typing .spelling-wrong .word-stage .char.current-char::before { background: var(--study-fail); }
+html[data-rhine] #app .typing .word-listen { color: var(--rl-link); }
+html[data-rhine] #app .typing .key {
+  font-family: var(--rl-mono);
+  background: var(--rl-raised);
+  border-bottom: 2px solid var(--rl-strong-line);
+}
+html[data-rhine] #app .typing .key:active { transform: translateY(1px); }
+html[data-rhine] #app :is(.typing .stage-sweep,.typing .stage-ripple,.phrase-glow,.typing-burst .burst-core,.typing-burst .burst-streak,.typing-burst .burst-spark) { display: none; }
+html[data-rhine] #app .typing-burst { --burst-glow: transparent; color: var(--rl-teal); opacity: .55; }
+html[data-rhine] #app .typing-burst--wrong { color: var(--rl-error); }
+html[data-rhine] #app .typing-burst--complete { color: var(--rl-gold); }
+html[data-rhine] #app .phrase-card :is(.word-correct,.status-correct) { color: var(--rl-ok); }
+html[data-rhine] #app :is(.phrase-card.phrase-complete,.typing .spelling-complete .word-stage) { border-color: var(--rl-teal); }
+html[data-rhine] #app .typing .spelling-wrong .word-stage { border-color: var(--rl-error); }
+html[data-rhine] #app .dictation .answer-row:focus-within { box-shadow: none; border-color: var(--rl-orange); }
+html[data-rhine] #app .library-head .summary {
+  background: var(--rl-ink);
+  color: var(--rl-bg);
+  border-radius: 2px;
+}
+html[data-rhine] #app .library-head .summary :is(strong,span) { color: inherit; }
+html[data-rhine] #app .daily-word-list { gap: 5px; }
+html[data-rhine] #app .daily-word-row.saved-study-row { border-left: 3px solid var(--rl-gold); }
+html[data-rhine] #app .daily-word-row.marked { background: var(--study-pass) !important; box-shadow: inset 3px 0 var(--rl-teal) !important; }
+html[data-rhine] #app .plan-day.current { background: var(--rl-ink); color: var(--rl-bg); }
+html[data-rhine] #app .plan-day-legend i.current { background: var(--rl-ink); }
+html[data-rhine] #app :is(.plan-day.completed,.plan-day-legend i.completed) { color: var(--rl-ok); background: var(--study-pass); border-color: var(--rl-teal); }
+html[data-rhine] #app .vqa :is(.vqa-symbol,.vqa-symbol span,.vqa-value strong,.vqa-synced,.vqa-steps .active,.vqa-quiet,.vqa-unknown) { color: var(--rl-link) !important; }
+html[data-rhine] #app .vqa .vqa-steps li span { border-radius: 2px; border-color: var(--rl-line); box-shadow: none; }
+html[data-rhine] #app .vqa :is(.vqa-steps .done,.vqa-memory label>span) { color: var(--rl-ok); }
+html[data-rhine] #app .vqa .vqa-memory input { accent-color: var(--rl-link); }
+html[data-rhine] #app .vqa .vqa-options button > span { color: var(--rl-muted); font-family: var(--rl-mono); }
+html[data-rhine] #app .vqa .vqa-value strong { font-family: var(--rl-mono); }
+html[data-rhine] #app :is(.vqa-error,.subtitle-error,.lis-workspace .coach .error,.lis-delete-btn:hover) { color: var(--rl-error); }
+html[data-rhine] #app .vqa .vqa-steps .active span { color: var(--rl-bg); background: var(--rl-ink); }
+html[data-rhine] #app .vqa :is(.vqa-steps .done span,.vqa-word-list span,.vqa-memory) { background: var(--rl-raised); color: var(--rl-text); }
+html[data-rhine] #app .vqa .vqa-options button { background: var(--rl-raised); color: var(--rl-ink); }
+html[data-rhine] #app .vqa .vqa-options button:hover:enabled { background: var(--rl-tint); border-color: var(--rl-orange); }
+html[data-rhine] #app .vqa :is(.vqa-progress,.vqa-range) { background: var(--rl-line); border-radius: 0; }
+html[data-rhine] #app .vqa :is(.vqa-progress > span,.vqa-range > i) { background: var(--rl-link); }
+html[data-rhine] #app .vqa .vqa-range > span { background: var(--rl-teal); }
+
+/* Reading lookup is teleported to body. */
+html[data-rhine] :is(.word-dialog-backdrop,#app .definition-backdrop) {
+  background: rgb(19 25 23 / 53%);
+  backdrop-filter: none;
+}
+html[data-rhine] :is(.word-dialog-backdrop .word-dialog,#app .definition-backdrop [role="dialog"]) {
+  color: var(--rl-ink);
+  background: var(--rl-panel) var(--rl-stripe) top left / 100% 3px no-repeat !important;
+  border: 1px solid var(--rl-strong-line);
+  border-radius: 2px !important;
+  box-shadow: none !important;
+}
+html[data-rhine] .word-dialog-backdrop .word-dialog :is(button,input,.lookup-detail,.lookup-result) { border-radius: 2px; }
+html[data-rhine] #app .reading-page {
+  --reader-shadow: none;
+  --reader-edge: var(--rl-line);
+  --reader-paper: var(--rl-panel);
+}
+html[data-rhine] #app .reading-page :is(.real-passage,.real-paragraph p) {
+  font-size: var(--reader-size);
+  line-height: var(--reader-leading);
+}
+html[data-rhine] #app .reading-page .real-paragraph.focused-evidence-paragraph {
+  background: var(--rl-tint);
+  box-shadow: inset 3px 0 var(--rl-orange);
+}
+html[data-rhine] #app main.coach {
+  --coach-mark: color-mix(in srgb, var(--rl-gold) 39%, var(--rl-panel));
+  --coach-focus: color-mix(in srgb, var(--rl-gold) 26%, var(--rl-panel));
+  --coach-proof: var(--study-pass);
+  --coach-decoy: var(--study-fail);
+  --coach-alert: var(--rl-error);
+}
+html[data-rhine] #app main.coach .reader { scrollbar-color: var(--rl-strong-line) transparent; }
+html[data-rhine] #app main.coach .paper :is(aside,aside .actions) { background: var(--rl-raised); }
+html[data-rhine] #app main.coach .process .active i { background: var(--rl-ink); color: var(--rl-bg); }
+html[data-rhine] #app main.coach .process .done i { background: var(--study-pass); color: var(--rl-ok); border-color: var(--rl-teal); }
+
+/* Listening, transcript and answers */
+html[data-rhine] #app .lis-workspace :is(.lis-panel-handle,.lis-panel-bubble,.lis-panel-input-bar,.bilingual .subtitle-row,.subtitle-controls) {
+  background: var(--rl-raised);
+  color: var(--rl-ink);
+  border-color: var(--rl-line);
+  box-shadow: none;
+}
+html[data-rhine] #app .lis-workspace :is(.lis-panel-bubble-user,.lis-evidence-card,.study .transcript-sentence.selected,.study .transcript-sentence:hover,.coach .choices .selected) {
+  background: var(--rl-tint);
+  color: var(--rl-ink);
+  border-color: var(--rl-orange);
+}
+html[data-rhine] .gen-form .gen-chip { border-radius: 2px; }
+html[data-rhine] .gen-form .gen-chip.active { color: var(--rl-link); background: var(--rl-tint); border-color: var(--rl-orange); box-shadow: inset 3px 0 var(--rl-orange); }
+html[data-rhine] #app .lis-workspace :is(.lis-evidence-heading,.lis-speaker-M,.speaker,.subtitle-playing,.subtitle-translation.playing) { color: var(--rl-link); }
+html[data-rhine] #app .lis-workspace .lis-speaker-W { color: var(--rl-ok); }
+html[data-rhine] #app .lis-workspace .subtitle-translation:not(.playing) { color: var(--rl-muted); }
+html[data-rhine] #app .lis-workspace :is(.subtitle-controls,.subtitle-heading) button[aria-pressed=true] { color: var(--rl-bg); background: var(--rl-ink); }
+html[data-rhine] #app .lis-workspace .transcript-sentence.playing { color: var(--rl-link); background: var(--rl-tint); box-shadow: inset 0 -2px var(--rl-orange); }
+html[data-rhine] #app .lis-workspace :is(.transcript-sentence.evidence,.lis-evidence-hi) { background: color-mix(in srgb,var(--rl-gold) 21%,var(--rl-panel)); color: var(--rl-ink); }
+html[data-rhine] #app .lis-workspace .lis-option:is(.sel-right,.reveal-right,.correct),
+html[data-rhine] #app :is(.dictation .verdict.ok,.typing .key.key-hit) {
+  background: var(--study-pass) !important;
+  color: var(--rl-ok) !important;
+  border-color: var(--rl-ok) !important;
+  box-shadow: inset 3px 0 var(--rl-teal) !important;
+}
+html[data-rhine] #app .lis-workspace .lis-option.sel-wrong,
+html[data-rhine] #app :is(.dictation .verdict.bad,.typing .key.key-wrong,.story-error,.add-word-error) {
+  background: var(--study-fail) !important;
+  color: var(--rl-error) !important;
+  border-color: var(--rl-error) !important;
+  box-shadow: inset 3px 0 var(--rl-error) !important;
+}
+html[data-rhine] #app .lis-workspace .lis-option:is(.sel-right,.sel-wrong,.correct,.reveal-right) :is(.lis-option-letter,.lis-option-selected) { color: inherit; }
+html[data-rhine] #app .exam-page .timer-value { color: var(--rl-ink); letter-spacing: -.035em; }
+html[data-rhine] #app .exam-page .phase-chip { color: var(--rl-link); background: var(--rl-tint); }
+html[data-rhine] #app .exam-page :is(.soft-timer.expired,.save-state.error,.playback-error) { color: var(--rl-error); }
+html[data-rhine] #app .exam-page .rule-grid > div,
+html[data-rhine] #app .exam-page .result-grid > div { border-top: 2px solid var(--rl-strong-line); }
+@media (max-width: 700px) {
+  html[data-rhine] #app :is(.reading-page,.lis-workspace) .sky .sky-copy { margin: 18px 16px; max-width: calc(100% - 32px); }
+  html[data-rhine] #app .sky:is(.sky-reading,.sky-sound)::after { opacity: .18; left: 54%; }
+  html[data-rhine] #app .vocab-tabs { padding-inline: 6px; }
+  html[data-rhine] #app .vocab-tab { padding-inline: 10px; }
+}
+@media(max-width:475px) {
+  html[data-rhine] #app .vocab-tabs { display:grid; grid-template-columns:repeat(3,1fr); padding:0; }
+  html[data-rhine] #app .vocab-tab { text-align:center; font-size:13px; padding:9px 4px; }
+  html[data-rhine] #app .vocab-tab:nth-child(n+4) {border-top:1px solid var(--rl-line);}
+}
+
+/* Compact controls retain their own drawing area inside a framed parent. */
+html[data-rhine] #app .dictation .answer-row {
+  padding-inline-start:16px;
+  border-radius:2px;
+  box-shadow:none;
+  background:var(--rl-raised);
+}
+html[data-rhine] #app .dictation .answer-row:focus-within {
+  box-shadow:inset 3px 0 var(--rl-orange);
+  border-color:var(--rl-link);
+}
+html[data-rhine] #app .dictation .answer-writing input {
+  outline:none !important;
+  background:none;
+  color:var(--rl-ink);
+  font-family:inherit;
+}
+html[data-rhine] #app :is(.study-companion .exam-letter,.progress-page .letter-link,.sky-reading .coach-link) {
+  border-radius:2px;
+  color:var(--rl-panel);
+  background:var(--rl-ink);
+  padding:9px 14px;
+  border:1px solid var(--rl-ink);
+  box-shadow:none;
+}
+html[data-rhine] #app :is(.study-companion .exam-letter,.progress-page .letter-link,.sky-reading .coach-link):hover {
+  border-color:var(--rl-orange);
+  color:var(--rl-panel);
+  background:var(--rl-link);
+}
+html[data-rhine] #app .study-companion .line-heading button {margin-inline-end:0;}
+html[data-rhine] #app .vqa-symbol {padding-inline-end:9px;font-style:normal;}
+html[data-rhine] #app .vqa-symbol>span {right:0;}
+html[data-rhine] #app main.coach :is(h3,.question,.passage) {font-family:var(--rl-sans);}
+html[data-rhine] #app .study-companion .exam-digits strong {font-family:var(--rl-mono); font-variant-numeric:tabular-nums;}

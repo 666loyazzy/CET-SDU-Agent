@@ -1,0 +1,1679 @@
+[
+  {
+    "id": "bili-liu-paraphrase",
+    "title": "生词卡住时，换个说法",
+    "category": "翻译",
+    "summary": "把不会拼的抽象词拆成能写对的动作，再用回译检查原意。",
+    "steps": [
+      "选一句中译英，先让我标出卡住的词和必须保留的信息。",
+      "让我用日常中文说清谁做了什么，再用熟悉的动词和名词写一版英文。",
+      "把我的译文译回中文，逐项核对对象、程度、条件和时间。只改影响意思的地方。",
+      "换一个校园情境，保留同一表达方式，让我独立重写。"
+    ],
+    "source": "https://www.bilibili.com/video/BV13XEE6sE9v/",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "刘晓艳",
+      "account": "英语老师晓艳",
+      "video": "【四级急救抢分】四级写作、翻译得分技巧｜单词不会写怎么办？",
+      "part": "",
+      "seconds": 2972,
+      "views": 1436183,
+      "date": "2026-12-14",
+      "basis": "公开课题与配套课程目录 · 生词化简",
+      "minutes": 3
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "碰到“行动不便”这类一时想不起英文的说法，试着说清这个人做什么有困难。",
+      "limit": "遇到“至少”“仅限”或具体期限，改写后要把边界译回来，不能只留下大意。",
+      "example": "中译英：周末，社区食堂为行动不便的老人送餐上门。想不起 mobility，怎么写？",
+      "moves": [
+        "“行动不便”就是“走动有困难”。用 have trouble getting around 就能说清这个困难。",
+        "谁有困难？是老人。把这层意思接在 older people 后面，得到 older people who have trouble getting around。",
+        "补回时间和送达地点：On weekends, the community kitchen delivers meals to the homes of older people who have trouble getting around. 回译能找回“周末”和“上门”。"
+      ],
+      "tasks": [
+        {
+          "prompt": "“充分利用图书馆资源”里，想不起 utilize。哪种改写更准确？",
+          "options": [
+            "use the library more often",
+            "make full use of library resources",
+            "buy more books for the library"
+          ],
+          "answer": 1,
+          "why": "make full use of 保留了“充分”和“利用”。频率更高不等于利用得充分。",
+          "hints": [
+            "more often 回答“多久去一次”。即使天天去，也可能只用了自习室。",
+            "",
+            "核对 buy 的动作和 for the library 的受益者，原句提到添置图书了吗？"
+          ]
+        },
+        {
+          "prompt": "“小店给自带杯子的顾客打折。”译成 The shop offers a discount to ___。哪种写法保留了“自带”？",
+          "options": [
+            "customers who bring their own cups",
+            "customers who use cups in the shop",
+            "customers who buy their own cups"
+          ],
+          "answer": 0,
+          "hints": [
+            "",
+            "店里提供的杯子也能在店里用，谁把杯子带来的？",
+            "buy 只说购买，买完放在家里也符合这句话。"
+          ],
+          "why": "bring 交代“带来”，their own 交代“自己的”。两个词组一起用，才说清享受折扣的条件。"
+        },
+        {
+          "prompt": "“若演出因雨取消，观众可在七天内申请退款。”哪句准确说明了七天内可以做的事？",
+          "options": [
+            "If rain cancels the show, the audience will get a refund within seven days.",
+            "If the show is cancelled due to rain, ticket holders can ask for a refund after seven days.",
+            "If the show is cancelled due to rain, ticket holders can ask for a refund within seven days."
+          ],
+          "answer": 2,
+          "hints": [
+            "will get 承诺钱会到账，原文承诺了处理结果吗？",
+            "想象演出昨天取消，按 after seven days 的说法，今天能申请吗？",
+            ""
+          ],
+          "why": "申请退款可以拆成 ask for a refund。can 保留申请权，within seven days 限定申请时间，退款何时到账仍未知。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-liang-rephrase",
+    "title": "同义改写的边界",
+    "category": "阅读",
+    "summary": "从原文和选项各圈一处表达，核对对象、方向和程度。",
+    "steps": [
+      "请我把题干改写成一句简短陈述，标出比较对象和数量词。",
+      "要求我在原句和选项之间配对两组同义表达，并说出它们各自修饰的对象。",
+      "保留相同名词，替换一个限定词作为干扰项，让我指出意思在哪一处变了。",
+      "最后给一组新选项，只凭原句可支持的信息作答。"
+    ],
+    "source": "https://www.bilibili.com/video/BV19rVf6xEYS/",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "梁伟",
+      "account": "梁伟考研英语",
+      "video": "六级阅读重点同义改写（梁伟老师）",
+      "part": "",
+      "seconds": 85,
+      "views": 88925,
+      "date": "2026-12-14",
+      "basis": "公开视频题名 · 六级阅读同义改写",
+      "minutes": 3
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "选项换了说法却保留了原文名词时，尤其要对照谁跟谁比、比的是什么、相差多少。",
+      "limit": "原文只给比例时，缺少各组总人数就不能比较人数，先问每个百分比是在哪一群人里算的。",
+      "example": "First-year students were twice as likely as seniors to cycle to campus.\n能否改写成 Twice as many first-year students as seniors cycled to campus？",
+      "moves": [
+        "twice as likely 比较骑车上学的可能性。两组分别是一年级和毕业班学生，比较的量是各组骑车者所占的比例。",
+        "试一组数：一年级 100 人中有 40 人骑车，毕业班 300 人中有 60 人骑车。40% 确实是 20% 的两倍。",
+        "但 40 人比 60 人还少，twice as many 不能成立。可改成 The proportion of first-year students who cycled to campus was twice that of seniors."
+      ],
+      "tasks": [
+        {
+          "prompt": "原文 The scheme reduced delays slightly. 选出同义表述。",
+          "options": [
+            "The plan put an end to delays.",
+            "The plan took longer than expected.",
+            "The plan cut delays a little."
+          ],
+          "answer": 2,
+          "why": "reduced 对应 cut，slightly 对应 a little。彻底消除延误超出了原文。",
+          "hints": [
+            "把 put an end to 换成“此后再无延误”，再看 slightly 能否支持这么强的结论。",
+            "took longer 在说方案耗时，找找原句有没有给出预计工期。",
+            ""
+          ]
+        },
+        {
+          "prompt": "Cinemas cut afternoon ticket prices by nearly a third. 哪个选项保留了降幅？",
+          "options": [
+            "Afternoon tickets now cost nearly a third of their old price.",
+            "Afternoon tickets now cost almost a third less than before.",
+            "Nearly a third of cinemas lowered their afternoon prices."
+          ],
+          "answer": 1,
+          "hints": [
+            "若原价是 30 元，a third of the old price 说的是现价还是降价金额？",
+            "",
+            "a third 在原文中紧跟 by，数的是影院家数吗？"
+          ],
+          "why": "cut by 说减少的部分。原价 30 元，降了接近 10 元，现价约 20 元。a third less 保留了这层关系。"
+        },
+        {
+          "prompt": "Fewer than half the cafés that tried reusable cups kept using them. Every café that kept them charged a deposit.\n哪项一定成立？",
+          "options": [
+            "Most cafés in the trial stopped using the cups.",
+            "Most cafés that charged a deposit stopped using the cups.",
+            "Every café that charged a deposit kept using the cups."
+          ],
+          "answer": 0,
+          "hints": [
+            "",
+            "把范围缩到收押金的店后，还知道这个小组一共有多少家吗？",
+            "试着画箭头，原文从“继续使用”推到“收押金”，能直接倒过来吗？"
+          ],
+          "why": "试用过的店中，继续用的不到一半，停用的就超过一半。第二句只保证继续用的店都收押金，没说收押金的店后来怎样。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-laowai-match",
+    "title": "段落匹配 · 抓住独特线索",
+    "category": "阅读",
+    "summary": "从红绿灯真题切入，先划能区分段落的词，再验证原文里的改写。",
+    "steps": [
+      "展示题干和完整文章，让我先圈少见的名词和一个关系词，再标出可能的段落。",
+      "等我指出候选区域，再提示哪个关键词在全文反复出现、定位价值低。",
+      "只读我圈的证据句。主语或指代不清时，补读相邻一句。",
+      "把题干和原文的改写并排，核对人物、动作与判断方向。让我解释为什么舍弃另一段。"
+    ],
+    "source": "https://www.bilibili.com/video/BV1cLEh6uELa/",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "教过老外的英文老师",
+      "account": "教过老外的英文老师",
+      "video": "最难匹配题？红绿灯篇 不翻译 极速选（六级25.12.3）",
+      "part": "",
+      "seconds": 1635,
+      "views": 27125,
+      "date": "2026-12-14",
+      "basis": "公开课题与站内同篇真题 · 2025 年 12 月六级第三套",
+      "minutes": 5
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "好几段都在谈同一事物时，先找题干中少见的来源或人物，再看它与主题之间是什么关系。",
+      "limit": "命中关键词的句子以 it、they 开头时，先回读上一句找指代对象，再决定段号。",
+      "example": "2025 年 12 月六级第三套第 44 题节选：The signal system on the railroad served as the basis for the first traffic light.\nB 段线索：It had been adapted from the railroad signal system…",
+      "moves": [
+        "题干里的 traffic light 是全文主题。缩小到 railroad，B 段既讲铁路信号，也讲铁路灯的颜色，先保留这一段。",
+        "回读 B 段首句，It 指第一盏交通信号灯。adapted from 后面放的是被借鉴的铁路信号系统。",
+        "把两句都画成“铁路信号 → 道路信号灯”。这与 served as the basis for 的方向一致，所以第 44 题选 B，灯的颜色不能单独证明借鉴关系。"
+      ],
+      "tasks": [
+        {
+          "prompt": "题干问铁路信号对早期路口信号灯的影响，全文反复出现 traffic lights。先找什么？",
+          "options": [
+            "railway signals 和 inspired",
+            "traffic 和 lights",
+            "road 和 cars"
+          ],
+          "answer": 0,
+          "why": "railway signals 限定来源，inspired 指向影响关系。定位后还需确认谁影响了谁。",
+          "hints": [
+            "",
+            "把这两个词放进“交通灯能缓解拥堵”里也成立。它们能区分起源段和用途段吗？",
+            "road 和 cars 能说明灯用在哪里，但能说明设计从哪儿来吗？"
+          ]
+        },
+        {
+          "prompt": "题干：A greenhouse inspired the design of the library roof.\n哪句能直接证明这种借鉴关系？",
+          "options": [
+            "The library roof and the greenhouse both use glass.",
+            "The greenhouse roof was modelled on the one at the library.",
+            "The library architects borrowed the roof design from a greenhouse."
+          ],
+          "answer": 2,
+          "hints": [
+            "两处都用了玻璃，可以推出谁参考了谁吗？",
+            "was modelled on 前面是哪座建筑的屋顶？",
+            ""
+          ],
+          "why": "borrowed … from 把设计来源放在 from 后面。温室提供设计，图书馆采用设计，方向与题干一致。"
+        },
+        {
+          "prompt": "题干：Complaints from local residents led to a change in the ferry schedule.\n哪一段同时交代了起因和结果？",
+          "options": [
+            "A. The last ferry began leaving earlier. Residents complained about the change.",
+            "B. Islanders objected to the engine noise at dawn. In response, the operator moved the first sailing to eight.",
+            "C. Residents asked for a later ferry. The operator added seats to the existing boats."
+          ],
+          "answer": 1,
+          "hints": [
+            "about the change 指向上一句，投诉发生在改时间之前还是之后？",
+            "",
+            "多加座位改变了载客量，再找找开船时间有没有变。"
+          ],
+          "why": "Islanders 对应当地居民，objected 表示提出异议。In response 把异议和下一句连起来，moved the first sailing to eight 证实班次时间真的改了。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-kaoya-context",
+    "title": "熟词听错了哪个意思",
+    "category": "听力",
+    "summary": "精听时把熟词和前后搭配连起来，复听验证整句意思。",
+    "steps": [
+      "请我从刚听过的片段里挑一句听清单词却没听懂的话，先复述大意。",
+      "对照我提供的字幕，在误解的熟词左右各取两三个词，让我判断整组搭配的意思。",
+      "给同一个词换一个搭配，请我分辨两处词义，再回到原音核对。",
+      "让我收起字幕复听，只记录能决定选项的短语。"
+    ],
+    "source": "https://www.bilibili.com/video/BV1vmLp6YEvM/",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "烤鸭TV",
+      "account": "烤鸭TV",
+      "video": "【四六级听力】每个词都认识，题却做错了？",
+      "part": "",
+      "seconds": 70,
+      "views": 25721,
+      "date": "2026-12-14",
+      "basis": "视频简介 · 精听复盘时的一词多义与搭配",
+      "minutes": 3
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "听清了每个词却说不出整句意思时，把重复出现的熟词和它后面的人、物或介词一起听。",
+      "limit": "听到半句还分不清意思时，别急着选，等后一句的数字、转折或实际动作来验证。",
+      "example": "You can charge your phone here. We won’t charge you for it.\n两次 charge 各表示什么？",
+      "moves": [
+        "第一次听到 charge your phone，后面接设备，动作是给手机充电。",
+        "第二次听到 charge you for it，you 是付费的人，for 后的 it 指前面的充电服务，这次说的是收费。",
+        "复听时专门听 won’t。否定的是收费，合起来就是“可以在这里免费给手机充电”。"
+      ],
+      "tasks": [
+        {
+          "prompt": "这里的 ran out 表示什么？",
+          "options": [
+            "电池掉了出来",
+            "电量耗尽",
+            "旅程结束"
+          ],
+          "answer": 1,
+          "why": "主语是电池，run out 在这里表示电量用完。连同主语理解搭配可以排除字面误读。",
+          "hints": [
+            "试着把主语和 ran out 连起来读，句子里有位置变化或掉落的线索吗？",
+            "",
+            "during the trip 交代事情发生的时段，先找出谁是 ran out 的主语。"
+          ],
+          "audio": "The battery ran out during the trip."
+        },
+        {
+          "audio": "Your museum pass covers the main exhibition. There is a separate charge for the boat tour.",
+          "prompt": "游客已买通票。哪组词最能说明游船项目还要另付费？",
+          "options": [
+            "your museum pass",
+            "covers the main exhibition",
+            "a separate charge for the boat tour"
+          ],
+          "answer": 2,
+          "hints": [
+            "pass 只说手里有什么票，能听出哪些项目另收费吗？",
+            "留心 covers 后面接的是主展览还是游船。",
+            ""
+          ],
+          "why": "这里 charge 是费用，separate 表示另算，for 后面才是收费项目。第一句只能证实通票包含主展览。"
+        },
+        {
+          "audio": "I thought I would have to pay Ben to cover my Friday shift. It turns out he is happy to swap. I will work his Sunday shift instead.",
+          "prompt": "说话人和 Ben 最终怎样安排值班？",
+          "options": [
+            "Ben 在周五替班，说话人在周日替 Ben 值班。",
+            "说话人付钱请 Ben 代班，自己周日休息。",
+            "说话人周五照常值班，Ben 周日再来替班。"
+          ],
+          "answer": 0,
+          "hints": [
+            "",
+            "I thought 说的是原先的打算，再听 turns out 后实际谈妥了什么。",
+            "最后一句里的 I 和 his 分别指谁？到底是谁周日到岗？"
+          ],
+          "why": "cover my Friday shift 表示替我值周五的班。swap 和最后一句说明两人换班，周日由说话人替 Ben 上班。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-liu-bank",
+    "title": "选词填空 · 先看空位",
+    "category": "阅读",
+    "summary": "先从空格左右判断词性，再看搭配和语义，留下能解释的答案。",
+    "steps": [
+      "给我带词库的一段短文，先让我只看空格左右，判断需要哪种词性。",
+      "请我把词库按可能的词性分组，兼类词可以放两处。",
+      "让我逐空试填，指出形态、搭配或文意中的决定性证据。",
+      "读完整段，复核主谓一致、代词指向和上下句关系。"
+    ],
+    "source": "https://www.bilibili.com/video/BV1gBUVByExd/?p=4",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "刘晓艳",
+      "account": "英语老师晓艳",
+      "video": "【英语四级】仔细阅读、长篇阅读、选词填空做题方法讲解",
+      "part": "选词填空方法讲解",
+      "seconds": 1479,
+      "views": 3172669,
+      "date": "2026-12-14",
+      "basis": "合集第 4 讲 · 选词填空",
+      "minutes": 5
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "词库里几个词长得很像时，先看空格前的助动词和后面的宾语，判断要填哪种形式。",
+      "limit": "两个词放进去都合语法时，回读前后句，用变化方向或因果关系排除一个。",
+      "example": "词库：steady / steadily / steadied\nAfter the new bus route opened, passenger numbers rose ___ for six months.",
+      "moves": [
+        "主语是 passenger numbers，rose 已经表示“上升”，句子不缺谓语。",
+        "for six months 说明持续多久，空格要补的是“怎样上升”。steady 可修饰名词，steadied 又是动词形式。",
+        "填 steadily，读成 rose steadily，意思是“稳步上升”。换成名词结构才用 a steady rise。"
+      ],
+      "tasks": [
+        {
+          "prompt": "The new policy has significantly ___ waste. 应选哪个词？",
+          "options": [
+            "reduction",
+            "reduced",
+            "reducing"
+          ],
+          "answer": 1,
+          "why": "has 和过去分词构成现在完成时。significantly 修饰 reduced，waste 是它的宾语。",
+          "hints": [
+            "把 reduction 放回去读，名词前的 significantly 能直接修饰它吗？",
+            "",
+            "若想写“持续减少”，检查 has 和 reducing 之间是否还缺一个助动词。"
+          ]
+        },
+        {
+          "prompt": "The radio host gave a clear ___ of the new voting rules.\n空格左右哪组词能直接帮你判断词性？",
+          "options": [
+            "a clear ___ of",
+            "radio host gave",
+            "new voting rules"
+          ],
+          "answer": 0,
+          "hints": [
+            "",
+            "gave 能提示后面需要宾语，但宾语中的空格一定是名词吗？",
+            "rules 离空格很近，先看它和空格之间隔着哪个介词。"
+          ],
+          "why": "a 后面的 clear 修饰单数可数名词，of 再引出具体内容。填 explanation 就得到“对新投票规则的清楚说明”。"
+        },
+        {
+          "prompt": "The number of nesting pairs of gulls on the island has ___ since 2020. Back then, scientists counted 48 pairs. This year they found just 19.\n哪一项同时符合语法和记录？",
+          "options": [
+            "risen",
+            "falling",
+            "fallen"
+          ],
+          "answer": 2,
+          "hints": [
+            "把 48 和 19 按时间先后排好，再看这个词表示哪个方向。",
+            "has 后直接接 falling 能组成完整的谓语吗？",
+            ""
+          ],
+          "why": "主语中心词是 number，所以用 has。risen 和 fallen 都是过去分词，单看空位还不能定。筑巢的海鸥从 48 对减少到 19 对，故选 fallen。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-liang-locate",
+    "title": "定位之后读懂一句话",
+    "category": "阅读",
+    "summary": "定位句里有转折或让步，先分清哪一部分直接回答题干。",
+    "steps": [
+      "让我在题干中指出要找的对象和所问关系，随后选出一条定位句。",
+      "让我把定位句拆成主句和附加信息，标明转折、让步及否定。",
+      "要求用自己的话复述主句，指代不明再向前补读一句。",
+      "让我比较两项答案，指出干扰项偷换了哪一层意思。"
+    ],
+    "source": "https://www.bilibili.com/video/BV1qX9LB6EvL/",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "梁伟",
+      "account": "梁伟考研英语",
+      "video": "四级仔细阅读技巧进阶版【如何理解定位句-四大技巧】",
+      "part": "",
+      "seconds": 1097,
+      "views": 530041,
+      "date": "2026-12-14",
+      "basis": "公开视频题名 · 定位句理解",
+      "minutes": 5
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "定位句里有 although、yet 或 but，前后又各说了一项变化时，先把题干问的对象圈起来。",
+      "limit": "如果题干专问作者承认的好处，答案可能就在让步从句里，别一见 although 就把前半句删掉。",
+      "example": "Although online booking cut the time patients spent checking in, it did little to shorten the wait for a doctor.\n网上预约对病人等候看诊的时间有何影响？",
+      "moves": [
+        "把 checking in 译成“报到”，把 the wait for a doctor 译成“等候看诊”。题干只问后者。",
+        "it 指网上预约。did little to shorten 里的 little 限制了缩短的幅度，说明帮助很小。",
+        "可以答 Patients still waited nearly as long to see a doctor. 若选“等候时间大幅缩短”，就把报到环节的成效算到了看诊上。"
+      ],
+      "tasks": [
+        {
+          "prompt": "Although costs rose, demand remained stable. 问需求怎样变化，哪一项切题？",
+          "options": [
+            "Costs increased.",
+            "Demand grew rapidly.",
+            "Demand did not change much."
+          ],
+          "answer": 2,
+          "why": "题干问需求，主句说需求保持稳定。成本上升属实，但只交代了背景。",
+          "hints": [
+            "把 costs 和 demand 分别译出来，题干追问的是哪一个量？",
+            "除了核对变化方向，也给 rapidly 找一个表示幅度的原文依据。",
+            ""
+          ]
+        },
+        {
+          "prompt": "Although the new lamps made street signs easier to read, they did little to reduce accidents at night.\n问研究者承认新灯有哪项好处，哪段文字能直接作证？",
+          "options": [
+            "made street signs easier to read",
+            "did little to reduce accidents",
+            "accidents at night"
+          ],
+          "answer": 0,
+          "hints": [
+            "",
+            "把 little 带进译文，看看这部分在评价成效还是指出局限。",
+            "这几个词能指出事故发生的时间，能说明新灯改善了什么吗？"
+          ],
+          "why": "题干要找已得到认可的改善。easier 给出了比较结果，路牌更容易看清。后半句另谈夜间事故，不能用它否定前一项好处。"
+        },
+        {
+          "prompt": "The trial found no evidence that a shorter workweek reduced output. It did, however, reveal a fall in staff turnover.\n关于产量，试验支持哪项结论？",
+          "options": [
+            "Output fell along with staff turnover.",
+            "The trial found no sign of a drop in output.",
+            "The trial proved that output stayed exactly the same."
+          ],
+          "answer": 1,
+          "hints": [
+            "第二句的 a fall in 后面接的是哪个指标？",
+            "",
+            "试着把 found no evidence 和 proved 分别译成中文，两种说法的把握一样大吗？"
+          ],
+          "why": "no evidence 否定的是“有证据表明产量下降”。没有发现下降的迹象，仍可能是产量上升，也可能是数据不足，不能断定产量完全不变。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-laowai-translation",
+    "title": "翻译 · 半句接半句",
+    "category": "翻译",
+    "summary": "把礼仪类长句拆成意群，各自写成骨架，再补上动作之间的关系。",
+    "steps": [
+      "请我按动作边界给中文划线，逐段说清动作主体。",
+      "一次只译一小段，先确认谓语和宾语，再处理礼貌程度与习惯表达。",
+      "找出相邻小句之间的先后或条件关系，选用连接词并检查主语是否一致。",
+      "让我回译核查信息，然后给相似情境再练一次。"
+    ],
+    "source": "https://www.bilibili.com/video/BV1ppnb6kEyD/?p=1",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "教过老外的英文老师",
+      "account": "教过老外的英文老师",
+      "video": "26.6月四级翻译-礼仪篇 （听不懂下架）【四级翻译】 【四六级】 【浙江专升本】 【半句式翻译】 【四六级翻译】【教过老外的英文老师】",
+      "part": "礼仪篇 1",
+      "seconds": 299,
+      "views": 9727,
+      "date": "2026-12-14",
+      "basis": "公开课题与分集 · 半句式翻译",
+      "minutes": 5
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "中文一句里接连出现“先问、等对方回应、再动手”，每换一次动作就找一次做动作的人。",
+      "limit": "遇到“坐在窗边的客人”这类修饰语，先把它和名词合成一组，别把“坐”另译成下一件事。",
+      "example": "主人给客人添茶前，通常会先问他们是否还想喝茶。\n怎样用一句英文说清这两个动作的先后？",
+      "moves": [
+        "“添茶”和“问”都是主人做的，“想喝茶”的人却是客人。先写主句 The host usually asks the guests。",
+        "问的内容是“是否还想喝茶”，接 if they would like some more tea。they 指客人，间接问句中 they 放在 would 前面。",
+        "把“添茶”放进句首的 before 短语。Before refilling the guests’ cups, the host usually asks them if they would like some more tea. 动作顺序是先问、后添。"
+      ],
+      "tasks": [
+        {
+          "prompt": "把“客人到来时，主人会端上茶”接成一句，开头宜用什么？",
+          "options": [
+            "When guests arrive,",
+            "Because guests left,",
+            "Unless guests arrive,"
+          ],
+          "answer": 0,
+          "why": "到来时表示时间关系。When 引导时间从句，主句可接 the host serves tea。",
+          "hints": [
+            "",
+            "分别检查 because 表示的关系和 left 指的动作，中文里能找到这两层意思吗？",
+            "把 unless 换成“除非”再接上下半句，想一想客人到场究竟是时间点还是例外条件。"
+          ]
+        },
+        {
+          "prompt": "“请等主人指明您的座位后再入座。”要补全 Please wait ____ before you sit down. 哪一段合适？",
+          "options": [
+            "until you show the host where to sit",
+            "until the host takes a seat",
+            "until the host shows you where to sit"
+          ],
+          "answer": 2,
+          "hints": [
+            "谁熟悉座位安排，谁在等别人指座？把 show 前后两个人分别标出来。",
+            "takes a seat 描述主人自己的动作，原句要求主人给客人什么信息？",
+            ""
+          ],
+          "why": "wait until 写出要等到的时刻。the host 是指座的人，you 是听指示的人，where to sit 补足“指明什么”。"
+        },
+        {
+          "prompt": "“采访结束后，除非受访者同意，否则记者不会公开录音。”哪一译文既保留了同意的条件，也没有额外承诺？",
+          "options": [
+            "After the interview, the reporter will release the recording unless the interviewee objects.",
+            "After the interview, the reporter will not release the recording without the interviewee’s consent.",
+            "After the interview, the reporter will release the recording as soon as the interviewee agrees."
+          ],
+          "answer": 1,
+          "hints": [
+            "假设受访者一直沉默，没有反对就等于明确同意吗？",
+            "",
+            "as soon as 对公开的时间作了什么保证？中文有没有这层承诺？"
+          ],
+          "why": "用“受访者没表态”来验算，记者此时不能公开。not … without … 保留了这条底线，至于获得同意后何时公开，原句没有规定。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-kaoya-synonyms",
+    "title": "听读同义替换分类",
+    "category": "听力",
+    "summary": "把原音和选项里的同义词、短语改写、词性变化分开练。",
+    "steps": [
+      "请我提供一句材料和对应选项，先独立圈出表达同一事实的两组词。",
+      "让我判断每一组属于近义词、短语重述还是词性变化。",
+      "用相同关键词写一个意思相反的选项，提醒我核对否定和比较方向。",
+      "让我把原句口头换一种说法，再指出保持不变的事实。"
+    ],
+    "source": "https://www.bilibili.com/video/BV1q64y1T7ux/",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "烤鸭TV",
+      "account": "烤鸭TV",
+      "video": "【四六级雅思】同义近义词转换所有分类大公开！ |雅思听力 雅思阅读四六级雅思技巧",
+      "part": "",
+      "seconds": 709,
+      "views": 46421,
+      "date": "2026-12-14",
+      "basis": "视频简介 · 同义、近义表达的分类",
+      "minutes": 5
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "录音里听到短语，选项却换了动词或名词时，先记下谁做了什么、时间和数量各是多少。",
+      "limit": "听到原词后面紧跟 but 或 actually，先听完说话人修正了哪条信息，再找同义表达。",
+      "example": "The bakery has put off opening its second shop by a fortnight.\n备选句 The opening of the new branch has been delayed by two weeks. 两句话说的是同一项变动吗？",
+      "moves": [
+        "put off opening 说的是推迟开业，has been delayed 改成了被动说法。推迟的是同一件事。",
+        "opening its second shop 里 opening 带宾语，the opening of the new branch 里 opening 成了名词，分店开业这件事没变。",
+        "a fortnight 就是 two weeks，两个 by 都引出推迟的时长。可以选这句，但不能推断分店从今天算起两周后开业。"
+      ],
+      "tasks": [
+        {
+          "prompt": "录音对应 There was a sharp rise in attendance. 主要用了哪种变化？",
+          "options": [
+            "改变时间",
+            "把原因和结果调换",
+            "动词转名词、副词转形容词"
+          ],
+          "answer": 2,
+          "why": "rose 变成 rise，sharply 变成 sharp。两句话都保留了出席人数明显增长这一事实。",
+          "hints": [
+            "找一找两句里有没有日期、时段或时态的变化，sharp 描述的是什么？",
+            "先试着分别指出原因和结果，这两句话各自交代了几件事？",
+            ""
+          ],
+          "audio": "Attendance rose sharply."
+        },
+        {
+          "audio": "The art school has done away with the fee for evening classes. Students still pay for their own materials.",
+          "prompt": "美术学校的收费有何变化？选出与通知相符的改写。",
+          "options": [
+            "The school has cut the price of art supplies.",
+            "Evening tuition is now free, but supplies are not included.",
+            "Students now pay a lower fee for evening classes."
+          ],
+          "answer": 1,
+          "hints": [
+            "留意 materials 前的 still pay，哪句话比较过材料的新旧价格？",
+            "",
+            "把 done away with 换成 reduced 试试，学生还要不要交这笔课费？"
+          ],
+          "why": "done away with the fee 表示取消收费，free 指晚课免学费。materials 换成 supplies 后仍由学生付钱，不能把免学费扩大到免材料费。"
+        },
+        {
+          "audio": "We expected the repair to take six days. It actually took four, twice as long as the previous repair.",
+          "prompt": "电台访谈谈到了两次维修。哪句话同时交代对了本次工期和上次工期？",
+          "options": [
+            "This repair took two days less than planned and two days longer than the last one.",
+            "This repair took four days, half as long as the last one.",
+            "The last repair took three days, and this one took six."
+          ],
+          "answer": 0,
+          "hints": [
+            "",
+            "把 twice as long as 前后的两次维修写成倍数关系，谁花的时间更长？",
+            "six days 跟在 expected 后。actually 后面的数字才参与哪一项比较？"
+          ],
+          "why": "本次预计六天，实际四天，比计划少两天。本次用时是上次的两倍，所以上次是两天，本次比上次多两天。两个比较的参照物不同。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-laowai-evidence",
+    "title": "仔细阅读 · 原句找依据",
+    "category": "阅读",
+    "summary": "用六级真题练习从题干到证据句，再到选项的同义替换。",
+    "steps": [
+      "先给题干，等我写出两个定位词和所问的核心关系。",
+      "展示全文，让我选择证据范围，再让我指出原文怎样换了一个说法。",
+      "请我比较该句和选项的范围，若代词无明确所指，再向前补一句。",
+      "请我说出选项与原文之间的两个对应点，最后核对答案。"
+    ],
+    "source": "https://www.bilibili.com/video/BV1peGL6JESE/?p=22",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "教过老外的英文老师",
+      "account": "教过老外的英文老师",
+      "video": "26版 近12套六级阅读真题满分带练 英语四六级，专升本英语，浙江专升本，四六级阅读，考研英语阅读",
+      "part": "仔细阅读（一）",
+      "seconds": 1747,
+      "views": 524828,
+      "date": "2026-12-14",
+      "basis": "公开分集与站内配套练习 · 六级 2024 年 12 月第二套",
+      "minutes": 5
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "选项把原文里的两组对象调换了顺序，或把总量换成了人均数时，先找出比较双方和计量单位。",
+      "limit": "如果证据句用 the latter 或 these people 代替具体对象，就往前读到能写出名字为止，别凭最近的名词猜。",
+      "example": "The study compared farms near cities with farms in remote villages. The latter used less water per kilo of tomatoes, despite using more water in total.\n哪类农场每生产一公斤番茄用水更少？",
+      "moves": [
+        "题干中的“每公斤”对上 per kilo，先选第二句。in total 说的是总用水量，量的是另一件事。",
+        "第二句的 the latter 少了具体名字。往前补一句，排在后面的是 farms in remote villages，也就是偏远村庄的农场。",
+        "改写成 Remote farms needed less water to produce the same weight of tomatoes. 比较对象和产量单位都保留了，不能删掉同等重量这个条件。"
+      ],
+      "tasks": [
+        {
+          "prompt": "原文 Some residents opposed the plan. 哪句能直接推出？",
+          "options": [
+            "All residents disagreed.",
+            "The proposal faced opposition from some locals.",
+            "Most residents supported it."
+          ],
+          "answer": 1,
+          "why": "some locals 对应 some residents。opposed the plan 和 the proposal faced opposition 描述同一个关系。",
+          "hints": [
+            "先只圈出人数限定词，原句能保证每一位居民都持相同意见吗？",
+            "",
+            "原文交代了多少人支持计划吗？再看看 most 需要什么样的数量依据。"
+          ]
+        },
+        {
+          "prompt": "① The gallery introduced free Friday entry in May. ② Nearly half of the Friday visitors were first-time visitors. ③ They mostly came with friends.\n要证明“周五近半数观众是第一次来”，最少需要哪段证据？",
+          "options": [
+            "仅第②句",
+            "第①句和第③句",
+            "第②句和第③句"
+          ],
+          "answer": 0,
+          "hints": [
+            "",
+            "免费开放和结伴参观分别说明了什么？找一下这两句里表示初访比例的词。",
+            "把第③句遮住，看看参观时间、比例和到访经历还缺哪一项。"
+          ],
+          "why": "第②句的 Friday visitors 划定统计人群，Nearly half 给出比例，first-time visitors 交代到访经历。三项已齐，无须再引入同行者的信息。"
+        },
+        {
+          "prompt": "A survey covered all 600 apprentices at the plant. Of the 150 who worked night shifts, two thirds wanted a later start. The others on that shift expressed no preference.\n哪项得到调查直接支持？",
+          "options": [
+            "Two thirds of all apprentices wanted to start later.",
+            "Fifty night-shift apprentices wanted an earlier start.",
+            "One in six apprentices at the plant worked nights and wanted a later start."
+          ],
+          "answer": 2,
+          "hints": [
+            "给 two thirds 补上“谁当中的”，of 后面是哪一组人？",
+            "把 no preference 译成自己的话，没有偏好就等于主张往反方向调整吗？",
+            ""
+          ],
+          "why": "夜班的 150 人中有 100 人想推迟开工。这 100 人同时满足“上夜班”和“想晚开工”，占全厂 600 名学徒的六分之一。其余 50 名夜班学徒没有偏好。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-shi-functions",
+    "title": "功能句换题再用",
+    "category": "写作",
+    "summary": "先给每句话分配任务，再把同一结构迁移到另一道作文题。",
+    "steps": [
+      "给我一个校园话题，让我选一句承担提出观点、解释原因或举例功能的句子。",
+      "请我标出可以复用的句子骨架和必须随题目变化的部分。",
+      "换一道题，让我重新填写对象、行动和结果。追问这个例子如何支持观点。",
+      "隐藏示范，让我独立写出首尾呼应的一段，逐句检查功能和衔接。"
+    ],
+    "source": "https://www.bilibili.com/video/BV1GhDyBBEPG/",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "石雷鹏",
+      "account": "石雷鹏老师",
+      "video": "四六级功能句精讲",
+      "part": "",
+      "seconds": 762,
+      "views": 11113,
+      "date": "2026-12-14",
+      "basis": "公开功能句课程与作者视频简介 · 跨话题复用",
+      "minutes": 10
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "题目要你支持一项校园建议，写完观点却只能重复“很有用”时，接一句能说明它怎样起作用的理由。",
+      "limit": "如果题目要你发活动通知，先写时间、地点和参加方式，别让议论文的理由句挤掉必要信息。",
+      "example": "图书馆目前晚上七点闭馆。题目要求支持延长开放时间，并解释谁会受益。已有观点 The library should stay open later. 怎样接一句理由和一个例子？",
+      "moves": [
+        "找出受益者的困难。白天在校外实习的学生回校晚，因此要解释的是“他们什么时候能用上图书馆”。",
+        "用 One reason is that 接完整理由。One reason is that students on internships often return after the library closes. 这就交代了开放时间与学生日程的冲突。",
+        "把冲突写成可核对的例子。For example, a student who gets back at eight could still study for two hours if the library closed at ten. 八点回校、十点闭馆，正好多出两小时。"
+      ],
+      "tasks": [
+        {
+          "prompt": "要把 One reason is that ... 迁移到“鼓励大学生运动”，空位应填哪项？",
+          "options": [
+            "regular exercise can ease stress",
+            "for example",
+            "a healthy habit"
+          ],
+          "answer": 0,
+          "why": "that 后要接完整的从句。regular exercise 作主语，can ease 作谓语，也给出了具体理由。",
+          "hints": [
+            "",
+            "for example 通常引出一个例子，单独放进 that 后，谁在做什么？",
+            "a healthy habit 能给运动起个名字，接下来有没有谓语说明它带来什么好处？"
+          ]
+        },
+        {
+          "prompt": "建议学校在食堂提供小份饭，以减少剩饭。接在 One reason is that 后面，哪项既能成句，又解释了少剩饭的原因？",
+          "options": [
+            "the growing popularity of smaller portions.",
+            "students with smaller appetites can order only as much as they can finish.",
+            "the canteen should offer students smaller portions."
+          ],
+          "answer": 1,
+          "hints": [
+            "找出 that 后承担时态的动词。popularity 在这里能充当谓语吗？",
+            "",
+            "把这句话与题干建议并排放好，它多解释了哪一步？"
+          ],
+          "why": "students 作主语，can order 是谓语。饭量小的学生能按需点餐，点到的量和吃得下的量更接近，这才解释了小份饭怎样减少浪费。"
+        },
+        {
+          "prompt": "换题写“博物馆应提供多语种语音导览”。已有理由 Visitors who cannot read the local language can still understand the exhibits. 哪个例子最能支撑这条理由？",
+          "options": [
+            "For example, a visitor can replay a recording to check the date of a painting.",
+            "For example, a visitor can use a translated map to find the gallery entrance.",
+            "For example, a visitor who cannot read the label can hear in Spanish how the vase was made."
+          ],
+          "answer": 2,
+          "hints": [
+            "重听能帮助记住细节，但例子有没有交代参观者遇到的语言障碍？",
+            "地图解决了哪种困难？回头看看理由句里 understand 的宾语。",
+            ""
+          ],
+          "why": "读不懂标签对应语言障碍，听西班牙语介绍对应多语种导览，弄懂花瓶的制作过程对应理解展品。例子把这三处连在了一起。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-tian-grammar",
+    "title": "长难句 · 断句找主干",
+    "category": "阅读",
+    "summary": "把长句按连接词分层，找到主谓，再还原每一处修饰。",
+    "steps": [
+      "选一条四六级长度的英文句子，让我用斜线标记可能的从句边界。",
+      "逐个确认限定动词和对应主语，暂时折起定语、插入语与状语。",
+      "请我复述主句，再还原修饰成分，指出每一块修饰谁。",
+      "给一条同结构新句，检查我有没有把从句的谓语当成主句谓语。"
+    ],
+    "source": "https://www.bilibili.com/video/BV1mC4y1p7Fh/?p=2",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "田静",
+      "account": "考研英语田静",
+      "video": "考研党必备！田静老师考研英语长难句每日一句合集！更新ing！学好长难句，英语得分80加！",
+      "part": "每日长难句 · 主谓关系",
+      "seconds": 429,
+      "views": 16696846,
+      "date": "2026-12-14",
+      "basis": "长难句公开课目录 · 四六级适配训练",
+      "minutes": 5
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "一句话里有好几组带时态的动词，尤其是主语后紧跟 that 或 who 时，先给每组动词找主语。",
+      "limit": "遇到 What she found surprised us，整段 What she found 充当主语，要把它当成一件事读，不能整段删掉。",
+      "example": "When the lights went out, the lamps that the students had built kept the stairwell bright. 停电后，是什么让楼梯间保持明亮？",
+      "moves": [
+        "在 out 后划一刀。When 带出的部分有自己的主谓 the lights went out，只交代停电的时间背景。",
+        "再划出 the lamps / that the students had built / kept …。谁造了灯？the students。造了什么？the lamps。这段把灯的来历说清了。",
+        "合起来读 The lamps kept the stairwell bright。kept 后接宾语和描述宾语状态的 bright，所以照亮楼梯间的是学生做的灯。"
+      ],
+      "tasks": [
+        {
+          "prompt": "The book that my friends recommended has arrived. 主句的谓语是什么？",
+          "options": [
+            "recommended",
+            "has arrived",
+            "my friends"
+          ],
+          "answer": 1,
+          "why": "that my friends recommended 修饰 book。拿掉这部分，主句是 The book has arrived。",
+          "hints": [
+            "把 my friends 和 recommended 连起来读，再问一句“朋友们推荐了什么”，看看这组主谓属于哪一层。",
+            "",
+            "给 my friends 换上代词 they 试读，看看这个位置说的是谁，还是发生了什么。"
+          ]
+        },
+        {
+          "prompt": "The coins that a farmer found in a field are now on display. 要完整括出交代硬币发现经过的从句，括号放在哪里？",
+          "options": [
+            "that a farmer found in a field",
+            "that a farmer found",
+            "that a farmer found in a field are now"
+          ],
+          "answer": 0,
+          "hints": [
+            "",
+            "in a field 说明农民在哪里发现硬币，还是硬币现在在哪里展出？",
+            "把括号里的内容遮住，检查 on display 前还剩不剩谓语。"
+          ],
+          "why": "a farmer 是 found 的主语，in a field 补充发现地点。括到 field 为止，主句正好读成 The coins are now on display。"
+        },
+        {
+          "prompt": "What the cameras recorded surprised the biologists who had installed them. 哪一句保留了主句的完整主语和谓语，并去掉了修饰人的部分？",
+          "options": [
+            "The cameras surprised the biologists.",
+            "The biologists had installed the cameras.",
+            "What the cameras recorded surprised the biologists."
+          ],
+          "answer": 2,
+          "hints": [
+            "比较“相机本身”和“相机拍到的东西”，哪一个才是 surprised 前那整段的意思？",
+            "had installed 前的 who 指向谁？这部分是在介绍研究人员，还是叙述让人意外的事？",
+            ""
+          ],
+          "why": "用 the footage 替换 What the cameras recorded，句子仍然成立。surprised 才是主句谓语，who 从句只说明这些生物学家装过相机。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-ruisi-shadow",
+    "title": "听抄、跟读与笔记",
+    "category": "听力",
+    "summary": "用一个短片段做三轮训练，区分漏听、误听和听懂却没记住。",
+    "steps": [
+      "请我从听力模块挑一段十秒左右的音频，收起字幕，第一遍记下人物和动作。",
+      "第二遍分成短句听抄，用空格标出漏音，再对照字幕标出连读或弱读的位置。",
+      "收起字幕，紧跟原音复述一遍。再用自己的话概括结论和原因。",
+      "只看关键词笔记答题，复盘最影响答案的一处遗漏。"
+    ],
+    "source": "https://www.bilibili.com/video/BV19y4y1g7th/?p=2",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "我是瑞斯拜",
+      "account": "我是瑞斯拜",
+      "video": "瑞斯拜：六级听力 听力技巧 满分冲刺（全集）",
+      "part": "听抄练习与技巧带练",
+      "seconds": 1860,
+      "views": 3127743,
+      "date": "2026-12-14",
+      "basis": "合集第 2、3、6 讲 · 听抄、影子跟读、听中笔记",
+      "minutes": 10
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "能听见几个实词，却复述不清谁做了什么、哪件事没做时，先听抄短句，再跟读核对。",
+      "limit": "如果能一字不漏地跟读却答错数量题，就停下跟读，在数字旁补上单位和它指的对象。",
+      "example": "I could hear the guide, but I couldn’t see the map from the back row. 坐在后排的人遇到了什么困难？",
+      "moves": [
+        "在 but 处暂停。前半句能抄成 I could hear the guide，在 guide 旁记“听得见”。",
+        "后半句先留成 I ___ see the map，再对照文本补回 couldn’t。连着跟读 could hear 和 couldn’t see，否定落在“看”上。",
+        "盖住原文，跟着整句读一遍，再看笔记 guide ✓ / map ✗ / back row。答案是坐在后排看不见地图，能听见讲解。"
+      ],
+      "tasks": [
+        {
+          "prompt": "只记两个词来回答最终怎么去，应记哪组？",
+          "options": [
+            "planned / walk",
+            "walk / bus",
+            "but / bus"
+          ],
+          "answer": 2,
+          "why": "but 表明计划有变化，bus 是实际采用的交通方式。保留转折信号能区分计划和结果。",
+          "hints": [
+            "把 planned to 换成“原打算”读一遍，这组词能证明人已经出发了吗？",
+            "两个交通方式都记下了。假如把它们的顺序对调，你的笔记还能看出哪个计划被改掉了吗？",
+            ""
+          ],
+          "audio": "We planned to walk, but took a bus instead."
+        },
+        {
+          "audio": "The ticket covers lunch, but it doesn’t cover the boat ride.",
+          "prompt": "同桌记成了“午餐 ✓ / 游船 ✓”。想核实第二个勾，最值得截出来反复跟读的是哪一段？",
+          "options": [
+            "The ticket covers",
+            "it doesn’t cover",
+            "the boat ride"
+          ],
+          "answer": 1,
+          "hints": [
+            "第一处 covers 紧接的是哪个项目？留意 but 之后有没有另起一句。",
+            "",
+            "这一段能听出项目名称。要判断是否包含在票价里，还得往前听什么？"
+          ],
+          "why": "but 后的 it 仍指门票，doesn’t 把 cover 变成否定。把两段连起来读，再把笔记改成“午餐 ✓ / 游船 ✗”。"
+        },
+        {
+          "audio": "Of the forty seedlings we planted, twelve died in the first week. We replaced only half of those because we ran out of pots.",
+          "prompt": "只留一行笔记给缺席的组员。哪一行能准确说明补种了多少株、为什么没补齐？",
+          "options": [
+            "死苗 12 株，补种 6 株，花盆不够",
+            "种下 40 株，补种 20 株，花盆不够",
+            "死苗 12 株，补种 6 株，幼苗不够"
+          ],
+          "answer": 0,
+          "hints": [
+            "",
+            "把 half of those 中的 those 还原成名词短语，补种针对的是全部幼苗，还是死去的那批？",
+            "跟读 because 后的半句，把 ran out of 后面那个名词单独记下来。"
+          ],
+          "why": "those 回指第一周死去的 12 株，其中一半是 6 株。ran out of pots 说的是花盆用完了，不能把最先听到的 seedlings 当成短缺物资。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-bage-affixes",
+    "title": "词根成组 · 词缀辨义",
+    "category": "词汇",
+    "summary": "围绕同一个词干比较前缀和词性后缀，再放回句子里验证。",
+    "steps": [
+      "给出一个常见词干和三个相关词，先让我圈出共同部分。",
+      "请我标出改变词义的前缀和改变词性的后缀，用简短例句验证。",
+      "换一个句子挖去目标词，让我先定词性，再按语意选择。",
+      "隔两题再让我拼写并造句，遇到无法按词形直接推义的词要单独核对。"
+    ],
+    "source": "https://www.bilibili.com/video/BV1Hi4y1Q7XN/",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "八哥smilebar",
+      "account": "八哥smilebar",
+      "video": "〈词根词缀〉 12大前缀+3大词性后缀",
+      "part": "",
+      "seconds": 1684,
+      "views": 4100747,
+      "date": "2026-12-14",
+      "basis": "公开词根词缀系列 · 前缀与词性后缀",
+      "minutes": 5
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "选项共享一段词干，开头或结尾却不同时，先看空位需要哪种词，再看前缀怎样改变意思。",
+      "limit": "碰到 priceless 这类词要核对整词义，它常指“珍贵无比”，机械套用 -less 容易误解成“不值钱”。",
+      "example": "The ink had faded, so the serial number was almost ___. 选 readable、unreadable 还是 readability？",
+      "moves": [
+        "三个词都含 read。read 加 -able 得到 readable，意思是“能读清的”，再加 un- 就把意思反过来了。",
+        "试着把空位换成 clear。was almost clear 能描述号码的状态，表示“可读性”的名词 readability 放在这里不合句意。",
+        "还剩两个形容词。so 要接上墨水褪色的后果，号码几乎看不清，因此填 unreadable，almost 保留了“差一点”的程度。"
+      ],
+      "tasks": [
+        {
+          "prompt": "The team questioned the ___ of the data. 选哪个词？",
+          "options": [
+            "reliable",
+            "reliability",
+            "reliably"
+          ],
+          "answer": 1,
+          "why": "the 与 of 之间需要名词。reliability 是名词，表示这些数据的可靠性。",
+          "hints": [
+            "reliable 放进 reliable data 很自然。原句中 data 已经跟在 of 后面，空格后还有名词让它修饰吗？",
+            "",
+            "把 reliably 放到 works reliably 里，看看它修饰什么。原题要说的是质疑的对象，还是质疑的方式？"
+          ]
+        },
+        {
+          "prompt": "The telescope tracked the comet ___ even through thin clouds. 空格说明追踪得怎么样，填哪个词？",
+          "options": [
+            "accuracy",
+            "accurate",
+            "accurately"
+          ],
+          "answer": 2,
+          "hints": [
+            "accuracy 可以接在 with 后面表示方式，看看原句有没有这个介词。",
+            "accurate 可以描述 a measurement。这里要描述的是彗星本身，还是追踪动作？",
+            ""
+          ],
+          "why": "tracked 已有宾语 the comet，空格补充动作完成得怎样。形容词 accurate 加 -ly 得到副词 accurately，表示“准确地”。"
+        },
+        {
+          "prompt": "The bakery expected to sell 80 rolls. By noon it had sold all 80, and 30 more customers were waiting to buy some. The bakery had ___ demand. 哪个词最准确？",
+          "options": [
+            "underestimated",
+            "overestimated",
+            "underestimation"
+          ],
+          "answer": 0,
+          "hints": [
+            "",
+            "over- 表示估得过高。把预计销量和卖光后仍在排队的人数放在一起，估计偏向哪边？",
+            "把 demand 当作“需求”读。had 和这个宾语之间缺的是表示动作的过去分词，还是动作的名称？"
+          ],
+          "why": "had 后用过去分词，先排除以 -tion 结尾的名词。80 个全卖光仍有人等，实际需求高于预估，underestimate 表示低估。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-roy-predict",
+    "title": "预读选项 · 预判考点",
+    "category": "听力",
+    "summary": "先比较选项间的差别，听时专门记能推翻原计划的信号。",
+    "steps": [
+      "列出同题的选项，请我找出共同信息和仅有的两处差异。",
+      "请我预测接下来重点听时间、地点、原因还是人物态度，并写下理由。",
+      "听后只提供我记下的关键词，追问哪一个信号改变了结论。",
+      "让我回到关键句精听，记录一组原音与选项的对应表达。"
+    ],
+    "source": "https://www.bilibili.com/video/BV14T4y1q7NN/",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "Roy大表哥",
+      "account": "Roy大表哥",
+      "video": "四六级听力急救包：出题点结构预判+精听法+单词表",
+      "part": "",
+      "seconds": 401,
+      "views": 134125,
+      "date": "2026-12-14",
+      "basis": "公开课题 · 出题点预判与精听",
+      "minutes": 3
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "选项反复出现同一件事，只换了时间、地点或原因时，先把不同的部分列出来，带着差别去听。",
+      "limit": "若三个选项都在概括整段观点，单抓重复名词分不出立场，就把开头的主张和结尾的评价合起来看。",
+      "example": "取书地点选项：the library / the café / the front desk。原声：We used to leave book orders at the library. The café offered to help, but we now leave all orders at the front desk. 现在去哪儿取书？",
+      "moves": [
+        "三个选项都是地点。先在纸上写 library、café、desk，给每个地点留一个空位记它的用途。",
+        "used to 把 library 放在过去，offered to help 只说明咖啡馆提出过帮忙。两处分别记“以前”和“提议”。",
+        "复听 but we now leave …，now 对应题里的“现在”，leave orders 说明书放在哪儿，因此到 the front desk 取。"
+      ],
+      "tasks": [
+        {
+          "prompt": "问题问大家都方便的日期。应记录什么？",
+          "options": [
+            "Monday",
+            "Friday",
+            "两天都约好了"
+          ],
+          "answer": 0,
+          "why": "Friday 只是提议，转折后 Monday 才是大家都方便的时间。",
+          "hints": [
+            "",
+            "把 Friday 后面的 was suggested 一起听完。有人提议和大家都方便，分别需要什么证据？",
+            "留意 but 前后说的是两场活动，还是同一场活动的两个备选日期。"
+          ],
+          "audio": "Friday was suggested, but Monday works for everyone."
+        },
+        {
+          "audio": "The audition starts at six in Studio Two. Please sign in at the front desk half an hour before it starts.",
+          "prompt": "先比较三个选项的时间和地点，再听通知。参加试镜的人应该何时、到哪里签到？",
+          "options": [
+            "6:00，二号演播室",
+            "6:00，前台",
+            "5:30，前台"
+          ],
+          "answer": 2,
+          "hints": [
+            "把 starts 和 sign in 分别记到两个地点旁，题目问的是哪一个动作？",
+            "听到 before 先画一支向前的箭头，再看 half an hour 要从哪个时间往前算。",
+            ""
+          ],
+          "why": "六点是试镜开始时间。sign in 对应前台，half an hour before 要从六点减去半小时，所以五点半去前台签到。"
+        },
+        {
+          "audio": "Some people blame falling ticket sales for our shorter opening hours. In fact, sales are up. Our projector works perfectly, but we have nobody to run it after nine. We’re advertising for the job now.",
+          "prompt": "预读选项，分别记下“客流、人员、设备”。影院为什么缩短营业时间？",
+          "options": [
+            "Fewer people are buying tickets.",
+            "There is a shortage of evening staff.",
+            "The projector needs repairs."
+          ],
+          "answer": 1,
+          "hints": [
+            "先辨认 Some people 的看法，再把 In fact 后的数据变化记在旁边，两者方向相同吗？",
+            "",
+            "听清 works 后面的副词，再判断 run it 缺的是能运转的机器，还是操作机器的人。"
+          ],
+          "why": "sales are up 和 works perfectly 分别排除了销量下降和机器故障。nobody to run it after nine 换成选项的说法就是晚班缺人，正在招聘也印证了这一点。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-gavin-link",
+    "title": "连读与弱读 · 整句复听",
+    "category": "口语",
+    "summary": "从单词边界转向语音连接，用同一短语做慢速和自然语速对照。",
+    "steps": [
+      "给一句简短口语，让我先读一遍并指出容易停顿的词界。",
+      "让我找出前词末辅音与后词起始元音，在两个词之间标出连读位置。",
+      "保持实词重音，先慢读再自然语速跟读，比较功能词的弱读。",
+      "请我回放发音训练录音，选择一个点复练。没有录音证据时只提示自查。"
+    ],
+    "source": "https://www.bilibili.com/video/BV1QU9DBcETv/",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "叶豪Gavin",
+      "account": "叶豪Gavin",
+      "video": "全网最系统的英语连读技巧讲解，重塑你的听力口语",
+      "part": "",
+      "seconds": 1406,
+      "views": 32490,
+      "date": "2026-12-14",
+      "basis": "视频简介与章节 · 连读、弱读和节奏",
+      "minutes": 3
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "同一意群里逐词读得清楚，合起来却总在词缝停顿时，先听前词的末音和后词的首音。",
+      "limit": "遇到需要停顿的意群边界，如 Stop! I hear something.，即使两边是辅音和元音，也先保留喊停后的停顿。",
+      "example": "Please send an email. 请自然读出这句请求，找出 send an email 中两处可以不断气的词界。",
+      "moves": [
+        "慢读 send / an / email。send 收在 /d/，不重读的 an 常读 /ən/，所以 /d/ 可以直接接到 /ə/ 上，读成 send‿an。",
+        "再听 an 的尾音 /n/。email 从 /iː/ 起音，舌尖发完 /n/ 直接进入元音，第二处是 an‿email。",
+        "连起来读 send‿an‿email，让 an 短而轻，突出 email 的第一音节。回听时检查两处有没有停顿，尤其别把 an 整个吞掉。"
+      ],
+      "tasks": [
+        {
+          "prompt": "请朗读 pick it up。哪两处都可能出现辅音接元音的连读？",
+          "options": [
+            "只有 pick 内部",
+            "pick 和 it、it 和 up 之间",
+            "只有 up 内部"
+          ],
+          "answer": 1,
+          "why": "pick 末尾的 /k/ 和 it 开头的元音可以连起来，it 和 up 之间也有辅音接元音。",
+          "hints": [
+            "把 pick 圈成一个词，再看看 /k/ 后紧挨着哪个词的首音。题目问的是跨词的连接。",
+            "",
+            "up 的 /ʌ/ 在词首，往左找紧挨它的音属于哪个词，再数一遍整句话有几个词界。"
+          ],
+          "audio": "Pick it up."
+        },
+        {
+          "prompt": "慢读下面三个短语。只看 ‿ 标出的词界，哪一处是前词末辅音接后词首元音？",
+          "options": [
+            "an‿hour",
+            "go‿out",
+            "this‿unit"
+          ],
+          "answer": 0,
+          "hints": [
+            "",
+            "go 末尾的字母 o 读出来是什么音？两词能顺着读，不代表一定属于题目问的这一类。",
+            "把 unit 的第一个音和 you 的开头对照一下。字母 u 在这里直接从元音起读吗？"
+          ],
+          "why": "hour 的 h 不发音，/n/ 后直接接 /aʊ/。go 以元音收尾，unit 则以辅音 /j/ 起头，只有 an‿hour 符合条件。"
+        },
+        {
+          "prompt": "同学问“这张便条是米娅发来的吗？”你要纠正方向，回答 No, I sent a note to Mia. 哪种读法最能突出“发给她”？",
+          "options": [
+            "重读 a，把 to 轻读成 /tə/",
+            "把 sent‿a 连起来，重读 to，读 /tuː/",
+            "把 sent‿a 连起来，轻读 to，只重读 Mia"
+          ],
+          "answer": 1,
+          "hints": [
+            "试着把 a 换成 two，听听重音落在这里容易让人以为你在纠正什么。",
+            "",
+            "两个人说的是同一个 Mia。只突出人名，听者会以为你在纠正收件人还是方向？"
+          ],
+          "why": "双方都知道是米娅，分歧在 from 和 to。这里 to 承担对比重音，用强式 /tuː/。前面的 sent‿a 仍可以自然连读。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-fangyi-reorder",
+    "title": "汉译英 · 主干与局部调序",
+    "category": "翻译",
+    "summary": "先译核心事实，再把背景、伴随信息和修饰放回自然的英文位置。",
+    "steps": [
+      "请我把中文拆成主要事件、时间背景和补充说明，用一句话说出重点。",
+      "先让我写主语和谓语，再确认名词修饰成分应放在前面还是后面。",
+      "比较 with 短语、as 从句和独立分句，要求我说明选用它的语义依据。",
+      "核对每条信息的指向、时间和因果，删掉生硬的重复连接。"
+    ],
+    "source": "https://www.bilibili.com/video/BV1UoJ4zoEtx/",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "英语方译",
+      "account": "英语方译",
+      "video": "【六级翻译｜24年上·竹子】当年难度天花板来了！十字翻译口诀一招鲜拆解四六级翻译",
+      "part": "",
+      "seconds": 346,
+      "views": 553,
+      "date": "2026-12-14",
+      "basis": "简介中的翻译顺序与连接结构 · with 和 as",
+      "minutes": 5
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "看到“随着……”后面又有一长串“……的”，先找出发生变化的事物和它的动作。",
+      "limit": "如果两件事有明确的先后，如“验收合格后才开放”，就用 only after 标出条件，单用 as 容易读成同时发生。",
+      "example": "找出试译中被改错的动作。随着潮水退去，一条由当地渔民修建的石头小路渐渐露了出来。\n试译：As the tide went out, local fishermen gradually built a stone path.",
+      "moves": [
+        "先把“由当地渔民修建的”盖住。退潮时发生的事是“小路露出来了”，先写 A stone path gradually came into view.",
+        "把“谁修的”放回去。小路是被修建的，所以把 built by local fishermen 紧跟在 a stone path 后面，修路的时间就不再受退潮限制。",
+        "把退潮放到句首，读一遍两处变化。As the tide went out, a stone path built by local fishermen gradually came into view. 潮水退，小路显现，两件事正好对上。"
+      ],
+      "tasks": [
+        {
+          "prompt": "“随着城市扩大，通勤时间变长了。”哪句最准确？",
+          "options": [
+            "As the city expanded, commutes grew longer.",
+            "The city expanded to shorten commutes.",
+            "The city stopped expanding."
+          ],
+          "answer": 0,
+          "why": "As 从句交代同时发生的变化，主句保留通勤时间变长的结果。原文没有说城市扩大的目的。",
+          "hints": [
+            "",
+            "to shorten 表示“为了缩短”，把它译回中文，看看原句有没有交代扩城的目的。",
+            "stopped 给城市扩张加了一个终点，再找找这个译句在哪里交代了通勤时间。"
+          ]
+        },
+        {
+          "prompt": "“去年在旧车站发现的手稿本周首次展出。”先划掉修饰“手稿”的部分，剩下的主干是哪句？",
+          "options": [
+            "The manuscript was found at the old station last year.",
+            "The manuscript went on display for the first time this week.",
+            "The manuscript went on display at the old station last year."
+          ],
+          "answer": 1,
+          "hints": [
+            "“发现的”后面还跟着一个名词，试着把整段换成“这份”。",
+            "",
+            "把“去年”和“本周”分别连到最近的动作上，再看展出的时间和地点。"
+          ],
+          "why": "“这份手稿本周首次展出”仍然是完整的消息。补回细节时写 The manuscript found at the old station last year went on display for the first time this week. 两个时间各管一个动作。"
+        },
+        {
+          "prompt": "“灯还亮着，最后一位观众已经离开了剧场。”哪种译法保留了离场时的情景，又没有添上先后或因果？",
+          "options": [
+            "The last spectator had left the theater before the lights came on.",
+            "The last spectator had left the theater because the lights were still on.",
+            "With the lights still on, the last spectator had already left the theater."
+          ],
+          "answer": 2,
+          "hints": [
+            "came on 写的是亮起来的那一刻，“还亮着”写的是哪一种状态？",
+            "检查原文有没有回答“观众为什么离开”。",
+            ""
+          ],
+          "why": "with 后接 the lights 和表示状态的 still on，交代离场时灯仍亮着。had already left 保留“已经离开”，无需推断灯是什么时候开的。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-sander-evidence",
+    "title": "题干先行 · 定位再比对",
+    "category": "阅读",
+    "summary": "先明确问题，再把选项中最容易误判的部分和证据逐词对照。",
+    "steps": [
+      "先给我题干，等我说出它问的是原因、事实还是观点。",
+      "再展示全文，让我自行选取最可能回答问题的一段，写出定位依据。",
+      "请我标记原句和选项中对应的短语，指出同义改写。",
+      "让我找出一个包含原词却颠倒关系的干扰项，最后核对答案。"
+    ],
+    "source": "https://www.bilibili.com/video/BV1T4nUzQEEF/",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "英文写作sander",
+      "account": "英文写作sander",
+      "video": "六级639| 四六级硬核秒题思路！不读全文但全对",
+      "part": "",
+      "seconds": 713,
+      "views": 6238,
+      "date": "2026-12-14",
+      "basis": "视频简介 · 先题后文、定位匹配与同义替换",
+      "minutes": 3
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "题干用 why 追问某个决定时，先圈出决定本身，再找直接促成它的事实。",
+      "limit": "如果问题问整篇文章的主旨，单个决定只能说明一例，还要对照开头提出的问题和结尾给出的判断。",
+      "example": "Why did the library keep its Sunday hours after the trial?\nStudents had asked for a quiet place to study, so the library began opening on Sundays. During the trial, most Sunday visitors turned out to be shift workers. Their heavy use of the service persuaded the board to make it permanent.",
+      "moves": [
+        "题干里 keep 和 after the trial 把时间定在试行之后。第一句的 so 把学生的请求和开始试行连起来，到这里还答不了题。",
+        "第三句的 make it permanent 就是“决定保留”。沿着 persuaded 往前找，促成决定的是 Their heavy use，得回上一句查清 Their 指谁。",
+        "最近的复数人群是 shift workers。答案可写 Shift workers made frequent use of the library on Sundays. 学生的请求促成了试行，轮班工人的频繁到访促成了续办。"
+      ],
+      "tasks": [
+        {
+          "prompt": "题干问 Why was the event postponed? 原文 Heavy rain forced a delay. 证据是什么？",
+          "options": [
+            "the date of the event",
+            "the size of the venue",
+            "heavy rain"
+          ],
+          "answer": 2,
+          "why": "forced a delay 对应 was postponed，heavy rain 解释了原因。",
+          "hints": [
+            "日期能回答 when，题干里的 why 要你解释哪件事迫使安排改变？",
+            "场地大小可能影响办活动，但原句有没有提到容量或座位？",
+            ""
+          ]
+        },
+        {
+          "prompt": "Why did the café stop offering paper menus?\n① It began testing digital menus in May. ② Rising printing costs led it to drop the paper versions. ③ Orders came in faster after the switch.\n哪一小段直接说明停用纸质菜单的原因？",
+          "options": [
+            "Rising printing costs",
+            "testing digital menus in May",
+            "Orders came in faster"
+          ],
+          "answer": 0,
+          "hints": [
+            "",
+            "in May 给了时间，找找这句有没有解释为何要取消纸质版。",
+            "留意 after the switch，这个变化发生在决定之前还是之后？"
+          ],
+          "why": "drop the paper versions 对应 stop offering paper menus。把 led it to 读成“促使它”，前面的打印成本上涨就是原因，出单变快是后来的效果。"
+        },
+        {
+          "prompt": "What did the researchers conclude about reminders?\nPatients who signed up for text reminders missed fewer visits. But they had also missed fewer visits before signing up. Once the team took earlier attendance into account, it found no clear benefit.",
+          "options": [
+            "The texts made patients less likely to miss visits.",
+            "The study could not show that the texts improved attendance.",
+            "The texts only helped patients who often missed visits."
+          ],
+          "answer": 1,
+          "hints": [
+            "第一句比较了两组人，再读 before signing up，差距从什么时候就有了？",
+            "",
+            "only helped 限定了一类受益者，原文有没有单独报告这类人的结果？"
+          ],
+          "why": "订阅者在收到短信前就较少缺席。把过去的出席记录考虑进去后，研究者没看出明确收益，因此无法把差异归功于短信。这也不能证明短信在任何情形下都无效。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-helen-pair",
+    "title": "段落匹配 · 两个词加一次核对",
+    "category": "阅读",
+    "summary": "用两个区分度高的词筛选段落，再核对一句完整的语义关系。",
+    "steps": [
+      "请我在陈述句里各选一个对象词和一个事件词，避开文章反复出现的主题词。",
+      "展示全文，让我找出两条线索或其同义表达同时出现的候选段落。",
+      "要求我用一句话复述候选段落，确认是谁对谁做了什么。",
+      "若只命中一条线索，先保留这题，下一轮再看相邻句。"
+    ],
+    "source": "https://www.bilibili.com/video/BV1TRdbBeEPX/",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "大学英语老师Helen01",
+      "account": "大学英语老师Helen01",
+      "video": "【续接图文视频上一个（1）和下一个（3）】8周高效冲刺方案（2）— 备考6月的大学英语四六级考试",
+      "part": "",
+      "seconds": 10,
+      "views": 6,
+      "date": "2026-12-14",
+      "basis": "图文简介 · 长篇阅读 2+1 定位法",
+      "minutes": 3
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "段落匹配里同一个主题词到处出现时，圈出能缩小范围的一类人和一件具体事物，查找它们的同义说法。",
+      "limit": "如果两段都提到同一组人和事物，就比较动词及其主语，尤其要分清谁给谁、谁向谁借。",
+      "example": "哪段对应这条陈述？Teenagers taught older residents to edit videos.\nA. Local seniors showed high school students how to cut and join clips.\nB. At the youth club, teens gave elderly neighbors their first lesson in trimming video clips.",
+      "moves": [
+        "两段都像在上课，找 lesson 用处不大。先圈 older residents 和 edit videos，一处找人，一处找具体操作。",
+        "A 的 seniors 和 cut and join clips 两处都对得上，B 的 elderly neighbors 和 trimming video clips 也都对得上。两个候选段先都保留。",
+        "最后问一句“谁教谁”。A 是长者教学生，B 的 teens gave elderly neighbors their first lesson 才是青少年教长者，所以选 B。"
+      ],
+      "tasks": [
+        {
+          "prompt": "题干说农民改用太阳能水泵。全文主题是农业，优先找哪组线索？",
+          "options": [
+            "people / work",
+            "farmers / solar pumps",
+            "food / rural"
+          ],
+          "answer": 1,
+          "why": "农民确定对象，太阳能水泵限定了设备。两者同时出现后，还要核对是否真的改用了设备。",
+          "hints": [
+            "people 没有职业信息，work 也没限定干的活，试试这两个词能排除多少农业段落。",
+            "",
+            "food 和 rural 可以描述整篇文章，再看看要匹配的句子具体换掉了什么。"
+          ]
+        },
+        {
+          "prompt": "一篇文章每段都讲博物馆。要匹配 Schoolchildren used replicas to study ancient coins，先搜哪组原文中的改写最省时？",
+          "options": [
+            "visitors / exhibitions",
+            "ancient coins / museums",
+            "pupils / copies of old coins"
+          ],
+          "answer": 2,
+          "hints": [
+            "参观者可能是任何年龄的人，展品也可能是真品。",
+            "这组词能找到钱币展，但能区分研究原件和使用仿制品吗？",
+            ""
+          ],
+          "why": "pupils 缩小到学童，copies of old coins 同时保留了钱币和仿制品两层信息。找到候选句后，再核对孩子们是否用这些复制品做研究。"
+        },
+        {
+          "prompt": "匹配这条陈述。The islanders resumed collecting rainwater only after the ferry service was suspended.",
+          "options": [
+            "Boats stopped running to the island. Only then did residents start gathering rainwater again.",
+            "Island families were already collecting rainwater when the ferries stopped running.",
+            "Once the ferry service resumed, islanders went back to collecting rainwater."
+          ],
+          "answer": 0,
+          "hints": [
+            "",
+            "把 already 放上时间线，停航那一刻，居民的收集工作进行到哪一步了？",
+            "两个版本都有 resumed，分别找出它的主语，看看恢复的是哪件事。"
+          ],
+          "why": "第一句 Boats stopped running 对应停航。下一句 Only then 回指停航以后，again 补出“恢复收集”。两条线索分在相邻句里，合起来才有完整的先后关系。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-yixiao-repeat",
+    "title": "五轮精听 · 追到漏音处",
+    "category": "听力",
+    "summary": "从整句大意逐步缩小到一个没听清的音节，再回到正常语速。",
+    "steps": [
+      "听一遍短片段，请我说出大意并标记没听清的位置。",
+      "分句听写，允许留空，暂时保留自己的猜测。",
+      "对照文字，将差异标成词义、连读、弱读或注意力遗漏。",
+      "选一处误听跟读三遍，观察能否连贯地读出这组词。",
+      "隐藏字幕，恢复原速，换一种说法复述整句。"
+    ],
+    "source": "https://www.bilibili.com/video/BV1nZ4y1z72U/?p=2",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "四六级一笑而过",
+      "account": "四六级一笑而过",
+      "video": "【合集】【四级语法听力】持续更新中！全网最绝的五步精听法带你过四级！听话照做，6月过级！",
+      "part": "五步精听法",
+      "seconds": 317,
+      "views": 972,
+      "date": "2026-12-14",
+      "basis": "合集第 2 讲 · 五步精听",
+      "minutes": 5
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "听写时前后两个重读词都在，中间总少一个熟悉的小词，就把两边的词一起截出来听。",
+      "limit": "如果看到原文仍解释不了短语，先查整组词的意思并换句造句，再回到录音里辨音。",
+      "example": "原句：We should have booked a table. Now we have to wait outside.\n听写稿：We should book a table. Now we have to wait outside.\n说话人是在建议现在订座，还是在后悔？",
+      "moves": [
+        "还原三遍盲听的记录。第一遍抓住“订座、在外等”，第二遍写下听到的词，第三遍只补空。把听不准的地方记成 should ___ book___，先别替说话人定时间。",
+        "对稿发现两处差别。have 在这里可以弱读成 /əv/，booked 末尾还多了 /t/。两处合起来是 should have booked，指本来该做却没做的事。",
+        "把 should have booked a table 连起来跟读，再遮稿按原速复述成 We regret not booking a table. 能说出“后悔当时没订”，才算把漏掉的声音听出了意思。"
+      ],
+      "tasks": [
+        {
+          "prompt": "对照原文后，发现 have 在 should have gone 里几乎没听见。下一步怎么练？",
+          "options": [
+            "只背 gone 的拼写",
+            "反复播放整篇文章",
+            "截取 should have gone，比较慢读和原速"
+          ],
+          "answer": 2,
+          "why": "把误听位置缩到短语，保留前后的声音环境，容易识别 have 的弱读。",
+          "hints": [
+            "gone 的拼写能帮助你辨出它前面一闪而过的音节吗？",
+            "整篇听完，要隔多久才能再听到一次漏词处？想想哪两个词最适合当作回放的起止点。",
+            ""
+          ],
+          "audio": "We should have gone earlier."
+        },
+        {
+          "audio": "I left my scarf at the front desk. Could you pick it up after class?",
+          "prompt": "听写稿末句是 Could you pick up after class? 对照原句，哪段最短的回放能同时听到漏词和它紧挨着的前后两个词？",
+          "options": [
+            "Could you pick",
+            "pick it up",
+            "up after class"
+          ],
+          "answer": 1,
+          "hints": [
+            "这段到 pick 就停了，试试在它后面多听一拍。",
+            "",
+            "从 up 开始听，能听见前一个动作词是怎样接过来的吗？"
+          ],
+          "why": "两版相差一个指代围巾的 it。先分读 pick / it / up，再把 pick 末尾的 /k/ 和 it 的元音接起来读，最后回到整句听这个代词。"
+        },
+        {
+          "audio": "We could have mailed the invitations, but that would have cost a fortune. We delivered them by hand instead.",
+          "prompt": "第一遍只记下 mailed、cost 和 by hand。再听一遍，哪种复述分清了考虑过的方案和实际做法？",
+          "options": [
+            "They delivered the invitations themselves to avoid high postage costs.",
+            "They mailed the invitations and were surprised by the bill.",
+            "They paid extra to have someone deliver the invitations by hand."
+          ],
+          "answer": 0,
+          "hints": [
+            "",
+            "把 mailed 前面两个词补齐，再判断账单是否真的产生了。",
+            "找出 delivered 的主语，再听 cost 前面有没有表示假设的成分。"
+          ],
+          "why": "could have mailed 提出当时可以选的办法，would have cost 说的是选它要花的钱。最后的 We delivered 和 instead 落实了实际行动，他们为省邮费亲自送了请柬。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bili-liu-words",
+    "title": "分课带背 · 每日一组词",
+    "category": "词汇",
+    "summary": "按课次拆小组，先回忆再看释义，单独留下最难回忆的词。",
+    "steps": [
+      "从当前词表取五个词，逐个给出英文，让我用中文回忆词义。",
+      "对不确定的词给一个短句，让我根据搭配重新猜测。",
+      "遮住英文，根据释义拼写，再用最难的词写一个句子。",
+      "隔几轮再测错词，能在新情境正确使用后再移出本轮。"
+    ],
+    "source": "https://www.bilibili.com/video/BV1oYiDBbEsb/?p=2",
+    "author": "CET-Agent",
+    "course": {
+      "teacher": "刘晓艳",
+      "account": "英语老师晓艳",
+      "video": "【四六级】【刘晓艳英语】四级单词精讲｜25天带你搞定四级词汇",
+      "part": "U1 Lesson 1",
+      "seconds": 3519,
+      "views": 11674690,
+      "date": "2026-12-14",
+      "basis": "公开分集 · 25 天词汇课第一单元",
+      "minutes": 5
+    },
+    "version": "2.0.0",
+    "workshop": {
+      "fit": "一组词看着都认识，遮住释义却只想起一个中文意思时，把最犹豫的词放进短句里再认一次。",
+      "limit": "如果能说出词义却总把词尾拼错，换成看中文默写英文，逐字核对错的那一截。",
+      "example": "先口头解释这五个词。space / spacious / universe / universal / union\n再看布展通知。We have enough space for six photos. Please space them evenly along the wall.\n两个 space 都能译成“空间”吗？",
+      "moves": [
+        "先对照词表自测。space 空间，spacious 宽敞的，universe 宇宙，universal 普遍的，union 联合或工会。只答出“空间”的话，先把 space 留在待复习的一栏。",
+        "第一句 enough space 是“足够的空间”。第二句 Please 后面缺动作，them 指六张照片，evenly 要求间距一致，所以这句是“请把照片在墙上等距排开”。",
+        "盖住英文，试写“把树苗每隔两米种一棵”。可以写 Space the young trees two meters apart. 隔几个词再测一次，能写出 space 和 apart，就掌握了这个动词用法。"
+      ],
+      "tasks": [
+        {
+          "prompt": "动词 record 在 Please record the results. 里最合适的意思是？",
+          "options": [
+            "唱片",
+            "记录",
+            "纪录片"
+          ],
+          "answer": 1,
+          "why": "Please 后接动词原形，results 是动作对象。在这句话中 record 表示记录。",
+          "hints": [
+            "表示“一张唱片”时常说 a record，试把这个名词放在 Please 和 the results 之间读一遍。",
+            "",
+            "“纪录片”是一种影片，看看 the results 在句里是影片名称，还是动作涉及的内容。"
+          ]
+        },
+        {
+          "prompt": "同桌把“新画室很宽敞”写成 The new studio is very space. 保留 very，哪项能改对这句话？",
+          "options": [
+            "spacious",
+            "universal",
+            "spaces"
+          ],
+          "answer": 0,
+          "hints": [
+            "",
+            "这个词能修饰适用范围，如 universal rules，画室的描述涉及适用范围吗？",
+            "spaces 可以表示多个空位，very 后面能直接接这样的复数名词吗？"
+          ],
+          "why": "very 后需要一个能描述画室大小的形容词，选 spacious。若想保留名词 space，整句可改成 The new studio has plenty of space."
+        },
+        {
+          "prompt": "把两张词卡放回校报。The student ___ won ___ access to the rehearsal rooms. Now every student can book one, even without taking a music course. 哪组既说明谁争取到了使用权，又说明谁能使用？",
+          "options": [
+            "union / spacious",
+            "universe / universal",
+            "union / universal"
+          ],
+          "answer": 2,
+          "hints": [
+            "第二个空修饰 access，想想“宽敞”应该形容使用权还是房间。",
+            "试把第一个空译回中文，谁能代表学生去争取一项权利？",
+            ""
+          ],
+          "why": "student union 指学生会，是争取权利的组织。every student 和 even without taking a music course 说明资格向全体学生开放，因此用 universal access。"
+        }
+      ]
+    }
+  }
+]

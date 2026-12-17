@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "key": "map_m17",
+  "version": 1,
+  "level": "cet4",
+  "game": "detective",
+  "title": "开馆前十五分钟",
+  "tags": ["校园", "展览", "推理"],
+  "content": {
+    "start": "case",
+    "nodes": {
+      "case": {
+        "type": "line",
+        "scene": "gallery",
+        "speaker": "Nora",
+        "text": "We open in fifteen minutes. The label says M17, but the map on display is a copy. Where's the original?",
+        "words": [
+          { "word": "label", "zh": "标签" },
+          { "word": "display", "zh": "展出，on display 表示正在展出" },
+          { "word": "original", "zh": "原件，原作" }
+        ],
+        "next": "investigate"
+      },
+      "investigate": {
+        "type": "choice",
+        "scene": "gallery",
+        "prompt": "Who might know how to read the tracking slips?",
+        "options": [
+          { "id": "a", "text": "Ask the desk clerk.", "next": "clerk" },
+          { "id": "b", "text": "Call the photographer.", "next": "photographer" }
+        ]
+      },
+      "clerk": {
+        "type": "line",
+        "scene": "front_desk",
+        "speaker": "Lin",
+        "text": "A blue slip travels with each original. We use white slips for copies. Look for M17 in the register.",
+        "words": [{ "word": "register", "zh": "登记簿" }],
+        "next": "desk_task"
+      },
+      "photographer": {
+        "type": "line",
+        "scene": "gallery",
+        "speaker": "Sam",
+        "text": "Every copy we make gets a white slip. Only original maps get blue ones. The desk clerk keeps a record of each trip.",
+        "words": [{ "word": "record", "zh": "记录" }],
+        "next": "desk_task"
+      },
+      "desk_task": {
+        "type": "side_task",
+        "scene": "front_desk",
+        "prompt": "Help Lin restore two faded words on the archive cards.",
+        "count": 2,
+        "fallback_words": ["receipt", "signature"],
+        "next": "register"
+      },
+      "register": {
+        "type": "line",
+        "scene": "front_desk",
+        "speaker": "Transfer log · 5:40 p.m.",
+        "text": "M17, white slip — received at the gallery. M17, blue slip — received at the photo studio.",
+        "words": [],
+        "next": "last_trip"
+      },
+      "last_trip": {
+        "type": "line",
+        "scene": "front_desk",
+        "speaker": "Lin",
+        "text": "Only one map has left the studio since then. Here's the receipt from storage, signed at 5:55. The number is M71.",
+        "words": [
+          { "word": "receipt", "zh": "收据，签收凭证" },
+          { "word": "storage", "zh": "保管处，库房" }
+        ],
+        "next": "dispatch"
+      },
+      "dispatch": {
+        "type": "choice",
+        "scene": "front_desk",
+        "prompt": "Where should Nora go to pick up the original M17?",
+        "options": [
+          { "id": "a", "text": "The gallery.", "next": "late" },
+          { "id": "b", "text": "The photo studio.", "next": "on_time" },
+          { "id": "c", "text": "The storage room.", "next": "late" }
+        ],
+        "grade": {
+          "correct_id": "b",
+          "explanation": "M17 的蓝单随原件到了摄影室。此后唯一离开摄影室的是 M71，展厅收到的白单对应复制品。"
+        }
+      },
+      "on_time": {
+        "type": "ending",
+        "scene": "studio",
+        "title": "准时开馆",
+        "text": "Nora finds M17 under the studio lights. Just as she returns it to the case, the first visitors arrive."
+      },
+      "late": {
+        "type": "ending",
+        "scene": "gallery",
+        "title": "迟到的原件",
+        "text": "The exhibition opens with a copy. Sam brings the original from the photo studio halfway through the first tour."
+      }
+    }
+  }
+}

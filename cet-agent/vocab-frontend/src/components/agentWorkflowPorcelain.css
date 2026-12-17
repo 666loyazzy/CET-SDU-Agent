@@ -1,0 +1,240 @@
+/* Local analysis workflow; progress and highlights follow the received trace. */
+.workflow {
+  --flow-paper: var(--cet-card-bg, #fff);
+  --flow-ink: var(--cet-ink, #253248);
+  --flow-muted: var(--cet-muted, #66758a);
+  --flow-border: var(--cet-card-border, #e3e8f0);
+  --flow-blue: var(--cet-brand, #3977d5);
+  --flow-pale: #f0f5fc;
+  --flow-warning: #916b37;
+  --flow-error: #b04f59;
+  padding: 26px;
+  min-width: 0;
+  border: 1px solid var(--flow-border);
+  border-radius: 22px;
+  color: var(--flow-ink);
+  background: var(--flow-paper);
+  box-shadow: 0 16px 35px -28px #365c9333;
+  font: 400 16px/1.65 var(--cet-font, sans-serif);
+  color-scheme: light;
+}
+.flow-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+h3 {
+  margin: 0;
+  color: var(--flow-ink);
+  font-size: 20px;
+  font-weight: 550;
+  letter-spacing: -0.025em;
+}
+.flow-count {
+  color: var(--flow-muted);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.flow-overview {
+  margin: 18px 0 26px;
+}
+.flow-meter {
+  height: 4px;
+  border-radius: 4px;
+  overflow: clip;
+  background: var(--flow-pale);
+}
+.flow-meter span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--flow-blue);
+  transform-origin: left;
+  transition: transform 200ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.flow-diagram {
+  position: relative;
+}
+.connections {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  color: #c6d7ed;
+}
+.connections > path {
+  fill: none;
+  stroke: #d6e2f1;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+.connections > path.completed {
+  stroke: #88b0e9;
+}
+.connections > path.warning {
+  stroke: var(--flow-warning);
+}
+.connections > path.running {
+  stroke: var(--flow-blue);
+  stroke-width: 2;
+}
+.flow-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.flow-grid li {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  min-width: 0;
+  min-height: 106px;
+  padding: 17px 14px;
+  border: 1px solid var(--flow-border);
+  border-radius: 14px;
+  background: #fbfcfe;
+  box-sizing: border-box;
+  transition:
+    border-color 160ms ease-out,
+    background-color 160ms ease-out;
+}
+.node-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--flow-border);
+  border-radius: 10px;
+  color: var(--flow-muted);
+  background: var(--flow-paper);
+  font-size: 13px;
+  font-weight: 550;
+  font-variant-numeric: tabular-nums;
+}
+.node-text {
+  min-width: 0;
+  flex: 1;
+}
+.node-text strong {
+  display: block;
+  color: var(--flow-ink);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.node-status,
+.node-text > small {
+  display: inline-block;
+  margin: 7px 8px 0 0;
+  color: var(--flow-muted);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.node-text > .step-message {
+  display: block;
+  margin-right: 0;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.flow-grid .completed {
+  background: #f5f8fd;
+  border-color: #d0e0f7;
+}
+.completed .node-icon {
+  background: #e7f0ff;
+  color: var(--flow-blue);
+  border-color: #cadcf7;
+}
+.flow-grid .running {
+  background: linear-gradient(135deg, #fff, #edf4ff);
+  border-color: #96b9ee;
+  box-shadow:
+    0 4px 16px #3977d512,
+    inset 0 1px #fff;
+}
+.running .node-icon {
+  color: var(--flow-blue);
+  border-color: #adcbf4;
+}
+.running .node-icon::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border: 1px solid transparent;
+  border-top-color: var(--flow-blue);
+  border-right-color: var(--flow-blue);
+  border-radius: 50%;
+  animation: flow-working 0.9s linear infinite;
+}
+.flow-grid .warning {
+  border-color: #d7c6ab;
+  background: #fffcf7;
+}
+.warning .node-icon,
+.warning .node-status {
+  color: var(--flow-warning);
+}
+.flow-grid .failed {
+  border-color: #e5bfc4;
+  background: #fff7f8;
+}
+.failed .node-icon,
+.failed .node-status {
+  color: var(--flow-error);
+}
+.flow-grid .skipped {
+  border-style: dashed;
+}
+.skipped .node-text strong {
+  color: var(--flow-muted);
+}
+@keyframes flow-working {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (max-width: 1000px) {
+  .flow-grid {
+    gap: 18px;
+  }
+  .flow-grid li {
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px;
+  }
+}
+@media (max-width: 650px) {
+  .workflow {
+    padding: 20px 16px;
+    border-radius: 18px;
+  }
+  .flow-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .flow-grid li {
+    flex-direction: row;
+    min-height: 80px;
+    padding: 16px;
+    gap: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flow-meter span,
+  .flow-grid li {
+    transition: none;
+  }
+  .running .node-icon::after {
+    animation: none;
+  }
+}

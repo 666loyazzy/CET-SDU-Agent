@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "key": "library_watch",
+  "version": 1,
+  "level": "cet4",
+  "game": "defender",
+  "title": "图书馆夜班",
+  "tags": ["拼写", "校园"],
+  "content": {
+    "waves": 3,
+    "words_per_wave": 5,
+    "lives": 3
+  }
+}

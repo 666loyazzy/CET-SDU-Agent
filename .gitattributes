@@ -1,0 +1,22 @@
+* text=auto
+# Keep the upstream runtime byte-identical to its content-addressed filename.
+cet-agent/vocab-frontend/public/vendor/live2dcubismcore.*.min.js -text
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.sh text eol=lf
+*.docx binary
+*.mp3 binary
+*.mp4 binary
+*.m4a binary
+*.flac binary
+*.wav binary
+*.glb binary
+*.moc3 binary
+*.woff2 binary
+*.ttf binary
+*.png binary
+*.jpg binary
+*.webp binary
+cet-agent/vocab-frontend/public/vendor/* -text
+听力/** -text

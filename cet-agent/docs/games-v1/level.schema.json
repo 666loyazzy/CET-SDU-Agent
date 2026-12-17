@@ -1,0 +1,199 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CET-Agent 游戏关卡 · 作者格式 v1",
+  "description": "用于制作、导入与校验，含标准答案。玩家端只接收当前进度允许显示的内容。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "key", "version", "level", "game", "title", "tags", "content"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "key": { "$ref": "#/definitions/id" },
+    "version": { "type": "integer", "minimum": 1 },
+    "level": { "enum": ["cet4", "cet6"] },
+    "game": { "enum": ["detective", "radio", "defender"] },
+    "title": { "$ref": "#/definitions/text" },
+    "tags": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": { "$ref": "#/definitions/text" }
+    },
+    "content": { "type": "object" }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "game": { "const": "detective" },
+        "content": { "$ref": "#/definitions/detective" }
+      }
+    },
+    {
+      "properties": {
+        "game": { "const": "radio" },
+        "content": { "$ref": "#/definitions/radio" }
+      }
+    },
+    {
+      "properties": {
+        "game": { "const": "defender" },
+        "content": { "$ref": "#/definitions/defender" }
+      }
+    }
+  ],
+  "definitions": {
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9_-]{0,63}$" },
+    "text": { "type": "string", "pattern": "\\S" },
+    "word": { "type": "string", "pattern": "^[A-Za-z][A-Za-z'’-]{0,79}$" },
+    "words": {
+      "description": "按英文原句标注可点词，zh 取该句中的含义。",
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["word", "zh"],
+        "properties": {
+          "word": { "$ref": "#/definitions/word" },
+          "zh": { "$ref": "#/definitions/text" }
+        }
+      }
+    },
+    "grade": {
+      "type": "object", "additionalProperties": false,
+      "required": ["correct_id", "explanation"],
+      "properties": {
+        "correct_id": { "$ref": "#/definitions/id" },
+        "explanation": { "$ref": "#/definitions/text" }
+      }
+    },
+    "detective": {
+      "type": "object", "additionalProperties": false,
+      "required": ["start", "nodes"],
+      "properties": {
+        "start": { "$ref": "#/definitions/id" },
+        "nodes": {
+          "type": "object", "minProperties": 1,
+          "propertyNames": { "$ref": "#/definitions/id" },
+          "additionalProperties": {
+            "oneOf": [
+              { "$ref": "#/definitions/line" },
+              { "$ref": "#/definitions/choice" },
+              { "$ref": "#/definitions/sideTask" },
+              { "$ref": "#/definitions/ending" }
+            ]
+          }
+        }
+      }
+    },
+    "line": {
+      "type": "object", "additionalProperties": false,
+      "required": ["type", "scene", "speaker", "text", "words", "next"],
+      "properties": {
+        "type": { "const": "line" },
+        "scene": { "$ref": "#/definitions/id" },
+        "speaker": { "$ref": "#/definitions/text" },
+        "text": { "$ref": "#/definitions/text" },
+        "words": { "$ref": "#/definitions/words" },
+        "next": { "$ref": "#/definitions/id" }
+      }
+    },
+    "choice": {
+      "description": "无 grade 时只选路线。有 grade 时计入推理正确率。",
+      "type": "object", "additionalProperties": false,
+      "required": ["type", "scene", "prompt", "options"],
+      "properties": {
+        "type": { "const": "choice" },
+        "scene": { "$ref": "#/definitions/id" },
+        "prompt": { "$ref": "#/definitions/text" },
+        "options": {
+          "type": "array", "minItems": 2, "maxItems": 4,
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["id", "text", "next"],
+            "properties": {
+              "id": { "$ref": "#/definitions/id" },
+              "text": { "$ref": "#/definitions/text" },
+              "next": { "$ref": "#/definitions/id" }
+            }
+          }
+        },
+        "grade": { "$ref": "#/definitions/grade" }
+      }
+    },
+    "sideTask": {
+      "description": "只在此处插入个人拼写题。完成、跳过和题源不足都通向同一节点。",
+      "type": "object", "additionalProperties": false,
+      "required": ["type", "scene", "prompt", "count", "fallback_words", "next"],
+      "properties": {
+        "type": { "const": "side_task" },
+        "scene": { "$ref": "#/definitions/id" },
+        "prompt": { "$ref": "#/definitions/text" },
+        "count": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "fallback_words": {
+          "type": "array", "minItems": 1, "uniqueItems": true,
+          "items": { "$ref": "#/definitions/word" }
+        },
+        "next": { "$ref": "#/definitions/id" }
+      }
+    },
+    "ending": {
+      "type": "object", "additionalProperties": false,
+      "required": ["type", "scene", "title", "text"],
+      "properties": {
+        "type": { "const": "ending" },
+        "scene": { "$ref": "#/definitions/id" },
+        "title": { "$ref": "#/definitions/text" },
+        "text": { "$ref": "#/definitions/text" }
+      }
+    },
+    "radio": {
+      "type": "object", "additionalProperties": false,
+      "required": ["clips"],
+      "properties": {
+        "clips": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["id", "audio", "transcript", "words", "questions"],
+            "properties": {
+              "id": { "$ref": "#/definitions/id" },
+              "audio": { "type": "string", "pattern": "^[a-z][a-z0-9_-]{0,95}\\.mp3$" },
+              "transcript": { "$ref": "#/definitions/text" },
+              "words": { "$ref": "#/definitions/words" },
+              "questions": {
+                "type": "array", "minItems": 1,
+                "items": { "$ref": "#/definitions/radioQuestion" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "radioQuestion": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "prompt", "options", "grade"],
+      "properties": {
+        "id": { "$ref": "#/definitions/id" },
+        "prompt": { "$ref": "#/definitions/text" },
+        "options": {
+          "type": "array", "minItems": 2, "maxItems": 4,
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["id", "text"],
+            "properties": {
+              "id": { "$ref": "#/definitions/id" },
+              "text": { "$ref": "#/definitions/text" }
+            }
+          }
+        },
+        "grade": { "$ref": "#/definitions/grade" }
+      }
+    },
+    "defender": {
+      "description": "每局从对应级别的本地词库抽取单词，关卡只定义规则。",
+      "type": "object", "additionalProperties": false,
+      "required": ["waves", "words_per_wave", "lives"],
+      "properties": {
+        "waves": { "type": "integer", "minimum": 1, "maximum": 10 },
+        "words_per_wave": { "type": "integer", "minimum": 1, "maximum": 20 },
+        "lives": { "type": "integer", "minimum": 1, "maximum": 10 }
+      }
+    }
+  }
+}

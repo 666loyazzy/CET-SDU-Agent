@@ -1,0 +1,1382 @@
+[
+  {
+    "id": "air",
+    "topic": "低空经济与无人机配送",
+    "category": "科技创新",
+    "terms": [
+      {
+        "zh": "低空经济",
+        "en": "the low-altitude economy",
+        "note": "develop the low-altitude economy，表示发展低空经济。"
+      },
+      {
+        "zh": "无人机",
+        "en": "drone",
+        "note": "delivery drones 强调配送用途，注意可数名词的复数。"
+      },
+      {
+        "zh": "物流成本",
+        "en": "logistics costs",
+        "note": "reduce logistics costs 表示降低物流成本。"
+      },
+      {
+        "zh": "偏远地区",
+        "en": "remote areas",
+        "note": "reach remote areas 表示抵达偏远地区。"
+      },
+      {
+        "zh": "飞行路线",
+        "en": "flight route",
+        "note": "plan a flight route 表示规划飞行路线。"
+      },
+      {
+        "zh": "安全标准",
+        "en": "safety standards",
+        "note": "meet safety standards 表示符合安全标准。"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "随着低空经济的发展，无人机正逐渐进入人们的日常生活，改变着商品的配送方式。",
+        "en": "As the low-altitude economy develops, drones are gradually becoming part of everyday life and changing how goods are delivered.",
+        "note": "用时间状语从句引出背景，主句强调正在发生的变化。"
+      },
+      {
+        "zh": "在一些城市，顾客用手机下单后，可以到附近的取货点领取无人机送来的商品。",
+        "en": "In some cities, customers can place orders on their phones and collect goods delivered by drones at a nearby pickup point.",
+        "note": "把下单和取货写成并列动作，用过去分词修饰商品。"
+      },
+      {
+        "zh": "这种配送方式既能缩短运输时间，又有助于降低物流成本。",
+        "en": "This method of delivery can both shorten transit times and help reduce logistics costs.",
+        "note": "注意两个并列动词的形式和程度，第二项是有助于。"
+      },
+      {
+        "zh": "在交通不便的偏远地区，无人机还可以把急需的药品送到村民手中。",
+        "en": "In remote areas with poor transport links, drones can also deliver urgently needed medicine to villagers.",
+        "note": "先交代地点，再找出运输的对象和接收人。"
+      },
+      {
+        "zh": "为了保障公众安全，运营企业需要合理规划飞行路线，严格遵守安全标准。",
+        "en": "To protect the public, operators need to plan flight routes carefully and comply strictly with safety standards.",
+        "note": "把为了处理成目的状语，两项要求共用一个主语。"
+      },
+      {
+        "zh": "即使技术日益成熟，如何在提高配送效率的同时减少噪声对居民的影响，仍是一个值得关注的问题。",
+        "en": "Even as the technology matures, how to improve delivery efficiency while reducing the impact of noise on residents remains an important question.",
+        "note": "让步从句之后，可用疑问词加不定式作主语。"
+      }
+    ]
+  },
+  {
+    "id": "green",
+    "topic": "绿色出行与城市更新",
+    "category": "社会发展",
+    "terms": [
+      {
+        "zh": "绿色出行",
+        "en": "green travel",
+        "note": "promote green travel 也可以根据语境用 encourage greener travel。"
+      },
+      {
+        "zh": "公共交通",
+        "en": "public transport",
+        "note": "use public transport，交通系统在这里作不可数名词。"
+      },
+      {
+        "zh": "自行车道",
+        "en": "bike lane",
+        "note": "dedicated bike lanes 表示自行车专用道。"
+      },
+      {
+        "zh": "居民",
+        "en": "resident",
+        "note": "local residents 指当地居民，注意复数。"
+      },
+      {
+        "zh": "步行",
+        "en": "walk",
+        "note": "on foot 可作为方式状语，walk 可直接作谓语。"
+      },
+      {
+        "zh": "空气质量",
+        "en": "air quality",
+        "note": "improve air quality 表示改善空气质量。"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "为了鼓励绿色出行，越来越多的城市正在完善公共交通网络，增设公交站点和换乘设施。",
+        "en": "To encourage green travel, more and more cities are improving their public transport networks by adding bus stops and transfer facilities.",
+        "note": "开头说明目的，主句用进行时体现持续变化。"
+      },
+      {
+        "zh": "过去，一些居民从家到地铁站虽然距离不远，却不得不开车绕行。",
+        "en": "In the past, some residents had to take a detour by car even though they lived close to a metro station.",
+        "note": "抓住虽然与却的让步关系，英文只保留一个连接词。"
+      },
+      {
+        "zh": "如今，新建的自行车道将住宅区与车站连接起来，方便了人们的日常出行。",
+        "en": "Today, new bike lanes connect residential areas to stations, making daily travel easier.",
+        "note": "先译连接，再用分词结构补充结果。"
+      },
+      {
+        "zh": "不少人选择骑车或步行上班，私家车的使用也随之减少。",
+        "en": "Many people now cycle or walk to work, reducing the use of private cars.",
+        "note": "用两个并列动词表达出行方式，再交代结果。"
+      },
+      {
+        "zh": "这些变化不仅有利于改善空气质量，也为市民提供了更多锻炼身体的机会。",
+        "en": "These changes help improve air quality and give people more opportunities to exercise.",
+        "note": "两个积极影响可用并列谓语表达，不必逐字翻译关联词。"
+      },
+      {
+        "zh": "在改造旧城区时，规划人员还需要听取不同年龄群体的意见，以确保出行不便的人也能从中受益。",
+        "en": "When renovating older districts, planners also need to consult people of different ages to ensure that those with limited mobility benefit as well.",
+        "note": "先确定规划人员是动作主体，再用目的状语引出受益群体。"
+      }
+    ]
+  },
+  {
+    "id": "craft",
+    "topic": "传统手工艺与非遗传承",
+    "category": "传统文化",
+    "terms": [
+      {
+        "zh": "传统手工艺",
+        "en": "traditional crafts",
+        "note": "preserve traditional crafts 表示保护传统手工艺。"
+      },
+      {
+        "zh": "剪纸",
+        "en": "paper cutting",
+        "note": "the art of paper cutting 指剪纸艺术。"
+      },
+      {
+        "zh": "节日",
+        "en": "festival",
+        "note": "during festivals 用于描述节日期间的习俗。"
+      },
+      {
+        "zh": "图案",
+        "en": "pattern",
+        "note": "create patterns 表示创作图案，具体装饰图样也可用 designs。"
+      },
+      {
+        "zh": "手艺人",
+        "en": "artisan",
+        "note": "skilled artisans 强调技艺精湛。"
+      },
+      {
+        "zh": "文化遗产",
+        "en": "cultural heritage",
+        "note": "preserve cultural heritage，heritage 在此通常不可数。"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "剪纸是中国广受欢迎的传统手工艺之一，在许多地方都有悠久的历史。",
+        "en": "Paper cutting is one of China's most popular traditional crafts and has a long history in many parts of the country.",
+        "note": "注意表示其中之一时，后面的可数名词要用复数。"
+      },
+      {
+        "zh": "每逢节日，人们常把红色的剪纸贴在门窗上，表达对美好生活的向往。",
+        "en": "During festivals, people often put red paper cuttings on doors and windows to express their hopes for a better life.",
+        "note": "区分剪纸这门艺术与具体的剪纸作品。"
+      },
+      {
+        "zh": "一张普通的纸经过手艺人的巧手，就能变成花鸟等生动的图案。",
+        "en": "In the hands of an artisan, an ordinary sheet of paper can be turned into vivid designs of flowers and birds.",
+        "note": "纸作主语时可使用被动语态，生动描述变化。"
+      },
+      {
+        "zh": "如今，一些学校邀请当地手艺人走进课堂，向学生传授剪纸技巧，讲述图案背后的故事。",
+        "en": "Today, some schools invite local artisans into classrooms to teach students paper-cutting techniques and tell the stories behind the designs.",
+        "note": "用不定式表示邀请手艺人的目的。"
+      },
+      {
+        "zh": "通过亲手制作作品，孩子们能够更好地理解这项文化遗产的价值。",
+        "en": "By making their own paper cuttings, children can better appreciate the value of this cultural heritage.",
+        "note": "开头交代方式，理解价值也可处理为欣赏或认识价值。"
+      },
+      {
+        "zh": "如何在保留地方特色的基础上将传统图案融入现代设计，是许多年轻创作者正在探索的问题。",
+        "en": "Many young artists are exploring how to incorporate traditional patterns into modern designs while preserving their distinctive local features.",
+        "note": "可把中文后半句的创作者提前作主语，避免头重脚轻。"
+      }
+    ]
+  },
+  {
+    "id": "ai",
+    "topic": "人工智能与教育",
+    "category": "数字生活",
+    "terms": [
+      {
+        "zh": "人工智能",
+        "en": "artificial intelligence",
+        "note": "artificial intelligence tools 指人工智能工具。"
+      },
+      {
+        "zh": "学习进度",
+        "en": "learning progress",
+        "note": "track learning progress 表示跟踪学习进度。"
+      },
+      {
+        "zh": "练习材料",
+        "en": "practice materials",
+        "note": "provide practice materials 表示提供练习材料。"
+      },
+      {
+        "zh": "独立思考",
+        "en": "think independently",
+        "note": "the ability to think independently 表示独立思考的能力。"
+      },
+      {
+        "zh": "信息来源",
+        "en": "sources of information",
+        "note": "check the sources of information 表示核实信息来源。"
+      },
+      {
+        "zh": "教学方法",
+        "en": "teaching methods",
+        "note": "adapt teaching methods 表示调整教学方法。"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "近年来，人工智能逐渐应用于教育领域，为学生提供了新的学习方式。",
+        "en": "In recent years, artificial intelligence has increasingly been used in education, giving students new ways to learn.",
+        "note": "留意近年来对应的时态，用分词结构说明应用带来的结果。"
+      },
+      {
+        "zh": "有些学习软件可以根据学生的学习进度，推荐难度合适的练习材料。",
+        "en": "Some learning apps can recommend practice materials at an appropriate level based on each student's progress.",
+        "note": "找出推荐的宾语，再把依据放在句末。"
+      },
+      {
+        "zh": "遇到难题时，学生可以先独立思考，再借助这些工具检查自己的思路。",
+        "en": "When faced with a difficult problem, students can first think independently and then use these tools to check their reasoning.",
+        "note": "用先后顺序组织两个动作，注意思路的自然表达。"
+      },
+      {
+        "zh": "由于软件给出的答案并不总是准确，教师还应引导学生核实信息来源。",
+        "en": "Since the answers provided by these apps are not always accurate, teachers should also guide students in checking their sources of information.",
+        "note": "并不总是属于部分否定，注意否定词的位置。"
+      },
+      {
+        "zh": "教师也可以参考学生的反馈，及时调整教学方法，让课堂活动更符合学生的需要。",
+        "en": "Teachers can also use student feedback to adjust their teaching methods promptly so that classroom activities better meet students' needs.",
+        "note": "把参考处理为利用反馈，调整是目的。"
+      },
+      {
+        "zh": "这些工具能否真正提高学习效率，在很大程度上取决于使用者是否了解它们的优势和局限。",
+        "en": "Whether these tools can actually improve learning efficiency depends largely on whether users understand their strengths and limitations.",
+        "note": "用主语从句表达第一个能否，第二个是否作介词宾语。"
+      }
+    ]
+  },
+  {
+    "id": "ev",
+    "topic": "新能源汽车与充电网络",
+    "category": "绿色发展",
+    "terms": [
+      {
+        "zh": "新能源汽车",
+        "en": "new energy vehicle",
+        "note": "常用搭配 · drive a new energy vehicle"
+      },
+      {
+        "zh": "充电站",
+        "en": "charging station",
+        "note": "常用搭配 · build charging stations"
+      },
+      {
+        "zh": "高速公路",
+        "en": "expressway",
+        "note": "常用搭配 · along expressways"
+      },
+      {
+        "zh": "服务区",
+        "en": "service area",
+        "note": "常用搭配 · at a service area"
+      },
+      {
+        "zh": "停车位",
+        "en": "parking space",
+        "note": "常用搭配 · reserve a parking space"
+      },
+      {
+        "zh": "电网",
+        "en": "power grid",
+        "note": "常用搭配 · reduce pressure on the power grid"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "随着越来越多的家庭购买新能源汽车，方便充电成了人们普遍关心的问题。",
+        "en": "As more families buy new energy vehicles, easy access to charging has become a common concern.",
+        "note": "把方便充电转成名词短语作主语。"
+      },
+      {
+        "zh": "一些城市在居民区附近的商场和公共停车场增设了公共充电站，方便没有私人车库的车主。",
+        "en": "Some cities have added public charging stations at malls and public parking lots near residential areas for drivers without private garages.",
+        "note": "用介词短语说明受益对象。"
+      },
+      {
+        "zh": "在高速公路服务区，司机可以利用休息时间为汽车充电。",
+        "en": "At expressway service areas, drivers can charge their cars while taking a break.",
+        "note": "休息与充电同时发生，可用时间状语。"
+      },
+      {
+        "zh": "出发前，他们还可以通过手机查看沿途哪些充电站有空闲的停车位。",
+        "en": "Before setting off, they can also use their phones to check which stations along the route have parking spaces available.",
+        "note": "注意宾语从句的陈述语序。"
+      },
+      {
+        "zh": "鼓励车主在夜间充电，还有助于减轻白天电网的负担。",
+        "en": "Encouraging drivers to charge at night also helps ease pressure on the power grid during the day.",
+        "note": "用动名词短语作主语。"
+      },
+      {
+        "zh": "随着充电需求的增长，如何在城市和乡村之间合理分配有限的充电设施建设资金，值得进一步研究。",
+        "en": "As demand for charging grows, how best to allocate limited funds for charging infrastructure between urban and rural areas deserves further study.",
+        "note": "用疑问词加不定式作主语。"
+      }
+    ]
+  },
+  {
+    "id": "village",
+    "topic": "乡村振兴与农村电商",
+    "category": "乡村发展",
+    "terms": [
+      {
+        "zh": "乡村振兴",
+        "en": "rural revitalization",
+        "note": "常用搭配 · promote rural revitalization"
+      },
+      {
+        "zh": "电子商务",
+        "en": "e-commerce",
+        "note": "常用搭配 · develop rural e-commerce"
+      },
+      {
+        "zh": "农产品",
+        "en": "farm produce",
+        "note": "常用搭配 · sell fresh farm produce"
+      },
+      {
+        "zh": "直播",
+        "en": "live streaming",
+        "note": "常用搭配 · through live streaming"
+      },
+      {
+        "zh": "合作社",
+        "en": "cooperative",
+        "note": "常用搭配 · join a farmers' cooperative"
+      },
+      {
+        "zh": "冷链运输",
+        "en": "cold-chain transport",
+        "note": "常用搭配 · invest in cold-chain transport"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "在推进乡村振兴的过程中，电子商务为许多农户打开了新的销售渠道。",
+        "en": "As China promotes rural revitalization, e-commerce has opened up new sales channels for many farmers.",
+        "note": "把过程状语改写成时间从句。"
+      },
+      {
+        "zh": "过去，村民常常要把新鲜的农产品运到很远的集市上出售，有时还得在那里等上一整天。",
+        "en": "Villagers used to travel long distances to sell fresh farm produce at markets and sometimes had to wait there all day.",
+        "note": "用表示过去习惯的结构。"
+      },
+      {
+        "zh": "如今，一些回乡创业的年轻人通过直播，向城市居民介绍家乡的特产。",
+        "en": "Today, some young people who have returned home to start businesses use live streaming to introduce local specialties to city residents.",
+        "note": "用定语从句修饰年轻人。"
+      },
+      {
+        "zh": "当地的合作社负责统一包装货物，并根据订单安排冷链运输。",
+        "en": "Local cooperatives handle the packaging of goods and arrange cold-chain transport according to orders.",
+        "note": "把两个职责处理为并列谓语。"
+      },
+      {
+        "zh": "这样一来，即使是容易变质的水果，也能较快地送到消费者手中。",
+        "en": "As a result, even fruit that spoils easily can reach consumers quickly.",
+        "note": "突出结果，短从句说明水果特点。"
+      },
+      {
+        "zh": "要让农户从中持续受益，还需要帮助他们掌握分析不同地区市场需求和维护客户关系的技能。",
+        "en": "For farmers to benefit in the long run, they also need help learning to assess demand in different regions and maintain customer relationships.",
+        "note": "用目的状语引出长期受益。"
+      }
+    ]
+  },
+  {
+    "id": "rail",
+    "topic": "高铁网络与区域发展",
+    "category": "交通建设",
+    "terms": [
+      {
+        "zh": "高速铁路",
+        "en": "high-speed rail",
+        "note": "常用搭配 · expand the high-speed rail network"
+      },
+      {
+        "zh": "通勤",
+        "en": "commute",
+        "note": "常用搭配 · commute by train"
+      },
+      {
+        "zh": "邻近城市",
+        "en": "nearby city",
+        "note": "常用搭配 · travel to a nearby city"
+      },
+      {
+        "zh": "公交线路",
+        "en": "bus route",
+        "note": "常用搭配 · adjust bus routes"
+      },
+      {
+        "zh": "火车站",
+        "en": "train station",
+        "note": "常用搭配 · near the train station"
+      },
+      {
+        "zh": "当地经济",
+        "en": "local economy",
+        "note": "常用搭配 · boost the local economy"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "近年来，中国高速铁路网络不断扩大，许多城市之间的旅行时间明显缩短。",
+        "en": "In recent years, China's high-speed rail network has expanded, significantly cutting travel times between many cities.",
+        "note": "后半句可作结果状语。"
+      },
+      {
+        "zh": "对于每天乘车通勤的人来说，住在邻近城市也成了一种可行的选择。",
+        "en": "For people who commute by train every day, living in a nearby city has become a practical option.",
+        "note": "介词短语后接动名词主语。"
+      },
+      {
+        "zh": "为了方便乘客换乘，一些地方调整了连接火车站和市中心的公交线路。",
+        "en": "To make transfers easier, some places have adjusted bus routes linking train stations to city centers.",
+        "note": "用现在分词修饰线路。"
+      },
+      {
+        "zh": "周末，游客可以乘坐早班列车出发，当天晚上就能回到家中，无需在外过夜。",
+        "en": "On weekends, tourists can catch an early train and be back home the same evening without having to stay overnight.",
+        "note": "两个动作共用情态动词。"
+      },
+      {
+        "zh": "越来越多的游客给沿线小城带来了商机，也促进了当地经济的发展。",
+        "en": "Growing numbers of tourists bring business opportunities to small towns along the lines and boost the local economy.",
+        "note": "注意游客是复数主语。"
+      },
+      {
+        "zh": "不过，交通条件的改善能否转化为长期的经济优势，还取决于当地相关产业的整体发展水平。",
+        "en": "However, whether better transport can translate into lasting economic advantages also depends on the overall development of related local industries.",
+        "note": "能否引导主语从句。"
+      }
+    ]
+  },
+  {
+    "id": "solar",
+    "topic": "光伏发电与清洁能源",
+    "category": "绿色发展",
+    "terms": [
+      {
+        "zh": "太阳能",
+        "en": "solar energy",
+        "note": "常用搭配 · harness solar energy"
+      },
+      {
+        "zh": "光伏发电",
+        "en": "solar power generation",
+        "note": "常用搭配 · promote solar power generation"
+      },
+      {
+        "zh": "屋顶",
+        "en": "rooftop",
+        "note": "常用搭配 · on factory rooftops"
+      },
+      {
+        "zh": "电池板",
+        "en": "solar panel",
+        "note": "常用搭配 · install solar panels"
+      },
+      {
+        "zh": "清洁能源",
+        "en": "clean energy",
+        "note": "常用搭配 · switch to clean energy"
+      },
+      {
+        "zh": "储能设备",
+        "en": "energy storage equipment",
+        "note": "常用搭配 · install energy storage equipment"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "太阳能是一种重要的清洁能源，在中国许多地区都得到了广泛利用。",
+        "en": "Solar energy is an important source of clean energy widely used in many parts of China.",
+        "note": "后半句用过去分词修饰能源。"
+      },
+      {
+        "zh": "随着光伏发电成本的下降，一些工厂开始在屋顶安装太阳能电池板。",
+        "en": "As the cost of solar power generation falls, some factories have begun installing solar panels on their rooftops.",
+        "note": "注意下降的是成本。"
+      },
+      {
+        "zh": "在阳光充足的日子里，这些设备产生的电力可以满足工厂的部分生产需求。",
+        "en": "On sunny days, the electricity these panels generate can meet some of the factories' production needs.",
+        "note": "把设备发电作为定语从句。"
+      },
+      {
+        "zh": "然而，发电量会随着天气变化，而工厂在夜间也可能需要用电。",
+        "en": "However, power output varies with the weather, and factories may need electricity at night as well.",
+        "note": "注意发电量的名词表达。"
+      },
+      {
+        "zh": "为此，有些企业利用新安装的大型储能设备把白天多余的电力保存起来。",
+        "en": "To address this, some companies use newly installed large-scale energy storage equipment to store excess electricity generated during the day.",
+        "note": "交代措施目的和电力来源。"
+      },
+      {
+        "zh": "如果能根据天气预报灵活安排生产，企业就有机会在降低生产用电成本的同时减少能源浪费。",
+        "en": "By adjusting production schedules to weather forecasts, companies may be able to cut electricity costs in production while reducing energy waste.",
+        "note": "将条件改写为方式状语。"
+      }
+    ]
+  },
+  {
+    "id": "elder",
+    "topic": "社区养老与助餐服务",
+    "category": "民生保障",
+    "terms": [
+      {
+        "zh": "人口老龄化",
+        "en": "population aging",
+        "note": "常用搭配 · respond to population aging"
+      },
+      {
+        "zh": "社区食堂",
+        "en": "community canteen",
+        "note": "常用搭配 · open a community canteen"
+      },
+      {
+        "zh": "老年人",
+        "en": "older people",
+        "note": "常用搭配 · support older people"
+      },
+      {
+        "zh": "营养均衡",
+        "en": "nutritionally balanced",
+        "note": "常用搭配 · nutritionally balanced meals"
+      },
+      {
+        "zh": "志愿者",
+        "en": "volunteer",
+        "note": "常用搭配 · recruit volunteers"
+      },
+      {
+        "zh": "送餐服务",
+        "en": "meal delivery service",
+        "note": "常用搭配 · offer a meal delivery service"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "随着人口老龄化程度的加深，如何照顾好独自生活的老年人日益受到关注。",
+        "en": "As the population ages, more attention is being paid to how best to care for older people living alone.",
+        "note": "将关注转换成被动结构。"
+      },
+      {
+        "zh": "一些居民区利用闲置的房屋开设了社区食堂，为附近的老人提供价格合理、营养均衡的午餐。",
+        "en": "Some neighborhoods have turned unused buildings into community canteens that serve affordable, nutritionally balanced lunches to older residents nearby.",
+        "note": "用两个并列形容词修饰午餐。"
+      },
+      {
+        "zh": "食堂每天都会更换菜单，还会根据老人的意见调整饭菜的口味。",
+        "en": "The canteens change their menus daily and adjust the seasoning in response to feedback from older diners.",
+        "note": "根据意见可用介词短语。"
+      },
+      {
+        "zh": "对于行动不便的老人，社区还组织志愿者提供上门送餐服务。",
+        "en": "Communities also organize volunteers to deliver meals to the homes of older people with limited mobility.",
+        "note": "将送餐服务译成具体动作。"
+      },
+      {
+        "zh": "在这里用餐，老人既能省去做饭的麻烦，又有机会和邻居聊天。",
+        "en": "Eating here saves older people the trouble of cooking and gives them a chance to chat with neighbors.",
+        "note": "用一个主语带两个并列谓语。"
+      },
+      {
+        "zh": "要使这样的服务长期维持下去，社区需要兼顾老人的支付能力和食堂日常运营的实际成本。",
+        "en": "To sustain these services, communities need to consider both what older people can afford and the actual day-to-day costs of running a canteen.",
+        "note": "兼顾连接两个宾语，注意结构清晰。"
+      }
+    ]
+  },
+  {
+    "id": "museum",
+    "topic": "数字博物馆与文物保护",
+    "category": "文化传承",
+    "terms": [
+      {
+        "zh": "博物馆",
+        "en": "museum",
+        "note": "常用搭配 · visit a museum"
+      },
+      {
+        "zh": "文物",
+        "en": "cultural relic",
+        "note": "常用搭配 · preserve cultural relics"
+      },
+      {
+        "zh": "高清图像",
+        "en": "high-resolution image",
+        "note": "常用搭配 · capture high-resolution images"
+      },
+      {
+        "zh": "展览",
+        "en": "exhibition",
+        "note": "常用搭配 · hold an online exhibition"
+      },
+      {
+        "zh": "研究人员",
+        "en": "researcher",
+        "note": "常用搭配 · a team of researchers"
+      },
+      {
+        "zh": "文化遗产",
+        "en": "cultural heritage",
+        "note": "常用搭配 · protect cultural heritage"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "过去，想要仔细欣赏一件珍贵的文物，人们往往需要亲自前往博物馆。",
+        "en": "In the past, people often had to visit a museum in person to take a close look at a precious cultural relic.",
+        "note": "目的放在句尾更自然。"
+      },
+      {
+        "zh": "如今，借助高清图像，观众在家中就能看清古代绘画中的细小人物和景物。",
+        "en": "Today, high-resolution images allow viewers to see tiny figures and details of the landscape in ancient paintings from home.",
+        "note": "让图像作主语。"
+      },
+      {
+        "zh": "有些线上展览还配有语音讲解，帮助观众了解每件展品背后的故事。",
+        "en": "Some online exhibitions also offer audio guides that help visitors discover the story behind each exhibit.",
+        "note": "用关系从句说明讲解的作用。"
+      },
+      {
+        "zh": "研究人员可以比较不同时期拍摄的照片，及时发现文物表面的变化。",
+        "en": "Researchers can compare photographs taken at different times to detect changes on the surface of relics early.",
+        "note": "照片后面用过去分词。"
+      },
+      {
+        "zh": "这些数字技术为保护文化遗产提供了新的手段，也拉近了公众与历史的距离。",
+        "en": "These digital technologies offer new ways to protect cultural heritage and bring history closer to the public.",
+        "note": "拉近距离可意译为让历史更贴近公众。"
+      },
+      {
+        "zh": "如何在准确展示文物细节的同时保留参观实体博物馆所带来的独特体验，仍值得探索。",
+        "en": "How to show the details of artifacts accurately while preserving the unique experience of visiting a museum in person remains an open question.",
+        "note": "用疑问词和不定式统领全句。"
+      }
+    ]
+  },
+  {
+    "id": "space",
+    "topic": "航天探索与科普教育",
+    "category": "科技创新",
+    "terms": [
+      {
+        "zh": "空间站",
+        "en": "space station",
+        "note": "常用搭配 · aboard a space station"
+      },
+      {
+        "zh": "宇航员",
+        "en": "astronaut",
+        "note": "常用搭配 · train astronauts"
+      },
+      {
+        "zh": "太空实验",
+        "en": "space experiment",
+        "note": "常用搭配 · conduct space experiments"
+      },
+      {
+        "zh": "水滴",
+        "en": "water droplet",
+        "note": "常用搭配 · a floating water droplet"
+      },
+      {
+        "zh": "物理知识",
+        "en": "knowledge of physics",
+        "note": "常用搭配 · apply knowledge of physics"
+      },
+      {
+        "zh": "科学探索",
+        "en": "scientific exploration",
+        "note": "常用搭配 · encourage scientific exploration"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "通过从中国空间站传回的画面，学生们可以看到宇航员在太空中怎样生活和工作。",
+        "en": "Footage from China's space station shows students how astronauts live and work in space.",
+        "note": "可以将画面作为主语。"
+      },
+      {
+        "zh": "在一次太空实验中，宇航员轻轻推了一下漂浮在空中的水滴，让学生观察它的运动。",
+        "en": "In a space experiment, an astronaut gently pushed a floating water droplet so students could observe its motion.",
+        "note": "区分实验动作和观察目的。"
+      },
+      {
+        "zh": "老师也可以带领学生在教室里做类似的实验，并比较两种环境下的结果。",
+        "en": "Teachers can guide students through similar experiments in the classroom and compare the results in the two environments.",
+        "note": "带领做实验可用引导结构。"
+      },
+      {
+        "zh": "这种直观的教学方式让课本上抽象的物理知识变得更容易理解。",
+        "en": "This visual approach makes abstract concepts in physics textbooks easier to understand.",
+        "note": "使用使役动词加宾补。"
+      },
+      {
+        "zh": "亲眼看到这些奇妙的现象，也能激发孩子们对科学探索的兴趣。",
+        "en": "Seeing these fascinating phenomena firsthand can also spark children's interest in scientific exploration.",
+        "note": "注意现象的复数形式。"
+      },
+      {
+        "zh": "如果能鼓励学生提出自己的假设并尝试验证，太空课堂的影响就有望延伸到日常学习之中。",
+        "en": "If students are encouraged to form and test their own hypotheses, lessons from space may influence their everyday learning too.",
+        "note": "条件句可以使用被动语态。"
+      }
+    ]
+  },
+  {
+    "id": "wetland",
+    "topic": "湿地修复与候鸟保护",
+    "category": "生态文明",
+    "terms": [
+      {
+        "zh": "湿地",
+        "en": "wetland",
+        "note": "常用搭配 · restore wetlands"
+      },
+      {
+        "zh": "候鸟",
+        "en": "migratory bird",
+        "note": "常用搭配 · observe migratory birds"
+      },
+      {
+        "zh": "栖息地",
+        "en": "habitat",
+        "note": "常用搭配 · protect natural habitats"
+      },
+      {
+        "zh": "水质",
+        "en": "water quality",
+        "note": "常用搭配 · monitor water quality"
+      },
+      {
+        "zh": "观鸟",
+        "en": "birdwatching",
+        "note": "常用搭配 · go birdwatching"
+      },
+      {
+        "zh": "生物多样性",
+        "en": "biodiversity",
+        "note": "常用搭配 · conserve biodiversity"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "每年秋天，大量候鸟在飞往南方的途中，都会在中国沿海的湿地停留一段时间。",
+        "en": "Every autumn, large numbers of migratory birds stop for a while in China's coastal wetlands on their way south.",
+        "note": "途中可以放在主句之后。"
+      },
+      {
+        "zh": "这些地方为长途飞行的鸟类提供了丰富的食物和安全的栖息地。",
+        "en": "These areas provide birds traveling long distances with abundant food and safe habitats.",
+        "note": "注意提供某物的搭配。"
+      },
+      {
+        "zh": "为了改善当地水质，有关部门清理了河道，并在岸边种植了多种本地植物。",
+        "en": "To improve local water quality, the authorities have cleared river channels and planted various native species along the banks.",
+        "note": "本地植物可用本土物种表达。"
+      },
+      {
+        "zh": "游客可以在指定区域内观鸟，避免靠得太近而打扰正在休息的鸟群。",
+        "en": "Visitors can go birdwatching in designated areas to avoid disturbing resting flocks by getting too close.",
+        "note": "注意避免后面接动名词。"
+      },
+      {
+        "zh": "保护这些湿地，对于维护整个地区的生物多样性具有十分重要的意义。",
+        "en": "Protecting these wetlands is vital to conserving biodiversity across the region.",
+        "note": "重要意义可简化为形容词。"
+      },
+      {
+        "zh": "由于候鸟在迁徙途中往往会经过多个国家，保护工作还需要沿途各地之间的密切合作。",
+        "en": "Since migratory birds often cross several countries, conservation also requires close cooperation among communities along their routes.",
+        "note": "先译原因再译需要合作。"
+      }
+    ]
+  },
+  {
+    "id": "trade",
+    "topic": "跨境电商与中国品牌",
+    "category": "对外开放",
+    "terms": [
+      {
+        "zh": "跨境电商",
+        "en": "cross-border e-commerce",
+        "note": "常用搭配 · engage in cross-border e-commerce"
+      },
+      {
+        "zh": "中小企业",
+        "en": "small and medium-sized enterprises",
+        "note": "常用搭配 · support small and medium-sized enterprises"
+      },
+      {
+        "zh": "海外市场",
+        "en": "overseas market",
+        "note": "常用搭配 · enter overseas markets"
+      },
+      {
+        "zh": "当地语言",
+        "en": "local language",
+        "note": "常用搭配 · speak the local language"
+      },
+      {
+        "zh": "售后服务",
+        "en": "after-sales service",
+        "note": "常用搭配 · improve after-sales service"
+      },
+      {
+        "zh": "品牌形象",
+        "en": "brand image",
+        "note": "常用搭配 · build a strong brand image"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "跨境电商的发展使越来越多的中国中小企业有机会直接进入海外市场。",
+        "en": "The growth of cross-border e-commerce has given more Chinese small and medium-sized enterprises direct access to overseas markets.",
+        "note": "把使有机会译为提供渠道。"
+      },
+      {
+        "zh": "过去，企业往往需要通过多家中间商，才能把商品卖给国外的消费者。",
+        "en": "In the past, companies often had to work with several intermediaries to sell products to consumers abroad.",
+        "note": "先交代必要条件再写目的。"
+      },
+      {
+        "zh": "如今，商家可以在网上用当地语言介绍产品的特点，并及时回答顾客的问题。",
+        "en": "Today, sellers can describe product features online in the local language and promptly answer customers' questions.",
+        "note": "注意两个动作的并列关系。"
+      },
+      {
+        "zh": "有些企业还在海外设立了维修中心，使顾客能够享受更方便的售后服务。",
+        "en": "Some companies have also set up repair centers abroad to make after-sales service more accessible.",
+        "note": "用不定式说明设立中心的目的。"
+      },
+      {
+        "zh": "优质的产品和可靠的服务有助于中国企业在国际市场上树立良好的品牌形象。",
+        "en": "Quality products and reliable service help Chinese businesses build a positive brand image in international markets.",
+        "note": "注意并列主语决定谓语形式。"
+      },
+      {
+        "zh": "面对不同地区消费者的多样化需求，企业还需要在保持自身特色的基础上不断调整经营策略。",
+        "en": "To meet the varied needs of consumers across regions, companies must keep adapting their business strategies while retaining their distinctive features.",
+        "note": "用目的状语代替面对。"
+      }
+    ]
+  },
+  {
+    "id": "farm",
+    "topic": "智慧农业与粮食生产",
+    "category": "乡村发展",
+    "terms": [
+      {
+        "zh": "粮食生产",
+        "en": "grain production",
+        "note": "常用搭配 · increase grain production"
+      },
+      {
+        "zh": "传感器",
+        "en": "sensor",
+        "note": "常用搭配 · install sensors"
+      },
+      {
+        "zh": "土壤",
+        "en": "soil",
+        "note": "常用搭配 · improve soil quality"
+      },
+      {
+        "zh": "灌溉",
+        "en": "irrigation",
+        "note": "常用搭配 · an irrigation system"
+      },
+      {
+        "zh": "农业技术",
+        "en": "agricultural technology",
+        "note": "常用搭配 · adopt modern agricultural technology"
+      },
+      {
+        "zh": "水资源",
+        "en": "water resources",
+        "note": "常用搭配 · conserve water resources"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "在中国的一些粮食生产基地，农民正尝试利用现代农业技术来管理大片农田。",
+        "en": "In some of China's grain-producing regions, farmers are trying to use modern agricultural technology to manage large areas of farmland.",
+        "note": "基地可按语境译成产区。"
+      },
+      {
+        "zh": "埋在田里的传感器可以随时测量土壤中的水分，并把相关数据发送到农民的手机上。",
+        "en": "Sensors buried in the fields can measure soil moisture at any time and send the data to farmers' phones.",
+        "note": "用过去分词说明传感器位置。"
+      },
+      {
+        "zh": "根据这些信息，农民可以判断哪些地块需要浇水以及需要多少水。",
+        "en": "With this information, farmers can tell which plots need watering and how much water they need.",
+        "note": "两个疑问从句作并列宾语。"
+      },
+      {
+        "zh": "当土壤过于干燥时，自动灌溉系统就会打开阀门，给作物补充水分。",
+        "en": "When the soil gets too dry, the automatic irrigation system opens valves to water the crops.",
+        "note": "用动词表达给作物补充水分。"
+      },
+      {
+        "zh": "这种做法既能节约宝贵的水资源，又能减少农民每天在田间花费的时间。",
+        "en": "This approach conserves valuable water resources and reduces the time farmers spend in the fields each day.",
+        "note": "时间后接省略关系词的从句。"
+      },
+      {
+        "zh": "为了使更多小农户也能从中受益，一些地方正在探索由多家农户共同使用设备的办法。",
+        "en": "To help more smallholders benefit, some areas are exploring ways for several farming households to share equipment.",
+        "note": "用不定式结构说明共同使用的主体。"
+      }
+    ]
+  },
+  {
+    "id": "sports",
+    "topic": "全民健身与公共空间",
+    "category": "健康中国",
+    "terms": [
+      {
+        "zh": "全民健身",
+        "en": "fitness for all",
+        "note": "常用搭配 · promote fitness for all"
+      },
+      {
+        "zh": "健身设施",
+        "en": "fitness facilities",
+        "note": "常用搭配 · provide fitness facilities"
+      },
+      {
+        "zh": "公共空间",
+        "en": "public space",
+        "note": "常用搭配 · make use of public space"
+      },
+      {
+        "zh": "步道",
+        "en": "walking trail",
+        "note": "常用搭配 · along a walking trail"
+      },
+      {
+        "zh": "体育场馆",
+        "en": "sports venue",
+        "note": "常用搭配 · open sports venues to the public"
+      },
+      {
+        "zh": "体育锻炼",
+        "en": "physical exercise",
+        "note": "常用搭配 · get regular physical exercise"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "为了推动全民健身，许多城市正在利用居民区附近的公共空间增设健身设施。",
+        "en": "To promote fitness for all, many cities are adding fitness facilities in public spaces near residential areas.",
+        "note": "以目的状语开头，突出政策目标。"
+      },
+      {
+        "zh": "过去很少有人使用的桥下空地，如今被改造成了篮球场和乒乓球活动区。",
+        "en": "Once little used, the space under bridges has been converted into basketball courts and table tennis areas.",
+        "note": "使用被动语态突出空间变化。"
+      },
+      {
+        "zh": "沿河修建的步道把几个公园连接起来，为喜欢散步的人提供了更多选择。",
+        "en": "Walking trails built along the river connect several parks, giving walkers more options.",
+        "note": "用分词短语表达结果。"
+      },
+      {
+        "zh": "一些学校还在周末和节假日向周边居民免费开放校内的体育场馆。",
+        "en": "Some schools also open their sports venues to local residents free of charge on weekends and holidays.",
+        "note": "免费可作状语放在对象之后。"
+      },
+      {
+        "zh": "居民不用走很远就能找到适合自己的运动场地，更容易坚持参加体育锻炼。",
+        "en": "Residents can find suitable places nearby, making it easier to get regular physical exercise.",
+        "note": "不用走很远可以直接译为在附近。"
+      },
+      {
+        "zh": "在规划这些设施时，设计人员也需要考虑不同年龄人群的需要以及周围居民的休息时间。",
+        "en": "When planning these facilities, designers must also consider the needs of different age groups and the hours when nearby residents rest.",
+        "note": "用时间定语从句说明休息时段。"
+      }
+    ]
+  },
+  {
+    "id": "tea",
+    "topic": "中国茶文化与国际交流",
+    "category": "传统文化",
+    "terms": [
+      {
+        "zh": "茶文化",
+        "en": "tea culture",
+        "note": "常用搭配 · experience Chinese tea culture"
+      },
+      {
+        "zh": "茶叶",
+        "en": "tea leaves",
+        "note": "常用搭配 · pick tea leaves"
+      },
+      {
+        "zh": "制茶技艺",
+        "en": "tea-making techniques",
+        "note": "常用搭配 · pass down tea-making techniques"
+      },
+      {
+        "zh": "茶园",
+        "en": "tea plantation",
+        "note": "常用搭配 · visit a tea plantation"
+      },
+      {
+        "zh": "待客",
+        "en": "welcome guests",
+        "note": "常用搭配 · welcome guests with tea"
+      },
+      {
+        "zh": "文化交流",
+        "en": "cultural exchange",
+        "note": "常用搭配 · promote cultural exchange"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "茶在中国人的日常生活中占有重要地位，一杯热茶也是许多家庭待客的传统方式。",
+        "en": "Tea plays an important role in daily life in China, and many families traditionally welcome guests with a cup of hot tea.",
+        "note": "把待客的方式转为动作。"
+      },
+      {
+        "zh": "由于各地气候和土壤条件不同，不同地区出产的茶叶在香气和味道上各有特色。",
+        "en": "Differences in climate and soil give teas from different regions distinctive aromas and flavors.",
+        "note": "用原因作主语，注意茶的种类可数。"
+      },
+      {
+        "zh": "在一些山区，当地的制茶技艺由一代又一代的茶农传承至今。",
+        "en": "In some mountainous areas, local tea-making techniques have been passed down through generations of tea growers.",
+        "note": "传承至今用现在完成时的被动语态。"
+      },
+      {
+        "zh": "如今，外国游客也可以走进茶园，跟着茶农亲手采摘和加工新鲜的茶叶。",
+        "en": "Today, foreign visitors can also visit tea plantations and learn to pick and process fresh tea leaves alongside farmers.",
+        "note": "亲手体验可通过具体动词体现。"
+      },
+      {
+        "zh": "这种亲身体验让游客更加了解中国茶文化，也为各国人民之间的文化交流创造了机会。",
+        "en": "This hands-on experience deepens visitors' understanding of Chinese tea culture and creates opportunities for cultural exchange among people from different countries.",
+        "note": "了解可转成名词作宾语。"
+      },
+      {
+        "zh": "随着越来越多的年轻人尝试把传统茶饮与现代生活方式相结合，茶文化也在不断焕发新的活力。",
+        "en": "Chinese tea culture continues to gain fresh vitality as more young people try to blend traditional tea drinks with modern lifestyles.",
+        "note": "先译主句，再交代背景变化。"
+      }
+    ]
+  },
+  {
+    "id": "library",
+    "topic": "全民阅读与城市书房",
+    "category": "公共文化",
+    "terms": [
+      {
+        "zh": "全民阅读",
+        "en": "reading for all",
+        "note": "常用搭配 · promote reading for all"
+      },
+      {
+        "zh": "城市书房",
+        "en": "urban reading room",
+        "note": "常用搭配 · open an urban reading room"
+      },
+      {
+        "zh": "图书馆",
+        "en": "library",
+        "note": "常用搭配 · a public library"
+      },
+      {
+        "zh": "借书证",
+        "en": "library card",
+        "note": "常用搭配 · apply for a library card"
+      },
+      {
+        "zh": "自助设备",
+        "en": "self-service machine",
+        "note": "常用搭配 · use a self-service machine"
+      },
+      {
+        "zh": "读书会",
+        "en": "book club",
+        "note": "常用搭配 · join a book club"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "为了推动全民阅读，一些城市在地铁站附近和居民区内设立了小型城市书房。",
+        "en": "To promote reading for all, some cities have opened small urban reading rooms near subway stations and in residential areas.",
+        "note": "注意两个地点与介词的搭配。"
+      },
+      {
+        "zh": "与大型公共图书馆相比，这些书房虽然面积不大，却更加贴近居民的日常生活。",
+        "en": "Though smaller than large public libraries, these reading rooms fit more easily into residents' daily routines.",
+        "note": "用让步结构处理比较关系。"
+      },
+      {
+        "zh": "读者只需一张借书证，就可以通过自助设备借阅和归还自己喜欢的图书。",
+        "en": "With just a library card, readers can borrow and return their favorite books using a self-service machine.",
+        "note": "把只需转成方式状语。"
+      },
+      {
+        "zh": "有的书房一直开放到深夜，给白天忙于工作的人提供了安静的阅读环境。",
+        "en": "Some stay open until late at night, providing a quiet place to read for people who are busy at work during the day.",
+        "note": "持续开放用系动词和形容词。"
+      },
+      {
+        "zh": "周末举办的读书会还让兴趣相投的邻居有机会认识彼此，分享阅读心得。",
+        "en": "Weekend book clubs also give like-minded neighbors a chance to meet and share their thoughts on books.",
+        "note": "兴趣相投可用复合形容词。"
+      },
+      {
+        "zh": "在决定购买哪些新书时，管理人员会参考借阅记录和读者的建议，使有限的经费得到更有效的利用。",
+        "en": "When choosing new books, staff consult borrowing records and readers' suggestions to make better use of limited funds.",
+        "note": "将哪些新书简化为选择新书。"
+      }
+    ]
+  },
+  {
+    "id": "recycle",
+    "topic": "家电以旧换新与资源回收",
+    "category": "循环经济",
+    "terms": [
+      {
+        "zh": "以旧换新",
+        "en": "trade-in",
+        "note": "常用搭配 · a trade-in program"
+      },
+      {
+        "zh": "家电",
+        "en": "home appliance",
+        "note": "常用搭配 · replace old home appliances"
+      },
+      {
+        "zh": "回收",
+        "en": "recycle",
+        "note": "常用搭配 · recycle old appliances"
+      },
+      {
+        "zh": "节能",
+        "en": "energy-efficient",
+        "note": "常用搭配 · energy-efficient products"
+      },
+      {
+        "zh": "零部件",
+        "en": "components",
+        "note": "常用搭配 · reuse components"
+      },
+      {
+        "zh": "原材料",
+        "en": "raw materials",
+        "note": "常用搭配 · save raw materials"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "随着家电以旧换新活动的开展，许多家庭开始考虑更换家中使用多年的电器。",
+        "en": "As trade-in programs for home appliances expand, many families are considering replacing appliances they have used for years.",
+        "note": "考虑之后用动名词，补充使用时长。"
+      },
+      {
+        "zh": "消费者购买节能冰箱时，可以把旧冰箱交给商家，从而少付一部分钱。",
+        "en": "When buying an energy-efficient refrigerator, consumers can trade in their old one for a discount.",
+        "note": "用折扣表达少付一部分钱。"
+      },
+      {
+        "zh": "有些商家会在送新货上门的同时运走旧家电，省去了顾客自己搬运的麻烦。",
+        "en": "Some retailers collect old appliances when delivering new ones, saving customers the trouble of moving them.",
+        "note": "运走和送货同时进行。"
+      },
+      {
+        "zh": "在专门的回收中心，工作人员会仔细检查这些电器，分出仍然可以使用的零部件。",
+        "en": "At dedicated recycling centers, workers inspect the appliances carefully and sort out components that can still be used.",
+        "note": "用定语从句限定可用部件。"
+      },
+      {
+        "zh": "将剩下的金属和塑料加工后重新利用，有助于减少对新原材料的需求。",
+        "en": "Processing and reusing the remaining metals and plastics helps reduce demand for new raw materials.",
+        "note": "将两个相连步骤视为一道工序。"
+      },
+      {
+        "zh": "要让更多消费者愿意参与其中，还需要进一步简化办理手续，并向公众说明旧家电的最终去向。",
+        "en": "Simplifying procedures further and telling the public what ultimately happens to old appliances could encourage more consumers to take part.",
+        "note": "去向可用宾语从句表达。"
+      }
+    ]
+  },
+  {
+    "id": "tour",
+    "topic": "入境旅游与便利支付",
+    "category": "对外开放",
+    "terms": [
+      {
+        "zh": "入境旅游",
+        "en": "inbound tourism",
+        "note": "常用搭配 · promote inbound tourism"
+      },
+      {
+        "zh": "境外游客",
+        "en": "overseas visitors",
+        "note": "常用搭配 · welcome overseas visitors"
+      },
+      {
+        "zh": "移动支付",
+        "en": "mobile payment",
+        "note": "常用搭配 · mobile payment services"
+      },
+      {
+        "zh": "银行卡",
+        "en": "bank card",
+        "note": "常用搭配 · link a bank card"
+      },
+      {
+        "zh": "现金",
+        "en": "cash",
+        "note": "常用搭配 · pay in cash"
+      },
+      {
+        "zh": "旅游景点",
+        "en": "tourist attraction",
+        "note": "常用搭配 · visit a tourist attraction"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "随着入境旅游的发展，如何让境外游客在中国更方便地付款，受到了越来越多的关注。",
+        "en": "As inbound tourism grows, more attention is being paid to making payments easier for overseas visitors in China.",
+        "note": "把如何让转换成动名词短语。"
+      },
+      {
+        "zh": "在中国的许多城市，人们早已习惯使用手机购买商品和支付交通费用。",
+        "en": "In many Chinese cities, people have long been used to buying goods and paying for transport with their phones.",
+        "note": "区分习惯于和过去常常。"
+      },
+      {
+        "zh": "如今，游客也可以把自己的银行卡绑定到手机应用上，体验移动支付的便利。",
+        "en": "Visitors can now link their bank cards to a smartphone app and enjoy the convenience of mobile payments.",
+        "note": "绑定关系用介词连接。"
+      },
+      {
+        "zh": "对于习惯使用现金的游客，一些机场还提供了多种外币兑换服务。",
+        "en": "For visitors who prefer cash, some airports also offer a range of currency exchange services.",
+        "note": "注意兑换服务的名词搭配。"
+      },
+      {
+        "zh": "在热门旅游景点，工作人员还会用多种语言向游客介绍各种付款方式。",
+        "en": "At popular tourist attractions, staff also explain the different payment options to visitors in several languages.",
+        "note": "说明的内容和对象次序要清楚。"
+      },
+      {
+        "zh": "这些看似细小的变化既能改善游客的旅行体验，又有助于当地商家更好地满足国际顾客的需求。",
+        "en": "These seemingly small changes can improve visitors' travel experiences and help local businesses better meet the needs of international customers.",
+        "note": "用副词修饰细小，并列两种效果。"
+      }
+    ]
+  },
+  {
+    "id": "job",
+    "topic": "高校毕业生与就业服务",
+    "category": "教育就业",
+    "terms": [
+      {
+        "zh": "高校毕业生",
+        "en": "university graduates",
+        "note": "常用搭配 · recruit university graduates"
+      },
+      {
+        "zh": "招聘会",
+        "en": "job fair",
+        "note": "常用搭配 · attend a job fair"
+      },
+      {
+        "zh": "用人单位",
+        "en": "employer",
+        "note": "常用搭配 · meet potential employers"
+      },
+      {
+        "zh": "实习机会",
+        "en": "internship opportunity",
+        "note": "常用搭配 · offer internship opportunities"
+      },
+      {
+        "zh": "求职者",
+        "en": "job seeker",
+        "note": "常用搭配 · support job seekers"
+      },
+      {
+        "zh": "职业规划",
+        "en": "career planning",
+        "note": "常用搭配 · advice on career planning"
+      }
+    ],
+    "sentences": [
+      {
+        "zh": "每年毕业季，许多大学都会举办校园招聘会，帮助高校毕业生寻找合适的工作。",
+        "en": "During graduation season each year, many universities hold campus job fairs to help graduates find suitable jobs.",
+        "note": "目的用不定式，避免重复大学。"
+      },
+      {
+        "zh": "在招聘会上，学生可以与用人单位面对面交流，了解不同岗位的具体要求。",
+        "en": "At these fairs, students can speak with employers face to face and learn about the specific requirements of different positions.",
+        "note": "用并列谓语写出交流和了解。"
+      },
+      {
+        "zh": "一些企业还为尚未毕业的学生提供实习机会，让他们提前体验真实的工作环境。",
+        "en": "Some companies also offer internship opportunities to current students, giving them an early taste of a real workplace.",
+        "note": "未毕业学生可简化为在校生。"
+      },
+      {
+        "zh": "学校的就业指导中心会邀请有经验的老师，帮助求职者修改简历和准备面试。",
+        "en": "University career centers invite experienced teachers to help job seekers revise their resumes and prepare for interviews.",
+        "note": "两个动作共用帮助结构。"
+      },
+      {
+        "zh": "这些服务能够帮助年轻人认识自己的优势，从而做出更加合理的职业规划。",
+        "en": "These services can help young people recognize their strengths and make more informed career plans.",
+        "note": "合理的规划可从充分了解信息的角度表达。"
+      },
+      {
+        "zh": "随着新兴行业不断发展，学校还需要定期更新课程内容，使学生掌握的技能更符合市场的实际需求。",
+        "en": "As emerging industries develop, universities also need to update courses regularly so that students' skills better match actual market needs.",
+        "note": "用目的从句说明课程更新的意义。"
+      }
+    ]
+  }
+]

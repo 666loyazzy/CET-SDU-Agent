@@ -1,0 +1,879 @@
+[
+ {
+  "id": "cet4-2025-06-1",
+  "no": 46,
+  "proof": "1.1",
+  "decoy": "1.2",
+  "paras": {
+   "1": {
+    "1.1": "New research suggests that pandas may be at risk of dying out because they are too comfortable.",
+    "1.2": "Experts say too much happiness can stop the bears from searching for new mates."
+   },
+   "2": {
+    "2.1": "Environmentalists have long believed that building roads or homes near the bears may threaten their survival by \"reducing or fragmenting their natural: habitats\", The Times reported.",
+    "2.2": "But the new research suggests that a \"modest degree of discomfort and fragmentation\" may actually help preserve panda populations."
+   },
+   "3": {
+    "3.1": "The research was conducted by scientists from Michigan State University.",
+    "3.2": "It concluded that pandas fail to wander off in search of new mates if they find their habitat too comfortable, resulting in a lack of vital genetic diversity."
+   },
+   "4": {
+    "4.1": "For their study—outlined in a paper in the journal Conservation Biology—the team looked at genetic diversity and spread among a Chinese panda population.",
+    "4.2": "The ideal level of perfectly livable habitat was found to be only 80% of an area, with the remainder either too harsh or too affected by human activity."
+   },
+   "5": {
+    "5.1": "The experts concluded that pandas should ideally \"be happy enough to thrive, but not so content that they don't want to move around and find new mates\"."
+   },
+   "6": {
+    "6.1": "Their conclusions about what The Guardian described as this \"sweet spot\" are in line with the so-called Goldilocks principle: that there can be just the right amount of something.",
+    "6.2": "The concept has been applied to a wide range of disciplines, from developmental psychology to economics and engineering."
+   },
+   "7": {
+    "7.1": "Claudio Sillero, a professor of conservation biology at Oxford University, told the newspaper that the new findings could have implications beyond panda conservation."
+   },
+   "8": {
+    "8.1": "\"Most large animals that eat meat live in increasingly fragmented landscapes,\" said Sillero, who was not involved in the research.",
+    "8.2": "\"It may well be that the messy nature of their relationship with human efforts induces more animals to scatter or travel further, and might result in greater genetic connectivity and enhanced population persistence.\""
+   },
+   "9": {
+    "9.1": "The most recent count of pandas found that there were more than 1,800 left in the wild, putting them on the list of vulnerable, but not endangered, species."
+   }
+  },
+  "question": "What do we learn from new research about pandas?",
+  "key": "D",
+  "options": {
+   "A": "They are losing habitat due to the building of roads and houses.",
+   "B": "They have stopped seeking new mates for reproduction.",
+   "C": "They may not adapt to the fragmentation of their habitat.",
+   "D": "They may cease to exist as a result of enjoying too good a life."
+  },
+  "tag": "四级　2025 年 6 月第一套",
+  "url": "BV1ZtLq6kEzK/?p=14&t=400",
+  "focus": [
+   "new research",
+   "pandas"
+  ],
+  "clue": "题目限定了研究来源。圈出哪项研究，再判断它提出的结论有多确定。",
+  "why": "原文把生活过于舒适与灭绝风险联系起来，选项保留了 may 的语气。",
+  "reject": {
+   "A": "第 2 段前半是环保人士长期以来的观点。",
+   "B": "can 表示可能，have stopped 把它写成已经发生。",
+   "C": "研究提出适度的栖息地分隔可能有帮助。"
+  },
+  "star": 25,
+  "target": "cease to exist",
+  "words": [
+   "dying out",
+   "searching for",
+   "preserve"
+  ],
+  "right": 0,
+  "trap": "语气",
+  "tactic": "先看研究结论有多确定。",
+  "explain": "may 保留了可能性，have stopped 说成了既成事实。",
+  "context": null,
+  "title": "Passage One"
+ },
+ {
+  "id": "cet6-2024-12-2",
+  "no": 46,
+  "proof": "2.4",
+  "decoy": "2.1",
+  "paras": {
+   "1": {
+    "1.1": "With population increases and global urbanisation ever accelerating, much attention is focused on the sustainability of our cities and scarce attention is paid to the countryside."
+   },
+   "2": {
+    "2.1": "Rural life is associated with closely-knit communities, sense of belonging, and a simple, tranquil life.",
+    "2.2": "Yet whilst some or all of these elements exist in the countryside, so do conservatism and a lack of employment opportunities.",
+    "2.3": "And it is mostly due to the latter that rural communities are suffering.",
+    "2.4": "Attracted by the improved economics of urban areas, country-dwellers across the world are moving out, contributing to the excessive crowdedness of densely populated cities, and leaving the countryside in desolation."
+   },
+   "3": {
+    "3.1": "So how can the countryside ensure its survival among these changes; or should it at all?",
+    "3.2": "Due to both the distance between residences and facilities and often intermittent public transport, those living in the countryside are heavier automobile users.",
+    "3.3": "Rural dwellers also use more energy maintaining their mostly detached buildings.",
+    "3.4": "We may be piled up like boxes in the city, but this brings energy efficiency that the countryside cannot match.",
+    "3.5": "Rural energy requirements result in higher carbon emissions per person than in the city, so it is actually irresponsible to endorse such a lifestyle choice."
+   },
+   "4": {
+    "4.1": "Protecting the countryside is a hot topic.",
+    "4.2": "Those who have made their fortunes in the city often buy second homes in the countryside, visiting intermittently for a sample of a supposedly simple life.",
+    "4.3": "The side-effect of this is that house prices are pushed up due to increased demand, leaving them unaffordable for local people.",
+    "4.4": "A solution has yet to be found for this challenge, for market forces are further forcing residents out of the countryside.",
+    "4.5": "For those who believe in rural preservation, this is deplorable."
+   },
+   "5": {
+    "5.1": "Whilst an idealised view of the countryside is common, the reality is that rural life has continuously evolved.",
+    "5.2": "Industrialisation brought an increase in divisions of labour, changing social links between rural people.",
+    "5.3": "The internet has introduced once foreign cultures into the countryside.",
+    "5.4": "Improved travel connections and affordability have made the world more accessible, creating a \"global village\".",
+    "5.5": "Considering these changes, surely an evolving countryside is inevitable."
+   },
+   "6": {
+    "6.1": "Perhaps the countryside should also prepare itself for massive population increases in the future.",
+    "6.2": "With cities across the world growing rapidly, how will the current urban generation respond to the inevitable social changes of mass urbanisation?",
+    "6.3": "Will the longing for a simpler life become stronger, fueling a rural renaissance?"
+   },
+   "7": {
+    "7.1": "As the world continues to urbanise, the voices calling for rural preservation may well grow louder.",
+    "7.2": "But change is inevitable.",
+    "7.3": "We know that the world is going to see new cities emerging from the dust and current cities growing into megacities, but the future of the countryside is less clear."
+   }
+  },
+  "question": "What has become of the rural areas nowadays?",
+  "key": "A",
+  "options": {
+   "A": "They are becoming somewhat deserted.",
+   "B": "They are being increasingly urbanised.",
+   "C": "They are closely-knit communities.",
+   "D": "They are haunted by conservatism."
+  },
+  "tag": "六级　2024 年 12 月第二套",
+  "url": "BV1peGL6JESE/?p=22&t=500",
+  "focus": [
+   "rural areas",
+   "nowadays"
+  ],
+  "clue": "题目问乡村如今变成了什么样。先分清“人们对乡村的印象”和“乡村正在发生的变化”。",
+  "why": "人口流向城市，乡村因此显得冷清。名词 desolation 被改写成形容词 deserted。",
+  "reject": {
+   "B": "城市化是全文背景，文中描述的是人口迁出。",
+   "C": "这是转折前对乡村生活的常见印象。",
+   "D": "保守观念在段中出现，作者随后把焦点放在就业和人口外流上。"
+  },
+  "star": 0,
+  "target": "deserted",
+  "words": [
+   "closely-knit",
+   "desolation",
+   "urbanisation"
+  ],
+  "right": 1,
+  "trap": "转折",
+  "tactic": "读 Yet 之后，找出人口迁出的结果。",
+  "explain": "乡村的常见印象和当下的变化要分开看。",
+  "context": null,
+  "title": "Passage One"
+ },
+ {
+  "id": "cet6-2025-12-3",
+  "no": 36,
+  "proof": "Q.3",
+  "decoy": "P.6",
+  "paras": {
+   "A": {
+    "A.1": "Timed traffic lights are set according to schedules that are supposed to coordinate with peak traffic hours.",
+    "A.2": "Cities need to monitor and update signal light time schedules at least every two years to keep these systems effective.",
+    "A.3": "In Los Angeles, California, an ambitious project to go a step further and synchronize(使同步) every red light in Los Angeles cost over 400 million dollars.",
+    "A.4": "Ask a resident of the city and they are likely to agree that saving time on the road is well worth it.",
+    "A.5": "If implemented nationwide, synchronization could shave 10% off traffic congestion(堵塞) and 20% off air pollution.",
+    "A.6": "Congestion costs time, money, and lives.",
+    "A.7": "Big data can help improve how millions of people safely share the road.",
+    "A.8": "However, none of this would be possible without the traffic light!"
+   },
+   "B": {
+    "B.1": "The first traffic light was invented in London in the 1860's, but it was hardly recognizable — or effective.",
+    "B.2": "It had been adapted from the railroad signal system by a railway manager, John Peak Knight, in 1868.",
+    "B.3": "The railroads used red gas lights at night to signal stops and green gas lights during the daytime.",
+    "B.4": "Knight installed a similar gas light, semaphore(臂板信号) system near London's Westminster Bridge in December of 1868."
+   },
+   "C": {
+    "C.1": "The life of the first traffic light signal was short-lived.",
+    "C.2": "A gas leak caused one of the signal lights to explode on its police officer operator within a month of being installed."
+   },
+   "D": {
+    "D.1": "Automating traffic signals stalled after the London incident.",
+    "D.2": "Forty years passed before cars crowding city streets urged the development of traffic lights in the United States.",
+    "D.3": "London would not see another traffic light until 1929."
+   },
+   "E": {
+    "E.1": "The United States is a car culture like no other country.",
+    "E.2": "Unlike most European cities that started urban planning when horses were high-tech, many cities in the United States were designed around urban sprawl, suburban tracts, and motor cars."
+   },
+   "F": {
+    "F.1": "As traffic and cities grew, so did the race to solve growing traffic problems.",
+    "F.2": "The first traffic signals were semaphores.",
+    "F.3": "Semaphores are towers with moving arms signaling for traffic to stop or go.",
+    "F.4": "They could be manual or automatic.",
+    "F.5": "There was no consistent design.",
+    "F.6": "Various models were invented and put into place in cities as the need arose."
+   },
+   "G": {
+    "G.1": "In 1912, Lester Wire was a police officer exhausted by traffic at Main Street and 200 South.",
+    "G.2": "He developed a manually switched stop light.",
+    "G.3": "The four-sided box, raised on a ten-foot pole, looked like a birdhouse and was operated manually by an officer.",
+    "G.4": "The officer would flip a switch to change between the dipped red and green lights."
+   },
+   "H": {
+    "H.1": "Like the 1910 semaphore, the first electric signal used words.",
+    "H.2": "However, the words were no longer written on arms that raised and fell.",
+    "H.3": "The words \"stop\" or \"move\" were on lights.",
+    "H.4": "The posts lit up on each of four corner-posts around an intersection(十字路口).",
+    "H.5": "It was not automated, though.",
+    "H.6": "A booth with an operator was required to flip the switches."
+   },
+   "I": {
+    "I.1": "The system allowed police officers to move from the middle of the street to a corner.",
+    "I.2": "From that vantage(有利地位), an officer could oversee the crowd.",
+    "I.3": "If an emergency vehicle came, the officer could flip a switch and clear the intersection by triggering all red lights.",
+    "I.4": "The emergency vehicle could now pass effortlessly.",
+    "I.5": "Finally, in San Francisco the first red and green electric light system that could be operated automatically (or manually) was introduced in 1917."
+   },
+   "J": {
+    "J.1": "In 1920, the first three-color light system was introduced in Detroit — also known as Motor City, USA.",
+    "J.2": "The evolution of traffic light signals could not have a more appropriate context than Motor City.",
+    "J.3": "Ford Motor Company was founded in Detroit in 1903 (and other motor companies followed).",
+    "J.4": "Ford made cars affordable for more common people, rather than the wealthy, by creating larger scale factory production."
+   },
+   "K": {
+    "K.1": "Stop and go were insufficient for the new volumes of cars zooming through intersections.",
+    "K.2": "Streets were full of new numbers of cars in addition to delivery wagons, bustling crowds, bicycles, horse-drawn carriages, and street cars.",
+    "K.3": "The introduction of the cautionary yellow light helped increase driver safety, decreasing accidents that come from running red lights."
+   },
+   "L": {
+    "L.1": "Stop lights were incredibly important in chaotic city streets.",
+    "L.2": "Crosswalks weren't even introduced until 1951.",
+    "L.3": "The first pedestrian fatality in the United States was in 1899."
+   },
+   "M": {
+    "M.1": "The development of the modern traffic light may have started in London, but it grew up in the United States.",
+    "M.2": "In Cleveland, an African-American inventor named Garrett Morgan came up with an affordable, patented traffic signal.",
+    "M.3": "The yellow light made intersections safer than the old stop and go system.",
+    "M.4": "The new design was inexpensive enough that it allowed the installation of a lot more lights."
+   },
+   "N": {
+    "N.1": "Morgan sold the patent to General Electric — and the spread of the traffic light was green lighted.",
+    "N.2": "Green means go.",
+    "N.3": "It is that simple, but it's still best to check both ways for oncoming traffic that may not be paying attention or is running the light.",
+    "N.4": "Yellow means slow down and prepare to stop.",
+    "N.5": "It does not mean full-throttle(全速) ahead.",
+    "N.6": "While you may get away with gunning it into the intersection, running a yellow can lead to tickets and dangerous accidents.",
+    "N.7": "Red lights are a clear and consistent warning to stop.",
+    "N.8": "Even where right turns are allowed on red lights, you must come to a complete stop before turning right.",
+    "N.9": "You must also yield to any through traffic, which has the right of way.",
+    "N.10": "In most states and cities, you can take a right on red unless otherwise indicated.",
+    "N.11": "New York City does not allow a right on red."
+   },
+   "O": {
+    "O.1": "Red arrows mean you cannot turn right on a red in most states.",
+    "O.2": "The green arrow, in these cases, is the only time you can make the turn.",
+    "O.3": "However, you can take a right on a red arrow after a full stop in the states of Illinois, Kansas, Louisiana, Maryland, Michigan, New Hampshire, North Dakota, Oregon, South Carolina, Utah, Washington State and Wyoming."
+   },
+   "P": {
+    "P.1": "Flashing Red is the same as a stop sign, generally used at four-way intersections where there is minimal traffic.",
+    "P.2": "When arriving at a flashing red light, make a full and complete stop.",
+    "P.3": "Flashing Red Arrows similarly mean to stop and then proceed to take the turn.",
+    "P.4": "Flashing Yellow lights mean yield or signal caution, like outside of a fire station.",
+    "P.5": "There are no all-direction flashing yellow lights, since it is prohibited in the United States.",
+    "P.6": "If you have a flashing yellow light, you are to yield to oncoming traffic."
+   },
+   "Q": {
+    "Q.1": "Flashing Yellow Arrows are part of a four-signal traffic light.",
+    "Q.2": "These are used in some states after a protected green turn signal, or arrow, but before a steady yellow arrow.",
+    "Q.3": "When a flashing yellow arrow is shown, you can take the turn after yielding to pedestrians and traffic.",
+    "Q.4": "Steady Yellow Arrows maintain the normal yellow light caution in three-light signals, meaning to stop or prepare to stop.",
+    "Q.5": "In a four-signal system that has a flashing yellow arrow, the steady yellow arrow is a signal that the yield period is ending.",
+    "Q.6": "The red arrow is about to start.",
+    "Q.7": "Vehicles should stop if safely possible.",
+    "Q.8": "Traffic tickets are possible for running a steady yellow arrow."
+   },
+   "R": {
+    "R.1": "Traffic light meaning is fairly consistent across the board with various deviations.",
+    "R.2": "Green means it's safe to proceed (though you should still exercise caution).",
+    "R.3": "Yellow means caution and yield.",
+    "R.4": "Red means danger and stop.",
+    "R.5": "Always drive defensively and obey traffic signals."
+   }
+  },
+  "question": "Upon seeing a flashing yellow arrow, a driver should let pedestrians and traffic pass first before taking the turn.",
+  "key": "Q",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": "",
+   "E": "",
+   "F": "",
+   "G": "",
+   "H": "",
+   "I": "",
+   "J": "",
+   "K": "",
+   "L": "",
+   "M": "",
+   "N": "",
+   "O": "",
+   "P": "",
+   "Q": "",
+   "R": ""
+  },
+  "tag": "六级　2025 年 12 月第三套",
+  "url": "BV1cLEh6uELa/",
+  "focus": [
+   "flashing yellow arrow",
+   "pedestrians and traffic",
+   "before taking the turn"
+  ],
+  "clue": "把陈述拆成信号、让行对象和动作顺序。哪一个词可以把这道题和普通黄灯区分开？",
+  "why": "证据句同时写明闪烁的黄色箭头、行人与车辆，以及让行后转弯的顺序。",
+  "reject": {
+   "K": "讲黄灯带来的安全变化。",
+   "M": "比较新旧信号系统。",
+   "P": "普通闪黄灯只提到对向车流，提到转弯的另一句讲的是红色箭头。"
+  },
+  "star": 13,
+  "target": "let … pass first",
+  "words": [
+   "proceed to take the turn",
+   "signal caution",
+   "after yielding"
+  ],
+  "right": 2,
+  "trap": "顺序",
+  "tactic": "核对灯的形状、让行对象和先后。",
+  "explain": "before 和 after 互换了叙述起点，动作顺序相同。",
+  "context": null,
+  "title": "The History and Meaning of Colored Traffic Lights"
+ },
+ {
+  "id": "cet6-2025-12-3",
+  "no": 43,
+  "proof": "K.3",
+  "decoy": "M.3",
+  "paras": {
+   "A": {
+    "A.1": "Timed traffic lights are set according to schedules that are supposed to coordinate with peak traffic hours.",
+    "A.2": "Cities need to monitor and update signal light time schedules at least every two years to keep these systems effective.",
+    "A.3": "In Los Angeles, California, an ambitious project to go a step further and synchronize(使同步) every red light in Los Angeles cost over 400 million dollars.",
+    "A.4": "Ask a resident of the city and they are likely to agree that saving time on the road is well worth it.",
+    "A.5": "If implemented nationwide, synchronization could shave 10% off traffic congestion(堵塞) and 20% off air pollution.",
+    "A.6": "Congestion costs time, money, and lives.",
+    "A.7": "Big data can help improve how millions of people safely share the road.",
+    "A.8": "However, none of this would be possible without the traffic light!"
+   },
+   "B": {
+    "B.1": "The first traffic light was invented in London in the 1860's, but it was hardly recognizable — or effective.",
+    "B.2": "It had been adapted from the railroad signal system by a railway manager, John Peak Knight, in 1868.",
+    "B.3": "The railroads used red gas lights at night to signal stops and green gas lights during the daytime.",
+    "B.4": "Knight installed a similar gas light, semaphore(臂板信号) system near London's Westminster Bridge in December of 1868."
+   },
+   "C": {
+    "C.1": "The life of the first traffic light signal was short-lived.",
+    "C.2": "A gas leak caused one of the signal lights to explode on its police officer operator within a month of being installed."
+   },
+   "D": {
+    "D.1": "Automating traffic signals stalled after the London incident.",
+    "D.2": "Forty years passed before cars crowding city streets urged the development of traffic lights in the United States.",
+    "D.3": "London would not see another traffic light until 1929."
+   },
+   "E": {
+    "E.1": "The United States is a car culture like no other country.",
+    "E.2": "Unlike most European cities that started urban planning when horses were high-tech, many cities in the United States were designed around urban sprawl, suburban tracts, and motor cars."
+   },
+   "F": {
+    "F.1": "As traffic and cities grew, so did the race to solve growing traffic problems.",
+    "F.2": "The first traffic signals were semaphores.",
+    "F.3": "Semaphores are towers with moving arms signaling for traffic to stop or go.",
+    "F.4": "They could be manual or automatic.",
+    "F.5": "There was no consistent design.",
+    "F.6": "Various models were invented and put into place in cities as the need arose."
+   },
+   "G": {
+    "G.1": "In 1912, Lester Wire was a police officer exhausted by traffic at Main Street and 200 South.",
+    "G.2": "He developed a manually switched stop light.",
+    "G.3": "The four-sided box, raised on a ten-foot pole, looked like a birdhouse and was operated manually by an officer.",
+    "G.4": "The officer would flip a switch to change between the dipped red and green lights."
+   },
+   "H": {
+    "H.1": "Like the 1910 semaphore, the first electric signal used words.",
+    "H.2": "However, the words were no longer written on arms that raised and fell.",
+    "H.3": "The words \"stop\" or \"move\" were on lights.",
+    "H.4": "The posts lit up on each of four corner-posts around an intersection(十字路口).",
+    "H.5": "It was not automated, though.",
+    "H.6": "A booth with an operator was required to flip the switches."
+   },
+   "I": {
+    "I.1": "The system allowed police officers to move from the middle of the street to a corner.",
+    "I.2": "From that vantage(有利地位), an officer could oversee the crowd.",
+    "I.3": "If an emergency vehicle came, the officer could flip a switch and clear the intersection by triggering all red lights.",
+    "I.4": "The emergency vehicle could now pass effortlessly.",
+    "I.5": "Finally, in San Francisco the first red and green electric light system that could be operated automatically (or manually) was introduced in 1917."
+   },
+   "J": {
+    "J.1": "In 1920, the first three-color light system was introduced in Detroit — also known as Motor City, USA.",
+    "J.2": "The evolution of traffic light signals could not have a more appropriate context than Motor City.",
+    "J.3": "Ford Motor Company was founded in Detroit in 1903 (and other motor companies followed).",
+    "J.4": "Ford made cars affordable for more common people, rather than the wealthy, by creating larger scale factory production."
+   },
+   "K": {
+    "K.1": "Stop and go were insufficient for the new volumes of cars zooming through intersections.",
+    "K.2": "Streets were full of new numbers of cars in addition to delivery wagons, bustling crowds, bicycles, horse-drawn carriages, and street cars.",
+    "K.3": "The introduction of the cautionary yellow light helped increase driver safety, decreasing accidents that come from running red lights."
+   },
+   "L": {
+    "L.1": "Stop lights were incredibly important in chaotic city streets.",
+    "L.2": "Crosswalks weren't even introduced until 1951.",
+    "L.3": "The first pedestrian fatality in the United States was in 1899."
+   },
+   "M": {
+    "M.1": "The development of the modern traffic light may have started in London, but it grew up in the United States.",
+    "M.2": "In Cleveland, an African-American inventor named Garrett Morgan came up with an affordable, patented traffic signal.",
+    "M.3": "The yellow light made intersections safer than the old stop and go system.",
+    "M.4": "The new design was inexpensive enough that it allowed the installation of a lot more lights."
+   },
+   "N": {
+    "N.1": "Morgan sold the patent to General Electric — and the spread of the traffic light was green lighted.",
+    "N.2": "Green means go.",
+    "N.3": "It is that simple, but it's still best to check both ways for oncoming traffic that may not be paying attention or is running the light.",
+    "N.4": "Yellow means slow down and prepare to stop.",
+    "N.5": "It does not mean full-throttle(全速) ahead.",
+    "N.6": "While you may get away with gunning it into the intersection, running a yellow can lead to tickets and dangerous accidents.",
+    "N.7": "Red lights are a clear and consistent warning to stop.",
+    "N.8": "Even where right turns are allowed on red lights, you must come to a complete stop before turning right.",
+    "N.9": "You must also yield to any through traffic, which has the right of way.",
+    "N.10": "In most states and cities, you can take a right on red unless otherwise indicated.",
+    "N.11": "New York City does not allow a right on red."
+   },
+   "O": {
+    "O.1": "Red arrows mean you cannot turn right on a red in most states.",
+    "O.2": "The green arrow, in these cases, is the only time you can make the turn.",
+    "O.3": "However, you can take a right on a red arrow after a full stop in the states of Illinois, Kansas, Louisiana, Maryland, Michigan, New Hampshire, North Dakota, Oregon, South Carolina, Utah, Washington State and Wyoming."
+   },
+   "P": {
+    "P.1": "Flashing Red is the same as a stop sign, generally used at four-way intersections where there is minimal traffic.",
+    "P.2": "When arriving at a flashing red light, make a full and complete stop.",
+    "P.3": "Flashing Red Arrows similarly mean to stop and then proceed to take the turn.",
+    "P.4": "Flashing Yellow lights mean yield or signal caution, like outside of a fire station.",
+    "P.5": "There are no all-direction flashing yellow lights, since it is prohibited in the United States.",
+    "P.6": "If you have a flashing yellow light, you are to yield to oncoming traffic."
+   },
+   "Q": {
+    "Q.1": "Flashing Yellow Arrows are part of a four-signal traffic light.",
+    "Q.2": "These are used in some states after a protected green turn signal, or arrow, but before a steady yellow arrow.",
+    "Q.3": "When a flashing yellow arrow is shown, you can take the turn after yielding to pedestrians and traffic.",
+    "Q.4": "Steady Yellow Arrows maintain the normal yellow light caution in three-light signals, meaning to stop or prepare to stop.",
+    "Q.5": "In a four-signal system that has a flashing yellow arrow, the steady yellow arrow is a signal that the yield period is ending.",
+    "Q.6": "The red arrow is about to start.",
+    "Q.7": "Vehicles should stop if safely possible.",
+    "Q.8": "Traffic tickets are possible for running a steady yellow arrow."
+   },
+   "R": {
+    "R.1": "Traffic light meaning is fairly consistent across the board with various deviations.",
+    "R.2": "Green means it's safe to proceed (though you should still exercise caution).",
+    "R.3": "Yellow means caution and yield.",
+    "R.4": "Red means danger and stop.",
+    "R.5": "Always drive defensively and obey traffic signals."
+   }
+  },
+  "question": "When the warning yellow light was introduced, driving became safer and traffic accidents reduced.",
+  "key": "K",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": "",
+   "E": "",
+   "F": "",
+   "G": "",
+   "H": "",
+   "I": "",
+   "J": "",
+   "K": "",
+   "L": "",
+   "M": "",
+   "N": "",
+   "O": "",
+   "P": "",
+   "Q": "",
+   "R": ""
+  },
+  "tag": "六级　2025 年 12 月第三套",
+  "url": "BV1cLEh6uELa/",
+  "focus": [
+   "warning yellow light",
+   "safer",
+   "accidents reduced"
+  ],
+  "clue": "题干用 and 连接两个结果。把两项都圈起来，留意看起来很像原文的表达。",
+  "why": "K 把安全性提高和闯红灯引发的事故减少都写了出来。",
+  "reject": {
+   "M": "只说路口更安全，缺少事故减少这一项。",
+   "P": "说明闪烁信号的含义。",
+   "Q": "说明箭头信号与让行顺序。"
+  },
+  "star": 6,
+  "target": "accidents reduced",
+  "words": [
+   "decreasing accidents",
+   "inexpensive enough",
+   "safer"
+  ],
+  "right": 0,
+  "trap": "双条件",
+  "tactic": "and 前后各有一个结果，找到两项才够。",
+  "explain": "仅找到 safer 只满足第一个条件。",
+  "context": null,
+  "title": "The History and Meaning of Colored Traffic Lights"
+ },
+ {
+  "id": "cet6-2025-12-3",
+  "no": 38,
+  "proof": "A.4",
+  "decoy": "M.4",
+  "paras": {
+   "A": {
+    "A.1": "Timed traffic lights are set according to schedules that are supposed to coordinate with peak traffic hours.",
+    "A.2": "Cities need to monitor and update signal light time schedules at least every two years to keep these systems effective.",
+    "A.3": "In Los Angeles, California, an ambitious project to go a step further and synchronize(使同步) every red light in Los Angeles cost over 400 million dollars.",
+    "A.4": "Ask a resident of the city and they are likely to agree that saving time on the road is well worth it.",
+    "A.5": "If implemented nationwide, synchronization could shave 10% off traffic congestion(堵塞) and 20% off air pollution.",
+    "A.6": "Congestion costs time, money, and lives.",
+    "A.7": "Big data can help improve how millions of people safely share the road.",
+    "A.8": "However, none of this would be possible without the traffic light!"
+   },
+   "B": {
+    "B.1": "The first traffic light was invented in London in the 1860's, but it was hardly recognizable — or effective.",
+    "B.2": "It had been adapted from the railroad signal system by a railway manager, John Peak Knight, in 1868.",
+    "B.3": "The railroads used red gas lights at night to signal stops and green gas lights during the daytime.",
+    "B.4": "Knight installed a similar gas light, semaphore(臂板信号) system near London's Westminster Bridge in December of 1868."
+   },
+   "C": {
+    "C.1": "The life of the first traffic light signal was short-lived.",
+    "C.2": "A gas leak caused one of the signal lights to explode on its police officer operator within a month of being installed."
+   },
+   "D": {
+    "D.1": "Automating traffic signals stalled after the London incident.",
+    "D.2": "Forty years passed before cars crowding city streets urged the development of traffic lights in the United States.",
+    "D.3": "London would not see another traffic light until 1929."
+   },
+   "E": {
+    "E.1": "The United States is a car culture like no other country.",
+    "E.2": "Unlike most European cities that started urban planning when horses were high-tech, many cities in the United States were designed around urban sprawl, suburban tracts, and motor cars."
+   },
+   "F": {
+    "F.1": "As traffic and cities grew, so did the race to solve growing traffic problems.",
+    "F.2": "The first traffic signals were semaphores.",
+    "F.3": "Semaphores are towers with moving arms signaling for traffic to stop or go.",
+    "F.4": "They could be manual or automatic.",
+    "F.5": "There was no consistent design.",
+    "F.6": "Various models were invented and put into place in cities as the need arose."
+   },
+   "G": {
+    "G.1": "In 1912, Lester Wire was a police officer exhausted by traffic at Main Street and 200 South.",
+    "G.2": "He developed a manually switched stop light.",
+    "G.3": "The four-sided box, raised on a ten-foot pole, looked like a birdhouse and was operated manually by an officer.",
+    "G.4": "The officer would flip a switch to change between the dipped red and green lights."
+   },
+   "H": {
+    "H.1": "Like the 1910 semaphore, the first electric signal used words.",
+    "H.2": "However, the words were no longer written on arms that raised and fell.",
+    "H.3": "The words \"stop\" or \"move\" were on lights.",
+    "H.4": "The posts lit up on each of four corner-posts around an intersection(十字路口).",
+    "H.5": "It was not automated, though.",
+    "H.6": "A booth with an operator was required to flip the switches."
+   },
+   "I": {
+    "I.1": "The system allowed police officers to move from the middle of the street to a corner.",
+    "I.2": "From that vantage(有利地位), an officer could oversee the crowd.",
+    "I.3": "If an emergency vehicle came, the officer could flip a switch and clear the intersection by triggering all red lights.",
+    "I.4": "The emergency vehicle could now pass effortlessly.",
+    "I.5": "Finally, in San Francisco the first red and green electric light system that could be operated automatically (or manually) was introduced in 1917."
+   },
+   "J": {
+    "J.1": "In 1920, the first three-color light system was introduced in Detroit — also known as Motor City, USA.",
+    "J.2": "The evolution of traffic light signals could not have a more appropriate context than Motor City.",
+    "J.3": "Ford Motor Company was founded in Detroit in 1903 (and other motor companies followed).",
+    "J.4": "Ford made cars affordable for more common people, rather than the wealthy, by creating larger scale factory production."
+   },
+   "K": {
+    "K.1": "Stop and go were insufficient for the new volumes of cars zooming through intersections.",
+    "K.2": "Streets were full of new numbers of cars in addition to delivery wagons, bustling crowds, bicycles, horse-drawn carriages, and street cars.",
+    "K.3": "The introduction of the cautionary yellow light helped increase driver safety, decreasing accidents that come from running red lights."
+   },
+   "L": {
+    "L.1": "Stop lights were incredibly important in chaotic city streets.",
+    "L.2": "Crosswalks weren't even introduced until 1951.",
+    "L.3": "The first pedestrian fatality in the United States was in 1899."
+   },
+   "M": {
+    "M.1": "The development of the modern traffic light may have started in London, but it grew up in the United States.",
+    "M.2": "In Cleveland, an African-American inventor named Garrett Morgan came up with an affordable, patented traffic signal.",
+    "M.3": "The yellow light made intersections safer than the old stop and go system.",
+    "M.4": "The new design was inexpensive enough that it allowed the installation of a lot more lights."
+   },
+   "N": {
+    "N.1": "Morgan sold the patent to General Electric — and the spread of the traffic light was green lighted.",
+    "N.2": "Green means go.",
+    "N.3": "It is that simple, but it's still best to check both ways for oncoming traffic that may not be paying attention or is running the light.",
+    "N.4": "Yellow means slow down and prepare to stop.",
+    "N.5": "It does not mean full-throttle(全速) ahead.",
+    "N.6": "While you may get away with gunning it into the intersection, running a yellow can lead to tickets and dangerous accidents.",
+    "N.7": "Red lights are a clear and consistent warning to stop.",
+    "N.8": "Even where right turns are allowed on red lights, you must come to a complete stop before turning right.",
+    "N.9": "You must also yield to any through traffic, which has the right of way.",
+    "N.10": "In most states and cities, you can take a right on red unless otherwise indicated.",
+    "N.11": "New York City does not allow a right on red."
+   },
+   "O": {
+    "O.1": "Red arrows mean you cannot turn right on a red in most states.",
+    "O.2": "The green arrow, in these cases, is the only time you can make the turn.",
+    "O.3": "However, you can take a right on a red arrow after a full stop in the states of Illinois, Kansas, Louisiana, Maryland, Michigan, New Hampshire, North Dakota, Oregon, South Carolina, Utah, Washington State and Wyoming."
+   },
+   "P": {
+    "P.1": "Flashing Red is the same as a stop sign, generally used at four-way intersections where there is minimal traffic.",
+    "P.2": "When arriving at a flashing red light, make a full and complete stop.",
+    "P.3": "Flashing Red Arrows similarly mean to stop and then proceed to take the turn.",
+    "P.4": "Flashing Yellow lights mean yield or signal caution, like outside of a fire station.",
+    "P.5": "There are no all-direction flashing yellow lights, since it is prohibited in the United States.",
+    "P.6": "If you have a flashing yellow light, you are to yield to oncoming traffic."
+   },
+   "Q": {
+    "Q.1": "Flashing Yellow Arrows are part of a four-signal traffic light.",
+    "Q.2": "These are used in some states after a protected green turn signal, or arrow, but before a steady yellow arrow.",
+    "Q.3": "When a flashing yellow arrow is shown, you can take the turn after yielding to pedestrians and traffic.",
+    "Q.4": "Steady Yellow Arrows maintain the normal yellow light caution in three-light signals, meaning to stop or prepare to stop.",
+    "Q.5": "In a four-signal system that has a flashing yellow arrow, the steady yellow arrow is a signal that the yield period is ending.",
+    "Q.6": "The red arrow is about to start.",
+    "Q.7": "Vehicles should stop if safely possible.",
+    "Q.8": "Traffic tickets are possible for running a steady yellow arrow."
+   },
+   "R": {
+    "R.1": "Traffic light meaning is fairly consistent across the board with various deviations.",
+    "R.2": "Green means it's safe to proceed (though you should still exercise caution).",
+    "R.3": "Yellow means caution and yield.",
+    "R.4": "Red means danger and stop.",
+    "R.5": "Always drive defensively and obey traffic signals."
+   }
+  },
+  "question": "Residents of an American city tend to share the opinion that time saved on the road justifies the cost of upgrading its traffic light system.",
+  "key": "A",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": "",
+   "E": "",
+   "F": "",
+   "G": "",
+   "H": "",
+   "I": "",
+   "J": "",
+   "K": "",
+   "L": "",
+   "M": "",
+   "N": "",
+   "O": "",
+   "P": "",
+   "Q": "",
+   "R": ""
+  },
+  "tag": "六级　2025 年 12 月第三套",
+  "url": "BV1cLEh6uELa/?t=650",
+  "focus": [
+   "Residents",
+   "time saved",
+   "justifies the cost"
+  ],
+  "clue": "找出谁在评价、节省了什么、是否值得。",
+  "why": "先提改造费用，再写当地人认为出行省下的时间值得这笔支出。",
+  "reject": {
+   "B": "讲设计的历史来源。",
+   "C": "讲设备寿命。",
+   "M": "介绍成本低，没有居民对节约时间的评价。"
+  },
+  "star": 36,
+  "target": "justifies the cost",
+  "words": [
+   "cost over 400 million dollars",
+   "well worth it",
+   "short-lived"
+  ],
+  "right": 1,
+  "trap": "指代",
+  "tactic": "看看 it 指代的具体花费，再回头判断态度。",
+  "explain": "问的是居民对花费的态度，金额本身无法说明态度。",
+  "context": "A.3",
+  "title": "The History and Meaning of Colored Traffic Lights"
+ },
+ {
+  "id": "cet6-2025-12-3",
+  "no": 44,
+  "proof": "B.2",
+  "decoy": "C.1",
+  "paras": {
+   "A": {
+    "A.1": "Timed traffic lights are set according to schedules that are supposed to coordinate with peak traffic hours.",
+    "A.2": "Cities need to monitor and update signal light time schedules at least every two years to keep these systems effective.",
+    "A.3": "In Los Angeles, California, an ambitious project to go a step further and synchronize(使同步) every red light in Los Angeles cost over 400 million dollars.",
+    "A.4": "Ask a resident of the city and they are likely to agree that saving time on the road is well worth it.",
+    "A.5": "If implemented nationwide, synchronization could shave 10% off traffic congestion(堵塞) and 20% off air pollution.",
+    "A.6": "Congestion costs time, money, and lives.",
+    "A.7": "Big data can help improve how millions of people safely share the road.",
+    "A.8": "However, none of this would be possible without the traffic light!"
+   },
+   "B": {
+    "B.1": "The first traffic light was invented in London in the 1860's, but it was hardly recognizable — or effective.",
+    "B.2": "It had been adapted from the railroad signal system by a railway manager, John Peak Knight, in 1868.",
+    "B.3": "The railroads used red gas lights at night to signal stops and green gas lights during the daytime.",
+    "B.4": "Knight installed a similar gas light, semaphore(臂板信号) system near London's Westminster Bridge in December of 1868."
+   },
+   "C": {
+    "C.1": "The life of the first traffic light signal was short-lived.",
+    "C.2": "A gas leak caused one of the signal lights to explode on its police officer operator within a month of being installed."
+   },
+   "D": {
+    "D.1": "Automating traffic signals stalled after the London incident.",
+    "D.2": "Forty years passed before cars crowding city streets urged the development of traffic lights in the United States.",
+    "D.3": "London would not see another traffic light until 1929."
+   },
+   "E": {
+    "E.1": "The United States is a car culture like no other country.",
+    "E.2": "Unlike most European cities that started urban planning when horses were high-tech, many cities in the United States were designed around urban sprawl, suburban tracts, and motor cars."
+   },
+   "F": {
+    "F.1": "As traffic and cities grew, so did the race to solve growing traffic problems.",
+    "F.2": "The first traffic signals were semaphores.",
+    "F.3": "Semaphores are towers with moving arms signaling for traffic to stop or go.",
+    "F.4": "They could be manual or automatic.",
+    "F.5": "There was no consistent design.",
+    "F.6": "Various models were invented and put into place in cities as the need arose."
+   },
+   "G": {
+    "G.1": "In 1912, Lester Wire was a police officer exhausted by traffic at Main Street and 200 South.",
+    "G.2": "He developed a manually switched stop light.",
+    "G.3": "The four-sided box, raised on a ten-foot pole, looked like a birdhouse and was operated manually by an officer.",
+    "G.4": "The officer would flip a switch to change between the dipped red and green lights."
+   },
+   "H": {
+    "H.1": "Like the 1910 semaphore, the first electric signal used words.",
+    "H.2": "However, the words were no longer written on arms that raised and fell.",
+    "H.3": "The words \"stop\" or \"move\" were on lights.",
+    "H.4": "The posts lit up on each of four corner-posts around an intersection(十字路口).",
+    "H.5": "It was not automated, though.",
+    "H.6": "A booth with an operator was required to flip the switches."
+   },
+   "I": {
+    "I.1": "The system allowed police officers to move from the middle of the street to a corner.",
+    "I.2": "From that vantage(有利地位), an officer could oversee the crowd.",
+    "I.3": "If an emergency vehicle came, the officer could flip a switch and clear the intersection by triggering all red lights.",
+    "I.4": "The emergency vehicle could now pass effortlessly.",
+    "I.5": "Finally, in San Francisco the first red and green electric light system that could be operated automatically (or manually) was introduced in 1917."
+   },
+   "J": {
+    "J.1": "In 1920, the first three-color light system was introduced in Detroit — also known as Motor City, USA.",
+    "J.2": "The evolution of traffic light signals could not have a more appropriate context than Motor City.",
+    "J.3": "Ford Motor Company was founded in Detroit in 1903 (and other motor companies followed).",
+    "J.4": "Ford made cars affordable for more common people, rather than the wealthy, by creating larger scale factory production."
+   },
+   "K": {
+    "K.1": "Stop and go were insufficient for the new volumes of cars zooming through intersections.",
+    "K.2": "Streets were full of new numbers of cars in addition to delivery wagons, bustling crowds, bicycles, horse-drawn carriages, and street cars.",
+    "K.3": "The introduction of the cautionary yellow light helped increase driver safety, decreasing accidents that come from running red lights."
+   },
+   "L": {
+    "L.1": "Stop lights were incredibly important in chaotic city streets.",
+    "L.2": "Crosswalks weren't even introduced until 1951.",
+    "L.3": "The first pedestrian fatality in the United States was in 1899."
+   },
+   "M": {
+    "M.1": "The development of the modern traffic light may have started in London, but it grew up in the United States.",
+    "M.2": "In Cleveland, an African-American inventor named Garrett Morgan came up with an affordable, patented traffic signal.",
+    "M.3": "The yellow light made intersections safer than the old stop and go system.",
+    "M.4": "The new design was inexpensive enough that it allowed the installation of a lot more lights."
+   },
+   "N": {
+    "N.1": "Morgan sold the patent to General Electric — and the spread of the traffic light was green lighted.",
+    "N.2": "Green means go.",
+    "N.3": "It is that simple, but it's still best to check both ways for oncoming traffic that may not be paying attention or is running the light.",
+    "N.4": "Yellow means slow down and prepare to stop.",
+    "N.5": "It does not mean full-throttle(全速) ahead.",
+    "N.6": "While you may get away with gunning it into the intersection, running a yellow can lead to tickets and dangerous accidents.",
+    "N.7": "Red lights are a clear and consistent warning to stop.",
+    "N.8": "Even where right turns are allowed on red lights, you must come to a complete stop before turning right.",
+    "N.9": "You must also yield to any through traffic, which has the right of way.",
+    "N.10": "In most states and cities, you can take a right on red unless otherwise indicated.",
+    "N.11": "New York City does not allow a right on red."
+   },
+   "O": {
+    "O.1": "Red arrows mean you cannot turn right on a red in most states.",
+    "O.2": "The green arrow, in these cases, is the only time you can make the turn.",
+    "O.3": "However, you can take a right on a red arrow after a full stop in the states of Illinois, Kansas, Louisiana, Maryland, Michigan, New Hampshire, North Dakota, Oregon, South Carolina, Utah, Washington State and Wyoming."
+   },
+   "P": {
+    "P.1": "Flashing Red is the same as a stop sign, generally used at four-way intersections where there is minimal traffic.",
+    "P.2": "When arriving at a flashing red light, make a full and complete stop.",
+    "P.3": "Flashing Red Arrows similarly mean to stop and then proceed to take the turn.",
+    "P.4": "Flashing Yellow lights mean yield or signal caution, like outside of a fire station.",
+    "P.5": "There are no all-direction flashing yellow lights, since it is prohibited in the United States.",
+    "P.6": "If you have a flashing yellow light, you are to yield to oncoming traffic."
+   },
+   "Q": {
+    "Q.1": "Flashing Yellow Arrows are part of a four-signal traffic light.",
+    "Q.2": "These are used in some states after a protected green turn signal, or arrow, but before a steady yellow arrow.",
+    "Q.3": "When a flashing yellow arrow is shown, you can take the turn after yielding to pedestrians and traffic.",
+    "Q.4": "Steady Yellow Arrows maintain the normal yellow light caution in three-light signals, meaning to stop or prepare to stop.",
+    "Q.5": "In a four-signal system that has a flashing yellow arrow, the steady yellow arrow is a signal that the yield period is ending.",
+    "Q.6": "The red arrow is about to start.",
+    "Q.7": "Vehicles should stop if safely possible.",
+    "Q.8": "Traffic tickets are possible for running a steady yellow arrow."
+   },
+   "R": {
+    "R.1": "Traffic light meaning is fairly consistent across the board with various deviations.",
+    "R.2": "Green means it's safe to proceed (though you should still exercise caution).",
+    "R.3": "Yellow means caution and yield.",
+    "R.4": "Red means danger and stop.",
+    "R.5": "Always drive defensively and obey traffic signals."
+   }
+  },
+  "question": "The signal system on the railroad served as the basis for the first traffic light.",
+  "key": "B",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": "",
+   "E": "",
+   "F": "",
+   "G": "",
+   "H": "",
+   "I": "",
+   "J": "",
+   "K": "",
+   "L": "",
+   "M": "",
+   "N": "",
+   "O": "",
+   "P": "",
+   "Q": "",
+   "R": ""
+  },
+  "tag": "六级　2025 年 12 月第三套",
+  "url": "BV1cLEh6uELa/?t=745",
+  "focus": [
+   "railroad",
+   "basis",
+   "first traffic light"
+  ],
+  "clue": "题干里有几个词几乎每段都会出现。挑出最能区分段落的来源和时间限定。",
+  "why": "首句点明第一盏交通灯，下一句的 It 承接这个对象。铁路信号系统是改造的来源。",
+  "reject": {
+   "A": "讨论调整信号的花费。",
+   "C": "提到第一盏灯的寿命，未交代设计来源。",
+   "M": "讲现代交通信号灯的发明。"
+  },
+  "star": 37,
+  "target": "served as the basis for",
+  "words": [
+   "was short-lived",
+   "was invented",
+   "had been adapted from"
+  ],
+  "right": 2,
+  "trap": "指代",
+  "tactic": "如果遇到 It，回读前一句确认它所指的对象。",
+  "explain": "先看 It 指什么，再核对哪套装置改自哪套系统。",
+  "context": "B.1",
+  "title": "The History and Meaning of Colored Traffic Lights"
+ }
+]

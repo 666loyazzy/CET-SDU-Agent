@@ -1,0 +1,135 @@
+/* Listening: compact library, a distinct audio surface, and readable answer rows. */
+.lis-shell { font: 16px/1.6 var(--cet-font); color: var(--cet-ink); }
+.lis-shell .lis-workspace { max-width: 1240px; padding: 40px 28px 72px; }
+.lis-shell .lis-hero { margin-bottom: 28px; align-items: center; }
+.lis-shell .lis-hero h1 { margin: 0; font: 600 34px/1.3 var(--cet-font); letter-spacing: -.03em; }
+.lis-shell .lis-hero p { margin-top: 8px; font-size: 16px; }
+.lis-shell .lis-hero-note { font-size: 14px; gap: 16px; }
+.lis-shell .lis-hero-note span + span { padding-left: 16px; border-left: 1px solid var(--cet-card-border); }
+.lis-shell .lis-toolbar { padding: 20px 24px; gap: 16px; border-color: var(--cet-card-border); border-radius: 16px; box-shadow: 0 8px 24px -18px color-mix(in srgb, var(--cet-brand) 26%, transparent); }
+.lis-shell .lis-source-row { padding-bottom: 16px; border-bottom: 1px solid var(--cet-card-border); }
+.lis-shell .lis-source-tabs { padding: 4px; border: 0; border-radius: 10px; background: var(--cet-surface-2); }
+.lis-shell .lis-source-tab { min-height: 42px; padding: 8px 22px; font-size: 16px; font-weight: 550; border-radius: 7px; }
+.lis-shell .lis-source-tab.active { color: var(--cet-brand); background: var(--cet-card-bg); box-shadow: 0 2px 5px color-mix(in srgb, var(--cet-ink) 6%, transparent); }
+.lis-shell :is(.lis-source-cta, .lis-reveal-btn, .lis-audio-regen-btn, .lis-delete-btn) { min-height: 40px; font: 500 15px/1.4 var(--cet-font); padding: 8px 14px; border-radius: 8px; }
+.lis-shell .lis-set-tabs { gap: 8px; }
+.lis-shell .lis-set-tab { min-height: 40px; padding: 8px 12px; font-size: 15px; background: var(--cet-card-bg); border-color: var(--cet-card-border); border-radius: 8px; }
+.lis-shell .lis-set-tab.active { background: var(--cet-surface-2); color: var(--cet-brand); border-color: color-mix(in srgb, var(--cet-brand) 45%, var(--cet-card-border)); }
+.lis-shell :is(.lis-chip, .lis-tag-label) { font-size: 14px; }
+.lis-shell .lis-chip { min-height: 36px; padding: 6px 12px; border-radius: 7px; background: transparent; border-color: var(--cet-card-border); }
+.lis-shell .lis-chip.active { color: var(--cet-brand); background: color-mix(in srgb, var(--cet-brand) 7%, var(--cet-card-bg)); border-color: color-mix(in srgb, var(--cet-brand) 35%, var(--cet-card-border)); }
+.lis-shell :is(.lis-set-count, .lis-tag-count, .lis-source-count) { font-size: 13px; background: var(--cet-surface-2); color: var(--cet-muted); }
+.lis-shell .lis-main { grid-template-columns: 248px minmax(0, 1fr); gap: 28px; }
+.lis-shell .lis-sidebar { padding: 16px 12px; gap: 8px; background: var(--cet-card-bg); border-color: var(--cet-card-border); border-radius: 14px; top: calc(var(--cet-nav-h) + 20px); }
+.lis-shell .lis-library-heading { padding: 4px 8px 16px; font-size: 16px; }
+.lis-shell .lis-library-heading span { font-size: 14px; }
+.lis-shell .lis-passage-item { position: relative; padding: 16px 12px; gap: 8px; background: transparent; border-color: transparent; border-radius: 10px; }
+.lis-shell .lis-passage-item.active { background: var(--cet-surface-2); border-color: var(--cet-card-border); box-shadow: inset 3px 0 var(--cet-brand); }
+#app .lis-shell .lis-passage-item { margin-block: 0; }
+#app .lis-shell .lis-passage-item.active { border-left-width: 1px; background: var(--cet-surface-2); }
+.lis-shell .lis-passage-title { font-size: 16px; font-weight: 550; }
+.lis-shell .lis-passage-meta { font-size: 14px; }
+.lis-shell .lis-mini-tag { font-size: 13px; padding: 2px 7px; border: 0; border-radius: 4px; }
+.lis-shell .lis-speaker-badge { font-size: 12px; color: var(--cet-muted); background: var(--cet-surface-2); }
+.lis-shell .lis-detail-head { min-height: 36px; margin-bottom: 16px; gap: 12px; }
+.lis-shell .lis-detail-head h2 { font: 600 23px/1.4 var(--cet-font); }
+.lis-shell .lis-player-card {
+  padding: 24px;
+  margin-bottom: 28px;
+  border: 1px solid color-mix(in srgb, var(--cet-brand) 20%, var(--cet-card-border));
+  border-radius: 16px;
+  background: radial-gradient(ellipse at 100% 0, color-mix(in srgb, var(--cet-brand) 8%, transparent), transparent 65%), var(--cet-card-bg);
+  box-shadow: 0 12px 32px -22px color-mix(in srgb, var(--cet-brand) 30%, transparent);
+}
+.lis-shell .lis-player-heading { gap: 16px; margin-bottom: 20px; }
+.lis-shell .lis-player-heading strong { font-size: 18px; font-weight: 550; }
+.lis-shell .lis-player-heading p { font-size: 15px; margin-top: 4px; }
+.lis-shell .lis-player-icon { width: 48px; height: 48px; flex-shrink: 0; border: 1px solid color-mix(in srgb, var(--cet-brand) 16%, var(--cet-card-border)); border-radius: 50%; background: var(--cet-card-bg); color: var(--cet-brand); box-shadow: 0 4px 12px color-mix(in srgb, var(--cet-brand) 10%, transparent); }
+.lis-shell .lis-player-badge { font-size: 13px; font-weight: 500; background: var(--cet-card-bg); border-color: var(--cet-card-border); }
+.lis-shell .lis-audio { height: 48px; margin: 0 0 8px; border-radius: 10px; }
+.lis-shell .lis-audio-hint { font-size: 14px; line-height: 1.7; margin-bottom: 16px; }
+.lis-shell .lis-reveal-bar { padding-top: 16px; margin: 0; gap: 10px; border-top: 1px solid var(--cet-card-border); }
+.lis-shell .lis-reveal-bar label { font-size: 15px; }
+.lis-shell .lis-reveal-bar select { min-height: 40px; border-color: var(--cet-card-border); background: var(--cet-card-bg); font: inherit; padding-inline: 12px; }
+.lis-shell .lis-reveal-btn { background: var(--cet-card-bg); border-color: var(--cet-card-border); color: var(--cet-ink); }
+.lis-shell .lis-reveal-btn.active { color: var(--cet-brand); background: var(--cet-surface-2); border-color: color-mix(in srgb, var(--cet-brand) 35%, var(--cet-card-border)); }
+.lis-shell .lis-question-section-heading h3 { font: 550 19px/1.5 var(--cet-font); color: var(--cet-ink); letter-spacing: 0; text-transform: none; }
+.lis-shell .lis-question-section-heading span { font-size: 14px; }
+.lis-shell .lis-answer-progress { height: 3px; margin: 12px 0 20px; }
+.lis-shell .lis-answer-progress::-webkit-progress-value { transition: none; }
+.lis-shell .lis-question-list { gap: 20px; }
+.lis-shell .lis-question { padding: 24px; border-color: var(--cet-card-border); border-radius: 14px; box-shadow: 0 4px 16px -12px color-mix(in srgb, var(--cet-ink) 18%, transparent); }
+#app .lis-shell .lis-question { margin-block: 0; }
+.lis-shell .lis-question-header { gap: 12px; align-items: baseline; margin-bottom: 16px; font-size: 17px; line-height: 1.65; }
+.lis-shell .lis-question-no { min-width: 28px; font-weight: 600; }
+.lis-shell .lis-question-stem-hidden { font-size: 16px; font-style: normal; }
+.lis-shell .lis-options { gap: 8px; }
+.lis-shell .lis-option { gap: 12px; align-items: baseline; padding: 12px 14px; font-size: 16px; line-height: 1.6; border-color: var(--cet-card-border); background: var(--cet-card-bg); border-radius: 9px; }
+.lis-shell .lis-option-letter { display: grid; place-items: center; flex: 0 0 26px; min-height: 26px; border: 1px solid var(--cet-card-border); border-radius: 6px; color: var(--cet-muted); font-size: 14px; font-weight: 500; }
+.lis-shell .lis-option.selected:not(.sel-wrong):not(.sel-right) { background: color-mix(in srgb, var(--cet-brand) 5%, var(--cet-card-bg)); border-color: color-mix(in srgb, var(--cet-brand) 50%, var(--cet-card-border)); }
+.lis-shell .lis-option.selected .lis-option-letter { color: var(--cet-brand); background: var(--cet-card-bg); border-color: color-mix(in srgb, var(--cet-brand) 38%, var(--cet-card-border)); }
+.lis-shell .lis-option-selected { color: var(--cet-brand); font-size: 13px; }
+.lis-shell .lis-option.sel-wrong { background: var(--cet-verdict-bad-bg); border-color: var(--cet-verdict-bad-border); }
+.lis-shell :is(.lis-option.sel-right, .lis-option.reveal-right, .lis-option.correct) { background: var(--cet-verdict-ok-bg); border-color: var(--cet-verdict-ok-border); }
+.lis-shell :is(.lis-practice-actions, .lis-history) { margin: 20px 0; padding: 20px 24px; border-color: var(--cet-card-border); border-radius: 14px; }
+.lis-shell .lis-practice-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.lis-shell .lis-practice-actions p { margin: 0; font-size: 15px; }
+.lis-shell .lis-practice-actions .lis-submit-btn { min-height: 44px; padding-inline: 24px; font-size: 16px; background: var(--cet-brand); color: var(--cet-brand-fg); border-color: var(--cet-brand); }
+.lis-shell .lis-history summary { font-size: 16px; color: var(--cet-ink); padding-block: 4px; }
+.lis-shell .lis-history[open] summary { margin-bottom: 16px; }
+.lis-shell .lis-history p, .lis-shell .lis-evidence-heading { font-size: 15px; }
+.lis-shell .lis-history button { margin: 4px 8px 4px 0; }
+.lis-shell .lis-detail :deep(.study), .lis-shell .lis-detail :deep(.coach) { padding: 24px; border-radius: 14px; border-color: var(--cet-card-border); background: var(--cet-card-bg); }
+.lis-shell .lis-detail-empty { min-height: 280px; display: grid; place-items: center; font-size: 16px; border-color: var(--cet-card-border); background: var(--cet-card-bg); }
+.lis-shell .lis-analysis-panel { width: min(460px, 94vw); background: var(--cet-card-bg); border-color: var(--cet-card-border); box-shadow: -10px 0 36px color-mix(in srgb, var(--cet-ink) 8%, transparent); transition: transform 240ms cubic-bezier(.32, .72, 0, 1); }
+.lis-shell .lis-panel-header { padding: 20px; }
+.lis-shell .lis-panel-title { font-size: 18px; color: var(--cet-ink); }
+.lis-shell .lis-panel-regen { min-height: 36px; font-size: 14px; border-color: var(--cet-card-border); }
+.lis-shell .lis-panel-body { padding: 20px; gap: 16px; }
+.lis-shell .lis-panel-bubble { font-size: 16px; line-height: 1.75; padding: 16px; border-radius: 12px; }
+.lis-shell .lis-panel-bubble-seed { background: var(--cet-body-bg); border-color: var(--cet-card-border); }
+.lis-shell .lis-panel-bubble-user { background: var(--cet-brand); }
+.lis-shell .lis-panel-seed-qno { font-size: 16px; }
+.lis-shell :is(.lis-panel-seed-evidence, .lis-panel-seed-answer, .lis-panel-empty) { font-size: 14px; }
+.lis-shell .lis-panel-input-bar { gap: 10px; padding: 16px; border-color: var(--cet-card-border); }
+.lis-shell .lis-panel-input { min-width: 0; min-height: 44px; padding: 10px 12px; font-size: 16px; border-color: var(--cet-card-border); background: var(--cet-body-bg); border-radius: 9px; }
+.lis-shell .lis-panel-send { font-size: 16px; border-radius: 9px; }
+.lis-shell :is(button, .lis-option) { transition: transform 140ms cubic-bezier(.23, 1, .32, 1); }
+.lis-shell button:active:not(:disabled), .lis-shell .lis-option:active:not([aria-disabled='true']) { transform: scale(.98); }
+.lis-shell :is(button, select, input, [role='button']):focus-visible { outline: 2px solid var(--cet-brand); outline-offset: 3px; }
+@media (hover: hover) and (pointer: fine) {
+  .lis-shell .lis-passage-item:hover { transform: translateX(2px); background: var(--cet-body-bg); border-color: var(--cet-card-border); }
+  .lis-shell .lis-option:hover:not([aria-disabled='true']) { background: var(--cet-body-bg); border-color: color-mix(in srgb, var(--cet-brand) 40%, var(--cet-card-border)); }
+}
+@media (max-width: 960px) {
+  .lis-shell .lis-main { grid-template-columns: 210px minmax(0, 1fr); gap: 20px; }
+  .lis-shell .lis-hero { align-items: flex-start; gap: 16px; }
+  .lis-shell .lis-player-card, .lis-shell .lis-question { padding: 20px; }
+}
+@media (max-width: 700px) {
+  .lis-shell .lis-workspace { padding: 28px 16px 56px; }
+  .lis-shell .lis-hero h1 { font-size: 28px; }
+  .lis-shell .lis-hero-note { gap: 10px; font-size: 13px; flex-wrap: wrap; }
+  .lis-shell .lis-hero-note span + span { padding-left: 10px; }
+  .lis-shell .lis-main { grid-template-columns: minmax(0, 1fr); }
+  .lis-shell .lis-sidebar { position: static; max-height: 270px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .lis-shell .lis-library-heading, .lis-shell .lis-empty { grid-column: 1 / -1; }
+  .lis-shell .lis-passage-head { gap: 4px; flex-wrap: wrap; }
+  .lis-shell .lis-passage-item { padding: 12px; }
+  .lis-shell .lis-passage-meta { font-size: 13px; }
+  .lis-shell .lis-toolbar { padding: 16px; }
+  .lis-shell .lis-source-tab { padding-inline: 16px; }
+  .lis-shell .lis-player-card, .lis-shell .lis-question { padding: 18px 16px; }
+  .lis-shell .lis-player-heading { gap: 10px; }
+  .lis-shell .lis-player-heading p { font-size: 14px; }
+  .lis-shell .lis-player-badge { display: none; }
+  .lis-shell .lis-option { flex-wrap: wrap; gap: 6px 10px; }
+  .lis-shell .lis-option-text { flex: 1; min-width: 0; }
+  .lis-shell .lis-option-selected { margin-left: 36px; flex-basis: 100%; }
+  .lis-shell .lis-practice-actions { padding: 18px 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lis-shell *, .lis-shell *::before, .lis-shell *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+  .lis-shell button:hover, .lis-shell button:active, .lis-shell .lis-option:active { transform: none !important; }
+}
+

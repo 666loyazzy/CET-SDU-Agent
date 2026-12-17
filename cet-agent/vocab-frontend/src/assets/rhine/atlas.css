@@ -1,0 +1,531 @@
+/* Activity modules — keep game art and the block editor's hit areas independent of the shell. */
+html[data-rhine] #app :is(.atlas-home, .writing-wrap, .skill-market) {
+  --draft-grid: linear-gradient(to right, color-mix(in srgb, var(--rl-ink) 5%, transparent) 1px, transparent 1px),
+                linear-gradient(to bottom, color-mix(in srgb, var(--rl-ink) 5%, transparent) 1px, transparent 1px);
+  color: var(--rl-text);
+}
+html[data-rhine] #app :is(.writing-wrap, .skill-market) { background: transparent; }
+html[data-rhine] #app :is(.skill-market .brand-line h1, .writing-page > header h1, .station h1, .rewrite-header h1)::before,
+html[data-rhine] #app .atlas-eyebrow {
+  display: block;
+  font: 600 11px/1.5 var(--rl-mono);
+  letter-spacing: .14em;
+  margin: 0 0 6px;
+  color: var(--rl-link);
+}
+html[data-rhine] #app .skill-market .brand-line h1::before { content: "METHOD LIBRARY"; }
+html[data-rhine] #app .writing-page > header h1::before { content: "ESSAY REVIEW"; }
+html[data-rhine] #app .station h1::before { content: "LANGUAGE LAB"; }
+html[data-rhine] #app .rewrite-header h1::before { content: "SENTENCE LAB"; }
+html[data-rhine] #app :is(.skill-market .brand-line, .writing-page .station > header, .writing-page .rewrite-header) { align-items: flex-end; }
+
+/* Story arcade */
+html[data-rhine] #app :is(.atlas-cover, .atlas-game, .atlas-random) {
+  background: var(--rl-panel);
+  border: 1px solid var(--rl-line);
+  color: var(--rl-ink);
+  border-radius: 2px;
+  box-shadow: none;
+}
+html[data-rhine] #app .atlas-cover::before {
+  background: linear-gradient(90deg, var(--rl-panel) 34%, transparent 64%),
+              linear-gradient(90deg, var(--rl-panel) 32%, transparent 58%);
+}
+html[data-rhine] #app .atlas-cover::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 3px;
+  background-image: var(--rl-stripe);
+}
+html[data-rhine] #app .atlas-cover > .atlas-art { filter: saturate(.65); }
+html[data-rhine] #app .atlas-cover > div { width: 52%; }
+html[data-rhine] #app .atlas-cover h1 {
+  font-size: clamp(30px, 3.4vw, 48px);
+  letter-spacing: -.025em;
+  color: var(--rl-ink);
+}
+html[data-rhine] #app :is(.atlas-cover p, .atlas-body p, .atlas-random p, .atlas-home .atlas-facts) { color: var(--rl-text); }
+html[data-rhine] #app .atlas-poster { background: var(--rl-bg); }
+html[data-rhine] #app .atlas-poster > :is(span, strong) {
+  background: var(--rl-panel);
+  color: var(--rl-ink);
+  border-radius: 1px;
+  border-left: 3px solid var(--rl-orange);
+  backdrop-filter: none;
+  font: 600 12px/1.5 var(--rl-mono);
+}
+html[data-rhine] #app .atlas-poster > strong { border-color: var(--rl-teal); }
+html[data-rhine] #app a.atlas-game {
+  color: var(--rl-ink);
+  transition: border-color .16s;
+}
+html[data-rhine] #app a.atlas-game:is(:hover, :focus-visible) {
+  border-color: var(--rl-orange);
+  transform: none;
+  box-shadow: none;
+}
+html[data-rhine] #app :is(.atlas-awards svg, .atlas-facts b, .atlas-card-title svg, .atlas-return a) { color: var(--rl-link); }
+html[data-rhine] #app .atlas-awards,
+html[data-rhine] #app .atlas-facts { font-family: var(--rl-mono); }
+html[data-rhine] #app .atlas-meter { border-radius: 0; background: var(--rl-line); }
+html[data-rhine] #app .atlas-meter i { border-radius: 0; background: var(--rl-teal); }
+html[data-rhine] #app .atlas-random {
+  background-image: var(--draft-grid);
+  background-size: 24px 24px;
+  border-style: dashed;
+  border-color: var(--rl-strong-line);
+}
+html[data-rhine] #app .atlas-filters button {
+  border: 1px solid var(--rl-line);
+  background: var(--rl-panel);
+  color: var(--rl-text);
+  border-radius: 1px;
+}
+@media (max-width: 960px) {
+  html[data-rhine] #app .atlas-cover > div { width: 64%; }
+  html[data-rhine] #app .atlas-cover::before { background: linear-gradient(90deg, var(--rl-panel) 48%, transparent 84%); }
+}
+@media (max-width: 640px) {
+  html[data-rhine] #app .atlas-cover { display: flex; flex-direction: column; }
+  html[data-rhine] #app .atlas-cover::before { display: none; }
+  html[data-rhine] #app .atlas-cover > .atlas-art { position: static; width: 100%; height: auto; aspect-ratio: 3 / 1; z-index: auto; }
+  html[data-rhine] #app .atlas-cover > div { width: 100%; padding: 18px; }
+  html[data-rhine] #app .atlas-cover p { width: auto; max-width: none; }
+  html[data-rhine] #app .atlas-filters { flex-wrap: wrap; }
+}
+
+/* Episode controls. In-world canvas and scene sprites keep their own palettes. */
+html[data-rhine] #app #fog-harbor {
+  --ink: var(--rl-ink);
+  --paper: var(--rl-panel);
+  --faint: var(--rl-muted);
+  --line: var(--rl-line);
+  --bay: #212827;
+  --nav: #313b38;
+  --cream: #f4eee2;
+  --brass: #ffb17f;
+  --pen: var(--rl-link);
+  --hint: var(--rl-tint);
+  --bad: var(--rl-error);
+  --warning: color-mix(in srgb, var(--rl-error) 9%, var(--rl-panel));
+  --tile: var(--rl-raised);
+  --shadow: transparent;
+  font-family: var(--rl-sans);
+}
+html[data-rhine] #app #fog-harbor .wharf-game {
+  --sea: #27251c;
+  border: 1px solid var(--rl-strong-line);
+  box-shadow: none;
+  border-radius: 2px;
+}
+html[data-rhine] #app #fog-harbor .wharf-head {
+  background: var(--rl-stripe) bottom / 100% 2px no-repeat, var(--bay);
+}
+html[data-rhine] #app #fog-harbor :is(.wharf-title, .wharf-time, .wharf-clock output, .wharf-steps button) { font-family: var(--rl-mono); }
+html[data-rhine] #app #fog-harbor #fog-menu button:not([aria-current=step]) { color: var(--cream); }
+html[data-rhine] #app #fog-harbor :is(.wharf-meaning, .wharf-task, .wharf-radio-wait, .wharf-response, .wharf-paper, .wharf-goal, .wharf-stamp, .wharf-lock, .wharf-reel, .atlas-dialogue, .atlas-medal, .atlas-to-games, button:not(.atlas-world *)) {
+  border-radius: 2px;
+  box-shadow: none;
+}
+html[data-rhine] #app #fog-harbor .atlas-dialogue { background: var(--rl-raised); border-left: 3px solid var(--rl-teal); }
+html[data-rhine] #app #fog-harbor .atlas-medal { background: var(--rl-tint); border-color: var(--rl-gold); color: var(--rl-link); }
+html[data-rhine] #app #fog-harbor .wharf-freq i:not(.heard) { background: #88928e; }
+html[data-rhine] #app #fog-harbor :is(.wharf-primary, .atlas-to-games, .wharf-secondary[aria-pressed=true]) {
+  background: var(--rl-ink);
+  color: var(--rl-panel);
+  border-color: var(--rl-ink);
+}
+html[data-rhine] #app #fog-harbor .atlas-world button {
+  box-shadow: none;
+  text-shadow: none;
+}
+html[data-rhine] #app #fog-harbor .atlas-world :is(
+  .cin-submit, .cw-submit, .forest-submit, .cloudinn-send, .mm-submit,
+  .nn-send, .orb-submit, .orch-submit, .rail-submit, .reef-shutter
+) {
+  background: var(--rl-ink);
+  border: 1px solid var(--rl-ink);
+  border-radius: 2px;
+  color: var(--rl-panel);
+  font-family: var(--rl-sans);
+}
+html[data-rhine] #app #fog-harbor .atlas-world :is(
+  .cin-clear, .cw-clear, .forest-reset, .cloudinn-reset, .mm-clear,
+  .nn-reset, .orb-reset, .orch-clear, .rail-reset, .reef-reset
+) {
+  color: var(--rl-link);
+  background: var(--rl-panel);
+  border: 1px solid var(--rl-strong-line);
+  border-radius: 2px;
+}
+html[data-rhine] #app #fog-harbor :is(button:enabled, a):is(:hover, :focus-visible) {
+  outline: 2px solid var(--rl-orange);
+  outline-offset: 1px;
+  filter: none;
+}
+
+/* Puzzle consoles reuse the common panel, legend and status colors.
+   Dark display areas stay paired with their light captions in both modes. */
+html[data-rhine] #app #fog-harbor .atlas-board :is(
+  .cin-workbench, .cw-tray, .forest-board, .cloudinn-desk, .mm-board, .nn-desk, .orb-console,
+  .orch-content, .rail-console, .reef-case
+) {
+  border-color: var(--rl-strong-line);
+  border-radius: 2px;
+  box-shadow: none;
+}
+html[data-rhine] #app #fog-harbor .cin-workbench {
+  --cin-card: var(--rl-raised);
+  --cin-base: var(--rl-bg);
+  --cin-type: var(--rl-ink);
+  --cin-dim: var(--rl-muted);
+  --cin-rule: var(--rl-line);
+  --cin-edge: var(--rl-link);
+  --cin-night: var(--bay);
+  --cin-mono: var(--rl-mono);
+}
+html[data-rhine] #app #fog-harbor .cin-header { background: var(--bay); }
+html[data-rhine] #app #fog-harbor .cin-workbench .cin-piece[aria-pressed=true] .cin-label {
+  background: var(--rl-tint);
+}
+html[data-rhine] #app #fog-harbor .forest-board {
+  --forest-ink: var(--rl-ink);
+  --forest-note: var(--rl-muted);
+  --forest-paper: var(--rl-bg);
+  --forest-card: var(--rl-panel);
+  --forest-tint: var(--rl-tint);
+  --forest-rule: var(--rl-line);
+  --forest-active: var(--rl-link);
+}
+html[data-rhine] #app #fog-harbor .cloudinn-desk {
+  --shade: var(--bay);
+  --ink: var(--rl-ink);
+  --tray: var(--rl-panel);
+  --edge: var(--rl-strong-line);
+}
+html[data-rhine] #app #fog-harbor .mm-board {
+  --mm-ink: var(--rl-ink);
+  --mm-muted: var(--rl-muted);
+  --mm-trim: var(--rl-strong-line);
+  --mm-station: var(--rl-panel);
+  --mm-sea: #335c56;
+  --mm-strong: var(--rl-ok);
+  --mm-glow: color-mix(in srgb, var(--rl-teal) 15%, var(--rl-panel));
+  background: var(--rl-bg);
+}
+html[data-rhine] #app #fog-harbor .nn-desk {
+  --nn-ink: var(--rl-ink);
+  --nn-wash: var(--rl-bg);
+  --nn-edge: var(--rl-line);
+  --nn-white: var(--rl-panel);
+  --nn-dim: var(--rl-muted);
+  --nn-accent: var(--rl-link);
+  --nn-deep: var(--bay);
+}
+html[data-rhine] #app #fog-harbor .orch-board {
+  --orch-ink: var(--rl-ink);
+  --orch-back: var(--rl-panel);
+  --orch-shelf: var(--rl-bg);
+  --orch-rim: var(--rl-line);
+  --orch-picked: var(--rl-tint);
+  --orch-muted: var(--rl-muted);
+  --orch-leaf: var(--rl-ok);
+  --orch-shade: var(--rl-strong-line);
+}
+html[data-rhine] #app #fog-harbor .rail-panel {
+  --rail-paper: var(--rl-panel);
+  --rail-stroke: var(--rl-strong-line);
+  --rail-ink: var(--rl-text);
+  --rail-snow: var(--rl-bg);
+  --rail-accent: var(--rl-link);
+  --rail-ring: var(--rl-orange);
+  color: var(--rl-ink);
+}
+html[data-rhine] #app #fog-harbor .rail-console { background: var(--rl-bg); }
+html[data-rhine] #app #fog-harbor .reef-lab { --reef-accent: #9bd4cb; --reef-ink: #212827; }
+html[data-rhine] #app #fog-harbor .orb-console {
+  --orb-base: var(--bay);
+  --orb-line: #808c88;
+  --orb-glow: #9bd4cb;
+  --orb-warm: #ffc18e;
+}
+html[data-rhine] #app #fog-harbor :is(.orb-console, .reef-case, .cw-tray) {
+  background: var(--bay);
+  color: var(--cream);
+}
+html[data-rhine] #app #fog-harbor :is(.orb-field, .orb-screen, .cw-rack) {
+  background-color: #171e1c;
+  background-image: none;
+  color: var(--cream);
+  border-color: #69726e;
+  border-radius: 2px;
+}
+html[data-rhine] #app #fog-harbor .orb-count { color: var(--cream); }
+html[data-rhine] #app #fog-harbor .orb-field {
+  background-image: linear-gradient(#f4eee209 1px, transparent 1px), linear-gradient(90deg, #f4eee209 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+html[data-rhine] #app #fog-harbor .orb-field .orb-item {
+  background: var(--nav);
+  color: var(--cream);
+  border-color: var(--orb-line);
+}
+html[data-rhine] #app #fog-harbor .orb-field .orb-item[aria-pressed=true] {
+  border-color: var(--orb-glow);
+  background: #31534e;
+}
+html[data-rhine] #app #fog-harbor .atlas-board :is(
+  .cin-piece, .forest-tools button, .cloudinn-slot, .mm-tool, .mm-option, .nn-source,
+  .orch-goods, .rail-item, .reef-tile, .reef-slot
+) { border-radius: 2px; }
+html[data-rhine] #app #fog-harbor .atlas-board :is(
+  .cin-piece, .nn-source, .orch-goods, .rail-item, .orb-item, .cloudinn-object
+)[aria-pressed=true] {
+  outline: 2px solid var(--rl-orange);
+  outline-offset: -2px;
+}
+html[data-rhine] #app #fog-harbor .atlas-board button:disabled { cursor: default; }
+html[data-rhine] #app #fog-harbor .atlas-board :is(
+  .cin-submit, .cw-submit, .forest-submit, .cloudinn-send, .mm-submit,
+  .nn-send, .orb-submit, .orch-submit, .rail-submit, .reef-shutter
+):disabled {
+  background: var(--rl-panel);
+  border: 1px dashed var(--rl-strong-line);
+  color: var(--rl-muted);
+}
+
+/* Teaching method catalogue and extraction form */
+html[data-rhine] #app .skill-market :is(
+  .studio, .plugin, .teaching-bar, .teaching-icon, .switcher, .lesson-source,
+  .activity, .warning, .byline small, .actions b, button, .entry, dialog,
+  .toast
+) {
+  border-radius: 2px;
+  box-shadow: none;
+}
+html[data-rhine] #app .skill-market :is(.studio, .plugin, .teaching-bar, dialog) {
+  border: 1px solid var(--rl-line);
+  background-color: var(--rl-panel);
+}
+html[data-rhine] #app .skill-market .studio {
+  background-image: var(--rl-stripe), var(--draft-grid);
+  background-position: left top;
+  background-size: 100% 3px, 22px 22px, 22px 22px;
+  background-repeat: no-repeat, repeat, repeat;
+}
+html[data-rhine] #app .skill-market .studio-art { color: var(--rl-ink); }
+html[data-rhine] #app .skill-market .studio-art > g[stroke] { stroke: currentColor; }
+html[data-rhine] #app .skill-market .studio-art > g[transform] { --layer: var(--rl-teal); }
+html[data-rhine] #app .skill-market .studio-art > g[transform]:nth-last-of-type(2) { --layer: var(--rl-gold); }
+html[data-rhine] #app .skill-market .studio-art > g[transform]:last-of-type { --layer: var(--rl-orange); }
+html[data-rhine] #app .skill-market .studio-art > g[transform] path:first-child {
+  fill: color-mix(in srgb, var(--layer) 60%, #27251c);
+}
+html[data-rhine] #app .skill-market .studio-art > g[transform] path:last-child {
+  fill: var(--layer);
+  stroke: var(--rl-panel);
+}
+html[data-rhine] #app .skill-market .studio-art > path { fill: currentColor; }
+html[data-rhine] #app .skill-market .studio-art > path:nth-of-type(2) { fill: #27251c; }
+html[data-rhine] #app .skill-market .studio-art > path:nth-of-type(n+3) { display: none; }
+html[data-rhine] #app .skill-market .entry {
+  background: var(--rl-raised);
+  border-color: var(--rl-strong-line);
+}
+html[data-rhine] #app .skill-market .entry:focus-within {
+  outline: 2px solid var(--rl-link);
+  outline-offset: 2px;
+}
+html[data-rhine] #app .skill-market .entry input {
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+html[data-rhine] #app .skill-market .open::after { border-radius: 2px; }
+html[data-rhine] #app .skill-market .plugin:is(:hover, :focus-within) { border-color: var(--rl-orange); }
+html[data-rhine] #app .skill-market :is(.plugin:has(.live-tag), .teaching-bar.enabled) {
+  border-left: 3px solid var(--rl-orange);
+}
+html[data-rhine] #app .skill-market .plugin footer {
+  gap: 8px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--rl-line);
+  padding-top: 12px;
+  font-family: var(--rl-mono);
+}
+html[data-rhine] #app .skill-market :is(.identity > svg, .teaching-icon > svg) { filter: grayscale(1) sepia(.46); }
+html[data-rhine] #app .skill-market .live-tag { color: var(--rl-ok); }
+html[data-rhine] #app .skill-market .tabs button[aria-pressed=true]::after { background: var(--rl-orange); border-radius: 0; }
+html[data-rhine] #app .skill-market dialog { border-top: 3px solid var(--rl-orange); }
+html[data-rhine] #app .skill-market dialog::backdrop { background: rgb(15 20 18 / 55%); }
+html[data-rhine] #app .skill-market .danger { color: var(--rl-panel); background: var(--rl-error); }
+html[data-rhine] #app .skill-market .toast { border-left: 3px solid var(--rl-teal); }
+html[data-rhine] #app .skill-market .extras { min-height: 32px; }
+
+/* Writing workspace, essay review and rewrite exercises */
+html[data-rhine] #app .writing-page :is(
+  .panel, .station .editor, .station .answer, .rewrite-sheet, .writing-workflow,
+  .essay-studio .desk, .essay-studio .library
+) {
+  border: 1px solid var(--rl-line);
+  background: var(--rl-panel);
+  border-radius: 2px;
+  box-shadow: none;
+}
+html[data-rhine] #app .writing-page :is(
+  .essay-upload, .topic-ai, .picks-summary, .pick-chip, .mode-tabs, .goals, .notice, .evidence article,
+  .steps span, .mode-options, .difficulty-options, .verdict, .hint, .reference, .lesson-context,
+  .guided-steps span, .collaboration-status, .writing-flow-node, .review-layers > div, .node-inspector,
+  .flow-node-state, .progress-bar, .paper-end, .essay-studio .switcher, .choice, .feedback, .advice,
+  button:not(.source-piece, .phrase .slot, .brick-menu *)
+) {
+  border-radius: 2px;
+  box-shadow: none;
+}
+html[data-rhine] #app .writing-page :is(.sub-tabs, .mode-tabs, .goals, .mode-options, .difficulty-options) {
+  gap: 2px;
+  padding: 0;
+  background: transparent;
+}
+html[data-rhine] #app .writing-page .sub-tabs button { color: var(--rl-muted); border-bottom: 2px solid transparent; }
+html[data-rhine] #app .writing-page .sub-tabs button.active {
+  background: var(--rl-panel);
+  color: var(--rl-ink);
+  border-bottom-color: var(--rl-orange);
+}
+html[data-rhine] #app .writing-page .essay-input {
+  font-family: var(--rl-sans);
+  font-size: clamp(16px, 1.3vw, 19px);
+  line-height: 1.85;
+}
+html[data-rhine] #app .writing-page :is(.score strong, .question-count, .count, .progress-percent, .node-metrics, .form-foot small, .steps span) {
+  font-family: var(--rl-mono);
+  font-variant-numeric: tabular-nums;
+}
+html[data-rhine] #app .writing-page .score strong { font-weight: 700; color: var(--rl-link); }
+html[data-rhine] #app .writing-page .radar-shape {
+  fill: color-mix(in srgb, var(--rl-teal) 26%, transparent);
+  stroke: var(--rl-ok);
+}
+html[data-rhine] #app .writing-page .radar-score { fill: var(--rl-link); font-family: var(--rl-mono); }
+html[data-rhine] #app .writing-page .source-block { background: var(--rl-tint); border-left: 3px solid var(--rl-orange); }
+html[data-rhine] #app .writing-page :is(.english-line, .station .english) { font-family: var(--rl-sans); }
+html[data-rhine] #app .writing-page .writing-flow-canvas {
+  background: var(--rl-bg);
+  background-image: var(--draft-grid);
+  background-size: 24px 24px;
+}
+html[data-rhine] #app .writing-page .writing-flow-node {
+  background: var(--rl-panel);
+  border-color: var(--rl-strong-line);
+  color: var(--rl-ink);
+}
+html[data-rhine] #app .writing-page .writing-flow-node.active { border-color: var(--rl-orange); }
+html[data-rhine] #app .writing-page .writing-flow-node.completed { border-color: var(--rl-teal); }
+html[data-rhine] #app .writing-page .writing-flow-node:is(.interrupted, .invalid) { border-color: var(--rl-error); }
+html[data-rhine] #app .writing-page .writing-flow-node:is(.selected, :hover) {
+  background: var(--rl-tint);
+  box-shadow: inset 3px 0 var(--rl-orange);
+}
+html[data-rhine] #app .writing-page .review-layers circle:first-child { stroke: var(--rl-line); }
+html[data-rhine] #app .writing-page .writing-flow-scroll { scrollbar-color: var(--rl-strong-line) transparent; }
+html[data-rhine] #app .writing-page .writing-edges path:not(.edge-arrow) { stroke: var(--rl-strong-line); }
+html[data-rhine] #app .writing-page .writing-edges path.lit { stroke: var(--rl-ok); }
+html[data-rhine] #app .writing-page .writing-flow-node .node-signal { box-shadow: none; }
+html[data-rhine] #app .writing-page .writing-flow-node.completed .node-signal { background: var(--rl-teal); }
+html[data-rhine] #app .writing-page .writing-flow-node.completed .flow-node-state { color: var(--rl-ok); }
+html[data-rhine] #app .writing-page .workflow-legend .completed { background: var(--rl-teal); border-color: var(--rl-teal); }
+html[data-rhine] #app .writing-page .writing-edges path.traveling { stroke: var(--rl-link); }
+
+/* Keep the same tone on detached blocks as Vue teleports the drag preview to body. */
+html[data-rhine] :is(#app .essay-studio .ink-0, .moving-brick.ink-0) { --tone: #384742; --edge: #202b27; }
+html[data-rhine] :is(#app .essay-studio .ink-1, .moving-brick.ink-1) { --tone: #796024; --edge: #594413; }
+html[data-rhine] :is(#app .essay-studio .ink-2, .moving-brick.ink-2) { --tone: #994717; --edge: #692f0d; }
+html[data-rhine] :is(#app .essay-studio .ink-3, .moving-brick.ink-3) { --tone: #28635f; --edge: #17433f; }
+html[data-rhine] #app .essay-studio .stack {
+  background-color: var(--rl-bg);
+  background-image: var(--draft-grid);
+  background-size: 20px 20px;
+}
+html[data-rhine] #app .essay-studio .stack.arriving { background-color: var(--rl-tint); }
+html[data-rhine] #app .essay-studio .assembly.receiving > .block-outline {
+  --block-edge: var(--rl-ok);
+  filter: none;
+}
+html[data-rhine] #app .essay-studio .source-piece.unavailable { --block-fill: #565b56; --block-edge: #343a36; }
+html[data-rhine] #app .essay-studio .phrase .slot:not(.here, .issue, .landing),
+html[data-rhine] .moving-brick.flying-word {
+  background: #f4eee2;
+  color: #27251c;
+  box-shadow: none;
+  border-color: var(--rl-orange);
+}
+html[data-rhine] .moving-brick { box-shadow: 2px 3px 0 rgb(22 29 26 / 16%); }
+html[data-rhine] #app .essay-studio :is(.advice, .notice, .broken-link, .feedback) {
+  background: var(--rl-tint);
+  color: var(--rl-link);
+  border-left: 3px solid var(--rl-gold);
+}
+html[data-rhine] #app .essay-studio .feedback:not(.passed) { border-color: var(--rl-error); color: var(--rl-error); }
+html[data-rhine] #app .essay-studio .feedback.passed { border-color: var(--rl-teal); color: var(--rl-ok); }
+html[data-rhine] #app .essay-studio .scrim { background: rgb(15 20 18 / 55%); }
+
+/* Shared selection and action hierarchy */
+html[data-rhine] #app :is(
+  .atlas-filters button, .skill-market .categories button, .writing-page .mode-options button,
+  .writing-page .difficulty-options button, .writing-page .goals button, .essay-studio .switcher button,
+  .essay-studio .categories button, .essay-studio .bank-switch button, .essay-studio .choice
+)[aria-pressed=true],
+html[data-rhine] #app .writing-page :is(.mode-tabs button.active, .pick-chip.active) {
+  color: var(--rl-link);
+  background: var(--rl-tint);
+  border-color: var(--rl-strong-line);
+  box-shadow: inset 3px 0 var(--rl-orange);
+  font-weight: 650;
+}
+html[data-rhine] #app :is(
+  .atlas-cover a, .atlas-random button, .skill-market .primary, .skill-market .plugin footer .install,
+  .skill-market .teaching-controls .switcher:not(.unavailable), .writing-page .form-foot button,
+  .writing-page .btn-generate, .station .submit, .rewrite-practice .primary, .essay-studio .primary,
+  .essay-studio .run, .essay-studio .choose-frame
+) {
+  color: var(--rl-panel) !important;
+  background: var(--rl-ink) !important;
+  border: 1px solid var(--rl-ink);
+  border-radius: 2px;
+  box-shadow: none !important;
+  text-shadow: none;
+  font-weight: 650;
+}
+html[data-rhine] #app :is(
+  .atlas-cover a, .atlas-random button:enabled, .atlas-filters button:enabled, .skill-market .plugin footer button:enabled,
+  .skill-market .teaching-controls .switcher:not(.unavailable), .writing-page .pick-chip:enabled,
+  .writing-page .sub-tabs button:enabled
+):hover {
+  border-color: var(--rl-orange);
+  outline: 1px solid var(--rl-orange);
+  outline-offset: -1px;
+  transform: none;
+}
+@media (max-width: 650px) {
+  html[data-rhine] #app .writing-page .form-panel { padding: 16px 12px; }
+  html[data-rhine] #app .writing-page :is(.mode-tabs, .goals, .mode-options, .difficulty-options) { flex-wrap: wrap; }
+  html[data-rhine] #app .skill-market .brand-line span { padding-left: 10px; font-size: 13px; }
+  html[data-rhine] #app .skill-market .plugin footer { gap: 6px; }
+  html[data-rhine] #app .skill-market .plugin footer button { padding-inline: 9px; min-height: 40px; }
+}
+
+html[data-rhine] #app .essay-studio :is(.assembly-guide,.blank) .rhine-icon {
+  display:block; margin:0 auto 12px; width:54px; height:54px;
+  color:var(--rl-link); stroke-width:1;
+}
+html[data-rhine] #app .essay-studio :is(.topic-pick,.switcher) .rhine-icon {flex-shrink:0;}
+html[data-rhine] #app .writing-page :is(.flow-avatar,.layer-art) {filter:grayscale(.85) sepia(.3) brightness(.89);}
+html[data-rhine] #app .writing-page .workflow-legend i:not([class]) {border-color:var(--rl-muted);}
+html[data-rhine] #app .writing-page .writing-flow-node {border-radius:2px;}
+html[data-rhine] #app .writing-page .writing-flow-node:is(.invalid,.interrupted) {border-color:var(--rl-error);}
+@media(max-width:480px) {
+  html[data-rhine] #app .essay-studio .switcher .rhine-icon {display:none;}
+}

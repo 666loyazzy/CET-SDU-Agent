@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "key": "airport_dispatch",
+  "version": 1,
+  "level": "cet6",
+  "game": "radio",
+  "title": "早班列车临时改线",
+  "tags": ["交通", "广播", "信息推断"],
+  "content": {
+    "clips": [
+      {
+        "id": "morning",
+        "audio": "airport_dispatch_01.mp3",
+        "transcript": "Due to emergency track maintenance, the 8:10 airport train has been cancelled. A replacement coach will leave from Bay 6 five minutes after the train's scheduled departure. It will run straight to the airport, bypassing West Park. If West Park is your destination, please stay on platform two for the 8:25 local train. Your ticket is valid on either service, although seat reservations cannot be transferred.",
+        "words": [
+          { "word": "maintenance", "zh": "维修，维护" },
+          { "word": "destination", "zh": "目的地" },
+          { "word": "valid", "zh": "有效的，仍可使用的" }
+        ],
+        "questions": [
+          {
+            "id": "west_park",
+            "prompt": "A passenger bound for West Park is walking towards Bay 6. What should you tell her?",
+            "options": [
+              { "id": "a", "text": "Take the coach and get off at its first stop." },
+              { "id": "b", "text": "Go back to platform two for the local train." },
+              { "id": "c", "text": "Buy a new ticket before boarding the coach." }
+            ],
+            "grade": {
+              "correct_id": "b",
+              "explanation": "广播中的 bypassing West Park 表示直达大巴绕过该站，去西公园的乘客应乘坐二站台的区间车。"
+            }
+          },
+          {
+            "id": "airport",
+            "prompt": "Which message should you send to an airport passenger with a reserved seat?",
+            "options": [
+              { "id": "a", "text": "Your coach leaves at 8:10 and your seat is reserved." },
+              { "id": "b", "text": "Take the 8:25 train and pay for a new ticket." },
+              { "id": "c", "text": "Your 8:15 coach accepts the ticket but not the seat reservation." }
+            ],
+            "grade": {
+              "correct_id": "c",
+              "explanation": "大巴比原定 8:10 晚五分钟发车。原票有效，但原来的座位预订不能沿用。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

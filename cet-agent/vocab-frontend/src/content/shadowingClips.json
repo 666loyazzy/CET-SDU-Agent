@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "princess-meet-the-new-pupil",
+    "level": "cet4",
+    "medium": "live-action",
+    "difficulty": "beginner",
+    "title": "向全班介绍新同学",
+    "film": "The Little Princess",
+    "category": "校园见面 · 经典真人电影",
+    "description": "老师向同学们介绍新来的萨拉。练习正式问候、自我回应和介绍别人。",
+    "durationMs": 18770,
+    "video": "princess-meet-the-new-pupil.mp4",
+    "poster": "princess-meet-the-new-pupil.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:The_Little_Princess_(1939).webm",
+      "credit": "Walter Lang / 20th Century-Fox · 1939",
+      "license": "公有领域（美国）",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:The_Little_Princess_(1939).webm#Licensing",
+      "excerpt": "07:16.580–07:35.350"
+    },
+    "cues": [
+      {"id":"line-01","startMs":110,"endMs":3800,"speaker":"明钦小姐","english":"Captain Crewe has done us the honor of placing his daughter Sara with us.","chinese":"克鲁上尉肯把女儿萨拉托付给我们学校，是我们的荣幸。"},
+      {"id":"line-02","startMs":3810,"endMs":4670,"speaker":"克鲁上尉","english":"How do you do, Miss Rose?","chinese":"您好，罗斯小姐。"},
+      {"id":"line-03","startMs":4680,"endMs":6110,"speaker":"罗斯小姐","english":"How do you do, Captain Crewe?","chinese":"您好，克鲁上尉。","tip":"How do you do? 是正式的初次见面用语，可以用同一句回应。"},
+      {"id":"line-04","startMs":6200,"endMs":8870,"speaker":"罗斯小姐","english":"We shall do everything we can to make your little girl happy.","chinese":"我们会尽一切努力，让您的女儿在这里过得开心。"},
+      {"id":"line-05","startMs":8890,"endMs":9610,"speaker":"克鲁上尉","english":"I'm sure you will.","chinese":"我相信你们会的。"},
+      {"id":"line-06","startMs":9890,"endMs":14910,"speaker":"罗斯小姐","english":"Children, we have a new pupil, Sara Crewe. Say “How do you do?” to her.","chinese":"孩子们，我们有位新同学，萨拉·克鲁。跟她打个招呼吧。"},
+      {"id":"line-07","startMs":15000,"endMs":16210,"speaker":"学生们","english":"How do you do?","chinese":"你好！"},
+      {"id":"line-08","startMs":16790,"endMs":18660,"speaker":"萨拉","english":"I'm very well, thank you.","chinese":"我很好，谢谢。"}
+    ]
+  },
+  {
+    "id": "love-visit-on-the-island",
+    "level": "cet4",
+    "medium": "live-action",
+    "difficulty": "beginner",
+    "title": "顺路邀请朋友去做客",
+    "film": "Love Affair",
+    "category": "旅行与邀请 · 经典真人电影",
+    "description": "旅途中碰见朋友，两人聊起要去哪里，并约好一起去拜访家人。",
+    "durationMs": 15850,
+    "video": "love-visit-on-the-island.mp4",
+    "poster": "love-visit-on-the-island.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:Love_Affair_(1939)_by_Leo_McCarey.webm",
+      "credit": "Leo McCarey / RKO Radio Pictures · 1939",
+      "license": "公有领域（美国）",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Love_Affair_(1939)_by_Leo_McCarey.webm#Licensing",
+      "excerpt": "17:25.030–17:40.880"
+    },
+    "cues": [
+      {"id":"line-01","startMs":90,"endMs":2170,"speaker":"特丽","english":"Hello! Going my way?","chinese":"你好！跟我顺路吗？"},
+      {"id":"line-02","startMs":2690,"endMs":3980,"speaker":"米歇尔","english":"Calling on a lady.","chinese":"我要去拜访一位女士。"},
+      {"id":"line-03","startMs":4000,"endMs":5370,"speaker":"特丽","english":"Oh, even in Madeira?","chinese":"哦，在马德拉岛也有约？"},
+      {"id":"line-04","startMs":5390,"endMs":7670,"speaker":"米歇尔","english":"No, you're wrong this time. My grandmother.","chinese":"不，这次你猜错了。是我祖母。"},
+      {"id":"line-05","startMs":7920,"endMs":8970,"speaker":"特丽","english":"Oh, I'm sorry.","chinese":"哦，不好意思。"},
+      {"id":"line-06","startMs":9000,"endMs":10960,"speaker":"米歇尔","english":"It's all right. She lives up on the hill.","chinese":"没关系，她住在山上。"},
+      {"id":"line-07","startMs":11550,"endMs":12830,"speaker":"米歇尔","english":"Would you like to meet her?","chinese":"你想见见她吗？"},
+      {"id":"line-08","startMs":13110,"endMs":15700,"speaker":"特丽","english":"Yes, I'd be very happy to. Come on, get in.","chinese":"好啊，我很乐意。来，上车吧。","tip":"I'd be very happy to 是自然地接受邀请的说法。"}
+    ]
+  },
+  {
+    "id": "valkaama-send-an-email",
+    "level": "cet4",
+    "medium": "live-action",
+    "difficulty": "beginner",
+    "title": "借用电脑发邮件",
+    "film": "Valkaama",
+    "category": "日常请求 · 真人公路片",
+    "description": "朋友询问能否借用电脑和邮件账号。练习提出请求、补充说明和询问账号。",
+    "durationMs": 13920,
+    "video": "valkaama-send-an-email.mp4",
+    "poster": "valkaama-send-an-email.jpg",
+    "source": {
+      "page": "https://www.valkaama.com/index.php?page=valkaama",
+      "credit": "Tim Baumann / Valkaama Open Source Movie Project · Music: Michael Georgi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "excerpt": "01:13.290–01:27.210"
+    },
+    "cues": [
+      {"id":"line-01","startMs":100,"endMs":2740,"speaker":"鲁娜","english":"Can I send an email tonight?","chinese":"我今晚能发封邮件吗？"},
+      {"id":"line-02","startMs":2750,"endMs":4390,"speaker":"鲁娜","english":"I mean, from your laptop?","chinese":"我是说，用你的笔记本电脑。"},
+      {"id":"line-03","startMs":7100,"endMs":9250,"speaker":"拉塞","english":"Do you have an email account?","chinese":"你有邮箱账号吗？"},
+      {"id":"line-04","startMs":10390,"endMs":13710,"speaker":"鲁娜","english":"Of course not. I would like to use yours.","chinese":"当然没有。我想用你的。","tip":"yours 在这里代替 your email account。"}
+    ]
+  },
+  {
+    "id": "love-reserve-a-table",
+    "level": "cet4",
+    "medium": "live-action",
+    "difficulty": "intermediate",
+    "title": "请服务员预留同一张桌子",
+    "film": "Love Affair",
+    "category": "餐厅订位 · 经典真人电影",
+    "description": "服务员询问是否每晚保留这个座位，客人简短答应并转到新的话题。",
+    "durationMs": 17590,
+    "video": "love-reserve-a-table.mp4",
+    "poster": "love-reserve-a-table.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:Love_Affair_(1939)_by_Leo_McCarey.webm",
+      "credit": "Leo McCarey / RKO Radio Pictures · 1939",
+      "license": "公有领域（美国）",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Love_Affair_(1939)_by_Leo_McCarey.webm#Licensing",
+      "excerpt": "10:25.010–10:42.600"
+    },
+    "cues": [
+      {"id":"line-01","startMs":90,"endMs":1430,"speaker":"服务员","english":"I beg pardon, signora.","chinese":"打扰一下，女士。"},
+      {"id":"line-02","startMs":1440,"endMs":4740,"speaker":"服务员","english":"Would you like me to reserve this table for you every night?","chinese":"需要我每天晚上都给您留这张桌子吗？","tip":"Would you like me to …? 可以用来询问对方是否需要你做某件事。"},
+      {"id":"line-03","startMs":5740,"endMs":6980,"speaker":"特丽","english":"Why not?","chinese":"好啊。"},
+      {"id":"line-04","startMs":8190,"endMs":10300,"speaker":"特丽","english":"You know, uh, I—","chinese":"你知道，呃，我——"},
+      {"id":"line-05","startMs":10310,"endMs":12550,"speaker":"米歇尔","english":"Look, look. Let's talk about you now.","chinese":"哎，哎。现在说说你吧。"},
+      {"id":"line-06","startMs":12560,"endMs":14220,"speaker":"特丽","english":"Oh, no, not tonight.","chinese":"哦，不，今晚不聊这个。"},
+      {"id":"line-07","startMs":14230,"endMs":16370,"speaker":"特丽","english":"Let's talk about me some other night.","chinese":"改天晚上再聊我吧。"},
+      {"id":"line-08","startMs":16380,"endMs":17440,"speaker":"米歇尔","english":"All right.","chinese":"好吧。"}
+    ]
+  },
+  {
+    "id": "elephants-safety",
+    "level": "cet4",
+    "medium": "animation",
+    "difficulty": "beginner",
+    "title": "确认同伴有没有受伤",
+    "film": "Elephants Dream",
+    "category": "关心问候 · 动画短片",
+    "description": "两位探险者脱险后互相确认平安。练习问候、回答和提醒对方注意安全。",
+    "durationMs": 21480,
+    "video": "elephants-safety.mp4",
+    "poster": "elephants-safety.jpg",
+    "source": {
+      "page": "https://archive.org/details/ElephantsDream",
+      "credit": "© 2006, Blender Foundation / Netherlands Media Art Institute / www.elephantsdream.org",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "excerpt": "00:45.880–01:07.360"
+    },
+    "cues": [
+      {"id":"hurt","startMs":80,"endMs":2620,"speaker":"普罗格","english":"Are you hurt?","chinese":"你受伤了吗？"},
+      {"id":"i-dont-think-so","startMs":5120,"endMs":8400,"speaker":"伊莫","english":"I don't think so. You?","chinese":"应该没有。你呢？","tip":"You? 是这里对 Are you hurt? 的简短反问。"},
+      {"id":"im-okay","startMs":9000,"endMs":10740,"speaker":"普罗格","english":"I'm okay.","chinese":"我没事。"},
+      {"id":"not-safe","startMs":11680,"endMs":15300,"speaker":"普罗格","english":"Get up, Emo! It's not safe here.","chinese":"起来，伊莫！这里不安全。"},
+      {"id":"lets-go","startMs":16200,"endMs":17300,"speaker":"普罗格","english":"Let's go.","chinese":"我们走。"},
+      {"id":"whats-next","startMs":17640,"endMs":18840,"speaker":"伊莫","english":"What's next?","chinese":"接下来呢？"},
+      {"id":"youll-see","startMs":19480,"endMs":21320,"speaker":"普罗格","english":"You'll see.","chinese":"你马上就知道了。"}
+    ]
+  },
+  {
+    "id": "sprite-tea",
+    "level": "cet4",
+    "medium": "animation",
+    "difficulty": "beginner",
+    "title": "森林里的一杯薄荷茶",
+    "film": "Sprite Fright",
+    "category": "待客招呼 · 动画短片",
+    "description": "森林精灵招待第一次见面的客人。练习打招呼、提供饮品和简单介绍。",
+    "durationMs": 22430,
+    "video": "sprite-tea.mp4",
+    "poster": "sprite-tea.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:Sprite_Fright_-_Blender_Open_Movie-full_movie.webm",
+      "credit": "(CC) Blender Foundation | studio.blender.org",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "excerpt": "03:15.750–03:38.180"
+    },
+    "cues": [
+      {"id":"greetings","startMs":60,"endMs":1040,"speaker":"森林精灵","english":"Greetings.","chinese":"你们好。"},
+      {"id":"welcome","startMs":1720,"endMs":3290,"speaker":"森林精灵","english":"Welcome, friends.","chinese":"欢迎你们，朋友们。"},
+      {"id":"right-down","startMs":3340,"endMs":5100,"speaker":"森林精灵","english":"I'll be right down.","chinese":"我马上就下来。"},
+      {"id":"peppermint-tea","startMs":10380,"endMs":13040,"speaker":"森林精灵","english":"Could I interest you in some peppermint tea?","chinese":"要不要来点薄荷茶？","tip":"Could I interest you in …? 是向别人提供饮品或食物的客气说法。"},
+      {"id":"who-are-you","startMs":13090,"endMs":14810,"speaker":"露营者","english":"What are you guys?","chinese":"你们是什么呀？"},
+      {"id":"we-are-sprites","startMs":14830,"endMs":16060,"speaker":"森林精灵","english":"We are sprites.","chinese":"我们是精灵。"},
+      {"id":"forest-balance","startMs":16300,"endMs":18360,"speaker":"森林精灵","english":"We sprite balance to the forest.","chinese":"我们为森林维持平衡。","tip":"精灵把自己的名字 sprite 当动词用，是角色的俏皮说法。"},
+      {"id":"take-care-of","startMs":18550,"endMs":22350,"speaker":"森林精灵","english":"We take care of the animals, plants, birds, moss…","chinese":"我们照顾动物、植物、鸟儿，还有苔藓……"}
+    ]
+  },
+  {
+    "id": "sintel-search",
+    "level": "cet4",
+    "medium": "animation",
+    "difficulty": "intermediate",
+    "title": "寻找失散的伙伴",
+    "film": "Sintel",
+    "category": "奇幻动画",
+    "description": "一位旅人说起她为何来到这里。练习描述来意和经历。",
+    "durationMs": 29750,
+    "video": "sintel-search.mp4",
+    "poster": "sintel-search.jpg",
+    "source": {
+      "page": "https://archive.org/details/Sintel",
+      "credit": "© Blender Foundation | durian.blender.org",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "excerpt": "02:07–02:36.75"
+    },
+    "cues": [
+      {"id":"reason-for-visit","startMs":130,"endMs":4700,"speaker":"守门人","english":"So… what brings you to the land of the gatekeepers?","chinese":"那么……你为什么来到守门人的领地？","tip":"What brings you to …? 可以用来询问对方的来意。"},
+      {"id":"searching","startMs":6900,"endMs":10450,"speaker":"辛特尔","english":"I'm searching for someone.","chinese":"我在找一个人。","tip":"把 searching for 连贯地读出来，重读 searching。"},
+      {"id":"dear","startMs":10550,"endMs":12200,"speaker":"守门人","english":"Someone very dear?","chinese":"一个对你很重要的人？"},
+      {"id":"kindred-spirit","startMs":12950,"endMs":14300,"speaker":"守门人","english":"A kindred spirit?","chinese":"一个志趣相投的朋友？"},
+      {"id":"dragon","startMs":16200,"endMs":17500,"speaker":"辛特尔","english":"A dragon.","chinese":"一条龙。"},
+      {"id":"dangerous-quest","startMs":21450,"endMs":24300,"speaker":"守门人","english":"A dangerous quest for a lone hunter.","chinese":"对独行的猎人来说，这是一趟危险的旅程。"},
+      {"id":"as-long-as","startMs":25500,"endMs":28600,"speaker":"辛特尔","english":"I've been alone for as long as I can remember.","chinese":"从我记事起，就一直是一个人。","tip":"在 alone 后稍作停顿，再一口气读完 for as long as I can remember。"}
+    ]
+  },
+  {
+    "id": "tears-of-steel-crew",
+    "level": "cet4",
+    "medium": "live-action",
+    "difficulty": "intermediate",
+    "title": "开场前确认准备情况",
+    "film": "Tears of Steel",
+    "category": "团队协作 · 科幻真人短片",
+    "description": "现场负责人依次确认人员和设备。练习询问进度、估计时间和通知大家开始。",
+    "durationMs": 15800,
+    "video": "tears-of-steel-crew.mp4",
+    "poster": "tears-of-steel-crew.jpg",
+    "source": {
+      "page": "https://mango.blender.org/production/tears-of-steel-download-watch/",
+      "credit": "(CC) Blender Foundation | mango.blender.org",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "excerpt": "03:10.980–03:26.780"
+    },
+    "cues": [
+      {"id":"are-you-ready","startMs":60,"endMs":1410,"speaker":"现场负责人","english":"Are you ready?","chinese":"你准备好了吗？"},
+      {"id":"rock-star","startMs":1670,"endMs":4040,"speaker":"现场负责人","english":"Of course you're ready. You're a rock star.","chinese":"你肯定准备好了。你可是大明星。"},
+      {"id":"how-is-it-looking","startMs":5750,"endMs":7410,"speaker":"现场负责人","english":"How's it looking, Barley?","chinese":"巴利，现在情况怎么样？","tip":"How's it looking? 可以用来询问进展或当前情况。"},
+      {"id":"about-ten-minutes","startMs":7710,"endMs":9750,"speaker":"巴利","english":"We should have about ten minutes.","chinese":"我们应该还有大约十分钟。"},
+      {"id":"thats-perfect","startMs":10890,"endMs":12100,"speaker":"现场负责人","english":"Well, that's perfect.","chinese":"那太好了。"},
+      {"id":"we-are-on-in-one","startMs":12760,"endMs":14060,"speaker":"现场负责人","english":"We're on in one!","chinese":"还有一分钟就开始！","tip":"in one 是 in one minute 的省略，说的是距离开始的时间。"},
+      {"id":"all-systems-go","startMs":14480,"endMs":15740,"speaker":"现场负责人","english":"All systems go!","chinese":"各系统就绪！"}
+    ]
+  },
+  {
+    "id": "valkaama-turn-off-the-radio",
+    "level": "cet4",
+    "medium": "live-action",
+    "difficulty": "beginner",
+    "title": "问能不能关掉收音机",
+    "film": "Valkaama",
+    "category": "日常习惯 · 真人公路片",
+    "description": "一句关于收音机的请求引出了对日常习惯的讨论。练习征求同意和请对方解释。",
+    "durationMs": 23080,
+    "video": "valkaama-turn-off-the-radio.mp4",
+    "poster": "valkaama-turn-off-the-radio.jpg",
+    "source": {
+      "page": "https://www.valkaama.com/index.php?page=valkaama",
+      "credit": "Tim Baumann / Valkaama Open Source Movie Project · Music: Michael Georgi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "excerpt": "09:18.020–09:41.100"
+    },
+    "cues": [
+      {"id":"line-01","startMs":80,"endMs":2030,"speaker":"拉塞","english":"Morning.","chinese":"早。"},
+      {"id":"line-02","startMs":3830,"endMs":5530,"speaker":"鲁娜","english":"Hey.","chinese":"嗨。"},
+      {"id":"line-03","startMs":6520,"endMs":8880,"speaker":"拉塞","english":"Can I turn off the radio?","chinese":"我可以关掉收音机吗？"},
+      {"id":"line-04","startMs":9120,"endMs":11260,"speaker":"鲁娜","english":"Strange ritual.","chinese":"真是个奇怪的习惯。"},
+      {"id":"line-05","startMs":12260,"endMs":14300,"speaker":"拉塞","english":"What do you mean by that?","chinese":"你这么说是什么意思？","tip":"What do you mean by that? 用来请对方解释刚才那句话。"},
+      {"id":"line-06","startMs":15690,"endMs":17790,"speaker":"鲁娜","english":"Every day you ask me the same thing.","chinese":"你每天都问我同一件事。"},
+      {"id":"line-07","startMs":17800,"endMs":22920,"speaker":"鲁娜","english":"Just turn it off! I'm not even listening to it.","chinese":"关掉就行了！我根本没在听。"}
+    ]
+  },
+  {
+    "id": "sita-airport-luggage",
+    "level": "cet4",
+    "medium": "animation",
+    "difficulty": "beginner",
+    "title": "机场见面时帮忙拿行李",
+    "film": "Sita Sings the Blues",
+    "category": "接机与行李 · 动画长片",
+    "description": "妮娜下飞机见到来接她的戴夫。练习招呼对方和主动帮忙拿行李。",
+    "durationMs": 8200,
+    "video": "sita-airport-luggage.mp4",
+    "poster": "sita-airport-luggage.jpg",
+    "source": {
+      "page": "https://www.sitasingstheblues.com/",
+      "credit": "Nina Paley | sitasingstheblues.com",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "excerpt": "36:31.050–36:39.250"
+    },
+    "cues": [
+      {"id":"line-01","startMs":110,"endMs":1560,"speaker":"妮娜","english":"Mm, Dave!","chinese":"唔，戴夫！"},
+      {"id":"line-02","startMs":1570,"endMs":4920,"speaker":"戴夫","english":"We're in India. Uh, no kissing in public.","chinese":"我们在印度。呃，别在公共场合接吻。"},
+      {"id":"line-03","startMs":6170,"endMs":7990,"speaker":"戴夫","english":"Let me take your bag.","chinese":"我来帮你拿包吧。","tip":"用 Let me 加动词，直接提出帮忙。"}
+    ]
+  },
+  {
+    "id": "pepper-thank-for-help",
+    "level": "cet4",
+    "medium": "animation",
+    "difficulty": "intermediate",
+    "title": "谢谢你帮我把东西带齐",
+    "film": "Pepper & Carrot",
+    "category": "感谢与整理行李 · 奇幻动画",
+    "description": "猫咪替佩珀收拾了参赛物品，她一边道谢，一边检查带了什么。",
+    "durationMs": 18820,
+    "video": "pepper-thank-for-help.mp4",
+    "poster": "pepper-thank-for-help.jpg",
+    "source": {
+      "page": "https://morevnaproject.org/pepper-and-carrot/episode-6/",
+      "credit": "Morevna Project / David Revoy / Grégoire Lourme",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "excerpt": "01:04.570–01:23.390"
+    },
+    "cues": [
+      {"id":"line-01","startMs":160,"endMs":4100,"speaker":"佩珀","english":"Carrot! It's so cute that you took care of everything!","chinese":"卡萝！你把一切都安排好了，真贴心！","tip":"take care of everything 可以用来称赞对方把事情都安排妥当。"},
+      {"id":"line-02","startMs":6160,"endMs":11730,"speaker":"佩珀","english":"You even thought to bring a potion, my clothes, and my hat!","chinese":"你连药水、衣服和帽子都想到要带上！"},
+      {"id":"line-03","startMs":12300,"endMs":15980,"speaker":"佩珀","english":"Well, let's see which potion you brought.","chinese":"来看看你带的是哪一瓶药水。"},
+      {"id":"line-04","startMs":16560,"endMs":18620,"speaker":"佩珀","english":"So, what do we have here?","chinese":"那么，这是什么呢？"}
+    ]
+  },
+  {
+    "id": "elephants-can-we-go",
+    "level": "cet4",
+    "medium": "animation",
+    "difficulty": "intermediate",
+    "title": "我们能从这里走吗",
+    "film": "Elephants Dream",
+    "category": "确认路线 · 冒险动画",
+    "description": "伊莫发现了另一条路，向同伴确认能否通行。练习提议、表达不同意和追问。",
+    "durationMs": 25400,
+    "video": "elephants-can-we-go.mp4",
+    "poster": "elephants-can-we-go.jpg",
+    "source": {
+      "page": "https://archive.org/details/ElephantsDream",
+      "credit": "© 2006, Blender Foundation / Netherlands Media Art Institute / www.elephantsdream.org",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "excerpt": "06:39.920–07:05.320"
+    },
+    "cues": [
+      {"id":"line-01","startMs":130,"endMs":2730,"speaker":"伊莫","english":"Listen, Proog! Do you hear that?","chinese":"听，普罗格！你听到了吗？"},
+      {"id":"line-02","startMs":3310,"endMs":5300,"speaker":"伊莫","english":"Can we go here?","chinese":"我们可以走这里吗？"},
+      {"id":"line-03","startMs":5460,"endMs":6510,"speaker":"普罗格、伊莫","english":"There? Yeah!","chinese":"那里？对！"},
+      {"id":"line-04","startMs":6560,"endMs":8790,"speaker":"普罗格","english":"It isn't safe, Emo.","chinese":"伊莫，那里不安全。"},
+      {"id":"line-05","startMs":9600,"endMs":10130,"speaker":"伊莫","english":"But…","chinese":"可是……"},
+      {"id":"line-06","startMs":10150,"endMs":12340,"speaker":"普罗格","english":"Trust me, it's not.","chinese":"相信我，那里不安全。","tip":"it's not 省略了已提到的 safe，可用相同方式承接前一句。"},
+      {"id":"line-07","startMs":13190,"endMs":15410,"speaker":"伊莫、普罗格","english":"Well, maybe I could… No.","chinese":"嗯，也许我可以……不行。"},
+      {"id":"line-08","startMs":17280,"endMs":19920,"speaker":"伊莫、普罗格","english":"But… No! No!","chinese":"可是……不行！不行！"},
+      {"id":"line-09","startMs":20970,"endMs":23920,"speaker":"普罗格","english":"Any further questions, Emo?","chinese":"伊莫，还有其他问题吗？"},
+      {"id":"line-10","startMs":24330,"endMs":25240,"speaker":"伊莫","english":"N-no.","chinese":"没……没有。"}
+    ]
+  },
+  {
+    "id": "tears-coach-an-actor",
+    "level": "cet4",
+    "medium": "live-action",
+    "difficulty": "intermediate",
+    "title": "给搭档一点排练提示",
+    "film": "Tears of Steel",
+    "category": "演出指导 · 科幻真人短片",
+    "description": "现场负责人临场提示托姆怎样表达情绪。练习简短指令和强调语气。",
+    "durationMs": 15640,
+    "video": "tears-coach-an-actor.mp4",
+    "poster": "tears-coach-an-actor.jpg",
+    "source": {
+      "page": "https://mango.blender.org/production/tears-of-steel-download-watch/",
+      "credit": "(CC) Blender Foundation | mango.blender.org",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "excerpt": "03:53.690–04:09.330"
+    },
+    "cues": [
+      {"id":"line-01","startMs":90,"endMs":1170,"speaker":"负责人","english":"Now.","chinese":"就是现在。"},
+      {"id":"line-02","startMs":1170,"endMs":3890,"speaker":"负责人","english":"You love her.","chinese":"你爱她。"},
+      {"id":"line-03","startMs":3900,"endMs":5240,"speaker":"负责人","english":"She is your passion!","chinese":"她就是你最爱的人！"},
+      {"id":"line-04","startMs":5850,"endMs":7790,"speaker":"负责人","english":"Be tender to her.","chinese":"对她温柔一点。"},
+      {"id":"line-05","startMs":7840,"endMs":10890,"speaker":"负责人","english":"Be honest! Eh—be tender.","chinese":"真诚一点！呃，温柔一点。"},
+      {"id":"line-06","startMs":11170,"endMs":15520,"speaker":"负责人","english":"Remind her what love is.","chinese":"让她想起什么是爱。","tip":"remind her 后接 what love is，注意这里是陈述语序。"}
+    ]
+  },
+  {
+    "id": "tears-learn-from-it",
+    "level": "cet4",
+    "medium": "live-action",
+    "difficulty": "beginner",
+    "title": "事情结束后怎么复盘",
+    "film": "Tears of Steel",
+    "category": "事后感想 · 科幻真人短片",
+    "description": "一场忙乱之后，角色用几句简短的话总结。练习引入感想和委婉评价。",
+    "durationMs": 8890,
+    "video": "tears-learn-from-it.mp4",
+    "poster": "tears-learn-from-it.jpg",
+    "source": {
+      "page": "https://mango.blender.org/production/tears-of-steel-download-watch/",
+      "credit": "(CC) Blender Foundation | mango.blender.org",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "excerpt": "09:18.660–09:27.550"
+    },
+    "cues": [
+      {"id":"line-01","startMs":120,"endMs":1080,"speaker":"队员","english":"You know.","chinese":"你知道吗。"},
+      {"id":"line-02","startMs":2770,"endMs":6450,"speaker":"队员","english":"There's a lesson to be learned from this.","chinese":"这事值得我们吸取教训。","tip":"a lesson to be learned 可以用来谈一次经历带来的教训。"},
+      {"id":"line-03","startMs":7250,"endMs":8650,"speaker":"队员","english":"Could've gone worse.","chinese":"本来还可能更糟呢。"}
+    ]
+  },
+  {
+    "id": "sprite-camp-overnight",
+    "level": "cet4",
+    "medium": "animation",
+    "difficulty": "intermediate",
+    "title": "询问能不能在这里露营",
+    "film": "Sprite Fright",
+    "category": "露营与征求同意 · 奇幻动画",
+    "description": "露营者向当地精灵确认能不能留宿一晚。练习口语式请求和爽快答应。",
+    "durationMs": 9720,
+    "video": "sprite-camp-overnight.mp4",
+    "poster": "sprite-camp-overnight.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:Sprite_Fright_-_Blender_Open_Movie-full_movie.webm",
+      "credit": "(CC) Blender Foundation | studio.blender.org",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "excerpt": "03:46.490–03:56.210"
+    },
+    "cues": [
+      {"id":"line-01","startMs":40,"endMs":2740,"speaker":"露营者","english":"Hey, uh, little mushroom geezer.","chinese":"嘿，呃，小蘑菇老兄。"},
+      {"id":"line-02","startMs":2750,"endMs":4620,"speaker":"露营者","english":"You cool with us camping here for the night?","chinese":"我们在这里露营一晚，你介意吗？","tip":"口语中 You cool with …? 省略了句首的 Are，适合非正式场合。"},
+      {"id":"line-03","startMs":5470,"endMs":6530,"speaker":"森林精灵","english":"Absolutely.","chinese":"当然可以。"},
+      {"id":"line-04","startMs":6550,"endMs":9530,"speaker":"森林精灵","english":"A friend of the forest is a friend of the sprites.","chinese":"森林的朋友，就是精灵的朋友。"}
+    ]
+  },
+  {
+    "id": "princess-offer-to-help-with-buttons",
+    "level": "cet4",
+    "medium": "live-action",
+    "difficulty": "beginner",
+    "title": "帮别人扣好衣服纽扣",
+    "film": "The Little Princess",
+    "category": "主动帮忙 · 经典真人电影",
+    "description": "萨拉穿衣时有点吃力，老师伸手帮忙。练习提出帮助、表达困难和鼓励。",
+    "durationMs": 10480,
+    "video": "princess-offer-to-help-with-buttons.mp4",
+    "poster": "princess-offer-to-help-with-buttons.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:The_Little_Princess_(1939).webm",
+      "credit": "Walter Lang / 20th Century-Fox · 1939",
+      "license": "公有领域（美国）",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:The_Little_Princess_(1939).webm#Licensing",
+      "excerpt": "14:06.970–14:17.450"
+    },
+    "cues": [
+      {"id":"line-01","startMs":60,"endMs":1990,"speaker":"罗斯小姐","english":"Here, let me help you.","chinese":"来，我帮你。"},
+      {"id":"line-02","startMs":2010,"endMs":3850,"speaker":"罗斯小姐","english":"Buttons are a bother, aren't they?","chinese":"纽扣挺麻烦的，对吧？"},
+      {"id":"line-03","startMs":4130,"endMs":7190,"speaker":"萨拉","english":"I never had to button things before, but I'll learn.","chinese":"我以前从没自己扣过纽扣，不过我会学的。"},
+      {"id":"line-04","startMs":7250,"endMs":8860,"speaker":"罗斯小姐","english":"I'm sure you will.","chinese":"我相信你会学会的。"},
+      {"id":"line-05","startMs":8870,"endMs":10320,"speaker":"罗斯小姐","english":"Here, put your shoe up.","chinese":"来，把穿鞋的脚抬起来。"}
+    ]
+  },
+  {
+    "id": "princess-todays-classes",
+    "level": "cet4",
+    "medium": "live-action",
+    "difficulty": "intermediate",
+    "title": "问今天有哪些课",
+    "film": "The Little Princess",
+    "category": "学校日程 · 经典真人电影",
+    "description": "萨拉问起一天的课程和课外活动。练习问安排、列出科目和说具体时间。",
+    "durationMs": 17960,
+    "video": "princess-todays-classes.mp4",
+    "poster": "princess-todays-classes.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:The_Little_Princess_(1939).webm",
+      "credit": "Walter Lang / 20th Century-Fox · 1939",
+      "license": "公有领域（美国）",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:The_Little_Princess_(1939).webm#Licensing",
+      "excerpt": "15:27.960–15:45.920"
+    },
+    "cues": [
+      {"id":"line-01","startMs":60,"endMs":1870,"speaker":"萨拉","english":"What will I have to do today?","chinese":"我今天要做什么？"},
+      {"id":"line-02","startMs":2020,"endMs":4580,"speaker":"罗斯小姐","english":"After breakfast, you'll have a class of arithmetic.","chinese":"早餐后，你有一节算术课。"},
+      {"id":"line-03","startMs":4820,"endMs":5660,"speaker":"萨拉","english":"Arithmetic.","chinese":"算术。"},
+      {"id":"line-04","startMs":5750,"endMs":7430,"speaker":"罗斯小姐","english":"Then English, then French.","chinese":"然后是英语，再然后是法语。"},
+      {"id":"line-05","startMs":7430,"endMs":10950,"speaker":"罗斯小姐","english":"Then one in elocution and deportment, history and geography.","chinese":"接着还有朗诵、仪态、历史和地理。"},
+      {"id":"line-06","startMs":11050,"endMs":13700,"speaker":"萨拉","english":"Whew! I'm going to be a busy person, aren't I?","chinese":"呼！我可要忙坏了，对吧？"},
+      {"id":"line-07","startMs":13790,"endMs":15460,"speaker":"萨拉","english":"When do I get to ride my pony?","chinese":"那我什么时候能骑我的小马？"},
+      {"id":"line-08","startMs":15480,"endMs":17850,"speaker":"罗斯小姐","english":"Later this afternoon, about four o'clock.","chinese":"今天下午晚些时候，大概四点。","tip":"get to do 表示“有机会做某事”。"}
+    ]
+  },
+  {
+    "id": "love-compliment-the-place",
+    "level": "cet4",
+    "medium": "live-action",
+    "difficulty": "beginner",
+    "title": "做客时夸赞主人的住处",
+    "film": "Love Affair",
+    "category": "做客与参观 · 经典真人电影",
+    "description": "客人夸赞这里的环境，主人回应并邀请她进去参观。",
+    "durationMs": 19760,
+    "video": "love-compliment-the-place.mp4",
+    "poster": "love-compliment-the-place.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:Love_Affair_(1939)_by_Leo_McCarey.webm",
+      "credit": "Leo McCarey / RKO Radio Pictures · 1939",
+      "license": "公有领域（美国）",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Love_Affair_(1939)_by_Leo_McCarey.webm#Licensing",
+      "excerpt": "21:01.020–21:20.780"
+    },
+    "cues": [
+      {"id":"line-01","startMs":70,"endMs":2710,"speaker":"特丽","english":"You have a lovely place here.","chinese":"您这儿真漂亮。"},
+      {"id":"line-02","startMs":2750,"endMs":3590,"speaker":"奶奶","english":"Thank you.","chinese":"谢谢。"},
+      {"id":"line-03","startMs":4380,"endMs":6590,"speaker":"特丽","english":"I'd like to stay on forever.","chinese":"我真想一直住在这里。"},
+      {"id":"line-04","startMs":6710,"endMs":8610,"speaker":"奶奶","english":"You are too young for that.","chinese":"你还年轻，以后有的是地方可去。"},
+      {"id":"line-05","startMs":8870,"endMs":15220,"speaker":"奶奶","english":"It's a good place to sit and remember, but you still have to create your memories.","chinese":"这儿适合坐下来回忆过去，但你还得去创造自己的回忆。"},
+      {"id":"line-06","startMs":16520,"endMs":18890,"speaker":"奶奶","english":"Would you like to go inside the chapel?","chinese":"你想进去看看那座小礼拜堂吗？","tip":"go inside the chapel 的节奏可以用在参观其他场所时。"},
+      {"id":"line-07","startMs":19130,"endMs":19680,"speaker":"特丽","english":"May I?","chinese":"可以吗？"}
+    ]
+  },
+  {
+    "id": "valkaama-no-need-to-argue",
+    "level": "cet4",
+    "medium": "live-action",
+    "difficulty": "beginner",
+    "title": "和好后提议出去走走",
+    "film": "Valkaama",
+    "category": "结束争执 · 真人公路片",
+    "description": "两个人决定不再争论，起身一起出门。练习接受道歉和重新发出邀请。",
+    "durationMs": 19110,
+    "video": "valkaama-no-need-to-argue.mp4",
+    "poster": "valkaama-no-need-to-argue.jpg",
+    "source": {
+      "page": "https://www.valkaama.com/index.php?page=valkaama",
+      "credit": "Tim Baumann / Valkaama Open Source Movie Project · Music: Michael Georgi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "excerpt": "02:48.640–03:07.750"
+    },
+    "cues": [
+      {"id":"line-01","startMs":100,"endMs":2680,"speaker":"拉塞","english":"All right. No problem.","chinese":"好吧，没事。"},
+      {"id":"line-02","startMs":4400,"endMs":7260,"speaker":"鲁娜","english":"So let's go.","chinese":"那我们走吧。"},
+      {"id":"line-03","startMs":10410,"endMs":13660,"speaker":"鲁娜","english":"The day is too beautiful to spend it arguing.","chinese":"天气这么好，何必把时间花在争吵上。"},
+      {"id":"line-04","startMs":15070,"endMs":18930,"speaker":"拉塞","english":"Every day is too beautiful to spend it arguing. Let's go!","chinese":"每一天都值得好好过，没必要用来争吵。走吧！","tip":"too … to … 表示“太……而不适合做……”。"}
+    ]
+  },
+  {
+    "id": "valkaama-a-gift-for-max",
+    "level": "cet4",
+    "medium": "live-action",
+    "difficulty": "intermediate",
+    "title": "托朋友转交一份礼物",
+    "film": "Valkaama",
+    "category": "送礼与托付 · 真人公路片",
+    "description": "拉塞把一件珍爱的物品交给朋友，请她转赠给马克斯。",
+    "durationMs": 25210,
+    "video": "valkaama-a-gift-for-max.mp4",
+    "poster": "valkaama-a-gift-for-max.jpg",
+    "source": {
+      "page": "https://www.valkaama.com/index.php?page=valkaama",
+      "credit": "Tim Baumann / Valkaama Open Source Movie Project · Music: Michael Georgi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "excerpt": "17:31.010–17:56.220"
+    },
+    "cues": [
+      {"id":"line-01","startMs":110,"endMs":3580,"speaker":"拉塞","english":"Give that to Max for me.","chinese":"帮我把这个给马克斯吧。"},
+      {"id":"line-02","startMs":4240,"endMs":7950,"speaker":"拉塞","english":"This is Mr. Petri Smödhelm.","chinese":"这位叫彼得里·斯默德海尔姆先生。"},
+      {"id":"line-03","startMs":8350,"endMs":11170,"speaker":"拉塞","english":"So far he's been everywhere with me.","chinese":"到现在为止，我去哪儿都带着他。"},
+      {"id":"line-04","startMs":12030,"endMs":15720,"speaker":"拉塞","english":"He's almost become a part of me.","chinese":"他几乎已经成了我的一部分。"},
+      {"id":"line-05","startMs":15890,"endMs":20890,"speaker":"拉塞","english":"But when Max saw him, there was this glint in his eye.","chinese":"但马克斯见到他时，眼睛一下子就亮了。"},
+      {"id":"line-06","startMs":21260,"endMs":25060,"speaker":"拉塞","english":"Petri will be in good hands with him.","chinese":"彼得里交给他，我很放心。","tip":"be in good hands 表示由值得信赖的人照顾。"}
+    ]
+  },
+  {
+    "id": "love-arrange-where-to-meet",
+    "level": "cet6",
+    "medium": "live-action",
+    "difficulty": "advanced",
+    "title": "约定半年后的见面时间和地点",
+    "film": "Love Affair",
+    "category": "约见与路线 · 经典真人电影",
+    "description": "两人把日期、时间和地标写下来，反复确认细节。练习条件句和描述集合地点。",
+    "durationMs": 37700,
+    "video": "love-arrange-where-to-meet.mp4",
+    "poster": "love-arrange-where-to-meet.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:Love_Affair_(1939)_by_Leo_McCarey.webm",
+      "credit": "Leo McCarey / RKO Radio Pictures · 1939",
+      "license": "公有领域（美国）",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Love_Affair_(1939)_by_Leo_McCarey.webm#Licensing",
+      "excerpt": "39:24.520–40:02.220"
+    },
+    "cues": [
+      {"id":"line-01","startMs":100,"endMs":5960,"speaker":"米歇尔","english":"Look, if everything turns out all right, for both of us, I mean—","chinese":"听我说，要是一切顺利，我是说，我们俩都顺利的话——"},
+      {"id":"line-02","startMs":5970,"endMs":7470,"speaker":"米歇尔、特丽","english":"In six months… Yes?","chinese":"半年以后……嗯？"},
+      {"id":"line-03","startMs":7500,"endMs":9580,"speaker":"米歇尔、特丽","english":"That's July. July, yes.","chinese":"那就是七月。对，七月。"},
+      {"id":"line-04","startMs":9840,"endMs":11990,"speaker":"米歇尔、特丽","english":"I've written out these directions. Oh.","chinese":"我把去那儿的说明写下来了。哦。"},
+      {"id":"line-05","startMs":12190,"endMs":15310,"speaker":"米歇尔","english":"Read them carefully so there won't be any mistake.","chinese":"仔细读一遍，这样就不会弄错。","tip":"so there won't be any mistake 说明前一个动作的目的。"},
+      {"id":"line-06","startMs":15780,"endMs":18630,"speaker":"特丽、米歇尔","english":"“Darling, let's meet…” Mm-hmm.","chinese":"“亲爱的，我们约好见面……”嗯。"},
+      {"id":"line-07","startMs":20550,"endMs":27130,"speaker":"特丽","english":"“July first, five o'clock, one hundred and second floor, top of the Empire State Building.”","chinese":"“七月一日，五点，帝国大厦顶层，一百零二楼。”"},
+      {"id":"line-08","startMs":27250,"endMs":33450,"speaker":"米歇尔","english":"Yes. That's it right there. It's the tallest building in the world. You can't miss that.","chinese":"对，就在那里。那是世界上最高的建筑。你一定找得到。"},
+      {"id":"line-09","startMs":33790,"endMs":37610,"speaker":"特丽","english":"It's the nearest thing to heaven we have in New York.","chinese":"那是纽约最接近天堂的地方。"}
+    ]
+  },
+  {
+    "id": "princess-school-admissions",
+    "level": "cet6",
+    "medium": "live-action",
+    "difficulty": "advanced",
+    "title": "解释入学要求和房间安排",
+    "film": "The Little Princess",
+    "category": "入学沟通 · 经典真人电影",
+    "description": "校方说明面试、推荐和住宿条件，来访者说明自己没收到信。练习正式说明条件和澄清。",
+    "durationMs": 22160,
+    "video": "princess-school-admissions.mp4",
+    "poster": "princess-school-admissions.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:The_Little_Princess_(1939).webm",
+      "credit": "Walter Lang / 20th Century-Fox · 1939",
+      "license": "公有领域（美国）",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:The_Little_Princess_(1939).webm#Licensing",
+      "excerpt": "05:20.290–05:42.450"
+    },
+    "cues": [
+      {"id":"line-01","startMs":50,"endMs":6080,"speaker":"明钦小姐","english":"But I wrote you, explaining that I do not take young ladies without an interview and the most impeccable references.","chinese":"可我写信解释过，学生要通过面试，还要有完全可靠的推荐信，我才会录取。"},
+      {"id":"line-02","startMs":6270,"endMs":10140,"speaker":"明钦小姐","english":"I wrote you also that at the moment I had no vacant rooms.","chinese":"我也写过，当时没有空房间。"},
+      {"id":"line-03","startMs":10860,"endMs":13900,"speaker":"萨拉","english":"Well, in that case, Daddy, we might as well move on.","chinese":"那样的话，爸爸，我们不如去别处吧。","tip":"in that case 承接对方刚说明的情况，might as well 用来提出顺势而为的选择。"},
+      {"id":"line-04","startMs":14030,"endMs":15390,"speaker":"克鲁上尉","english":"This is a bit awkward.","chinese":"这有点难办。"},
+      {"id":"line-05","startMs":15790,"endMs":21090,"speaker":"克鲁上尉","english":"You see, your letter never reached me, and I'm afraid it never occurred to me that any school wouldn't welcome my little Sara.","chinese":"您看，我没收到您的信。恐怕我从来没想到会有学校不欢迎我的小萨拉。"},
+      {"id":"line-06","startMs":21310,"endMs":22080,"speaker":"明钦小姐","english":"Obviously.","chinese":"这倒看得出来。"}
+    ]
+  },
+  {
+    "id": "tears-of-steel-conversation",
+    "level": "cet6",
+    "medium": "live-action",
+    "difficulty": "advanced",
+    "title": "说出真正的顾虑",
+    "film": "Tears of Steel",
+    "category": "科幻真人短片",
+    "description": "两人从谈理想聊到彼此的顾虑。练习自然语速下的追问与回应。",
+    "durationMs": 21750,
+    "video": "tears-of-steel-conversation.mp4",
+    "poster": "tears-of-steel-conversation.jpg",
+    "source": {
+      "page": "https://mango.blender.org/production/tears-of-steel-download-watch/",
+      "credit": "(CC) Blender Foundation | mango.blender.org",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "excerpt": "00:24.05–00:45.80"
+    },
+    "cues": [
+      {"id":"follow-our-passions","startMs":50,"endMs":3250,"speaker":"Thom","english":"Look, Celia, we have to follow our passions.","chinese":"听我说，西莉娅，我们都得追求自己真正热爱的事。","tip":"have to 在原声里说得很快，先听清节奏，再模仿。"},
+      {"id":"robotics-and-space","startMs":3290,"endMs":6510,"speaker":"Thom","english":"You have your robotics, and I just want to be awesome in space.","chinese":"你有你的机器人研究，而我只想在太空里干一番事业。","tip":"以 and 为界拆成两个意群。"},
+      {"id":"robot-hand","startMs":6640,"endMs":10650,"speaker":"Celia","english":"Why don't you just admit that you're freaked out by my robot hand?","chinese":"你为什么不干脆承认，你就是被我的机械手吓到了？","tip":"留意 don't you 的连读，以及 freaked out 的重音。"},
+      {"id":"hesitation","startMs":10700,"endMs":12700,"speaker":"Thom","english":"I'm not freaked out by—it's…","chinese":"我才没被吓到，只是……"},
+      {"id":"admission","startMs":13560,"endMs":15550,"speaker":"Thom","english":"All right, fine! I'm freaked out!","chinese":"好吧，好吧！我确实被吓到了！"},
+      {"id":"nightmares","startMs":15560,"endMs":19150,"speaker":"Thom","english":"I have nightmares that I'm being chased by these giant robotic claws of death…","chinese":"我做噩梦，梦见自己被那些可怕的巨大机械爪追着跑……","tip":"先分开练 I'm being chased 和 by these giant robotic claws，再连起来读。"},
+      {"id":"were-done","startMs":19160,"endMs":21500,"speaker":"Celia","english":"Whatever, Thom. We're done.","chinese":"随便吧，汤姆。我们结束了。"}
+    ]
+  },
+  {
+    "id": "valkaama-publishing-poems",
+    "level": "cet6",
+    "medium": "live-action",
+    "difficulty": "advanced",
+    "title": "提出帮朋友发表作品",
+    "film": "Valkaama",
+    "category": "创作与提议 · 真人公路片",
+    "description": "鲁娜介绍了能够帮忙发表诗作的人，拉塞解释了自己的写作动机。",
+    "durationMs": 25630,
+    "video": "valkaama-publishing-poems.mp4",
+    "poster": "valkaama-publishing-poems.jpg",
+    "source": {
+      "page": "https://www.valkaama.com/index.php?page=valkaama",
+      "credit": "Tim Baumann / Valkaama Open Source Movie Project · Music: Michael Georgi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "excerpt": "01:37.640–02:03.270"
+    },
+    "cues": [
+      {"id":"line-01","startMs":160,"endMs":2670,"speaker":"鲁娜","english":"Why don't you want to show me your poems?","chinese":"为什么你不愿意把诗给我看？"},
+      {"id":"line-02","startMs":3220,"endMs":7480,"speaker":"鲁娜","english":"You must have written hundreds of them since we met each other.","chinese":"从我们认识到现在，你肯定已经写了几百首。","tip":"must have written 表示对过去情况的有把握推测。"},
+      {"id":"line-03","startMs":8690,"endMs":11890,"speaker":"拉塞","english":"I already told you, I'm writing for myself.","chinese":"我说过了，我写诗是给自己看的。"},
+      {"id":"line-04","startMs":12560,"endMs":16970,"speaker":"鲁娜","english":"Yes, but I phoned one of my friends this morning.","chinese":"是，可我今天早上给一位朋友打了电话。"},
+      {"id":"line-05","startMs":17090,"endMs":20320,"speaker":"鲁娜","english":"She knows someone who could help you to publish your poems.","chinese":"她认识一个能帮你发表诗作的人。"},
+      {"id":"line-06","startMs":20330,"endMs":21810,"speaker":"拉塞","english":"No, I don't want that!","chinese":"不，我不想那样！"},
+      {"id":"line-07","startMs":22630,"endMs":25560,"speaker":"拉塞","english":"What I am writing, I am writing for a different purpose.","chinese":"我写这些有别的目的。"}
+    ]
+  },
+  {
+    "id": "sprite-class-project",
+    "level": "cet6",
+    "medium": "animation",
+    "difficulty": "advanced",
+    "title": "给小组项目起名字",
+    "film": "Sprite Fright",
+    "category": "校园小组活动 · 动画短片",
+    "description": "艾莉给班级项目提了个带双关的名字。练习提出建议、解释笑点和表达关切。",
+    "durationMs": 25550,
+    "video": "sprite-class-project.mp4",
+    "poster": "sprite-class-project.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:Sprite_Fright_-_Blender_Open_Movie-full_movie.webm",
+      "credit": "(CC) Blender Foundation | studio.blender.org",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "excerpt": "00:43.600–01:09.150"
+    },
+    "cues": [
+      {"id":"come-on-team","startMs":100,"endMs":1380,"speaker":"艾莉","english":"Come on, team!","chinese":"大家快跟上！"},
+      {"id":"dilly-dally","startMs":1400,"endMs":4750,"speaker":"艾莉","english":"We mustn't dilly-dally when there's so much nature to see!","chinese":"还有这么多自然景物要看，我们可不能磨蹭！"},
+      {"id":"class-project-name","startMs":4920,"endMs":9320,"speaker":"艾莉","english":"I was thinking we should call our class project ‘Fungi in a Forest’!","chinese":"我在想，要不把我们的班级项目叫作《森林里的真菌》吧！","tip":"I was thinking we should … 用来委婉地提出建议。"},
+      {"id":"fun-guys","startMs":9940,"endMs":12480,"speaker":"艾莉","english":"Get it? Because we're a group of fun guys.","chinese":"懂了吗？因为我们是一群有趣的家伙。","tip":"这里 fungi 的读音和 fun guys 相近。"},
+      {"id":"also-fungi","startMs":12480,"endMs":13920,"speaker":"艾莉","english":"And also fungi, which—","chinese":"也有真菌，所以——"},
+      {"id":"in-distress","startMs":13960,"endMs":17890,"speaker":"艾莉","english":"Shush! That's a yellow wagtail. And she's in distress!","chinese":"嘘！那是只黄鹡鸰，它有麻烦了！"},
+      {"id":"there-there","startMs":19200,"endMs":21640,"speaker":"艾莉","english":"There, there, my little Motacilla flava.","chinese":"好了，好了，我的小黄鹡鸰。","tip":"There, there 常用来安慰对方，后面是黄鹡鸰的学名。"},
+      {"id":"look-at-her-go","startMs":23140,"endMs":25440,"speaker":"艾莉","english":"Oh! Look at her go!","chinese":"哦！看它飞起来了！"}
+    ]
+  },
+  {
+    "id": "pepper-opening-the-contest",
+    "level": "cet6",
+    "medium": "animation",
+    "difficulty": "intermediate",
+    "title": "主持人宣布比赛开幕",
+    "film": "Pepper & Carrot",
+    "category": "活动主持 · 奇幻动画",
+    "description": "市长宣布比赛开始，介绍参赛者并请观众鼓掌。练习正式场合的开场表达。",
+    "durationMs": 16580,
+    "video": "pepper-opening-the-contest.mp4",
+    "poster": "pepper-opening-the-contest.jpg",
+    "source": {
+      "page": "https://morevnaproject.org/pepper-and-carrot/episode-6/",
+      "credit": "Morevna Project / David Revoy / Grégoire Lourme",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "excerpt": "01:38.110–01:54.690"
+    },
+    "cues": [
+      {"id":"line-01","startMs":170,"endMs":7050,"speaker":"市长","english":"As mayor of Komona, I declare the potion contest… open!","chinese":"作为科莫纳的市长，我宣布药水大赛……正式开始！","tip":"用停顿把 declare the contest 和 open 分开，模仿宣布开幕的语气。"},
+      {"id":"line-02","startMs":8520,"endMs":13160,"speaker":"市长","english":"Four young witches are participating in this contest!","chinese":"四位年轻女巫将参加这场比赛！"},
+      {"id":"line-03","startMs":13410,"endMs":16490,"speaker":"市长","english":"Please give a huge round of applause!","chinese":"请大家热烈鼓掌！"}
+    ]
+  },
+  {
+    "id": "elephants-disagree",
+    "level": "cet6",
+    "medium": "animation",
+    "difficulty": "intermediate",
+    "title": "说出你的不同意见",
+    "film": "Elephants Dream",
+    "category": "观点交锋 · 动画短片",
+    "description": "两位旅伴对同一个地方产生不同看法。练习带有情绪的反问、解释和回应。",
+    "durationMs": 21770,
+    "video": "elephants-disagree.mp4",
+    "poster": "elephants-disagree.jpg",
+    "source": {
+      "page": "https://archive.org/details/ElephantsDream",
+      "credit": "© 2006, Blender Foundation / Netherlands Media Art Institute / www.elephantsdream.org",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "excerpt": "07:15.350–07:37.120"
+    },
+    "cues": [
+      {"id":"why-cant-you-see","startMs":50,"endMs":3150,"speaker":"普罗格","english":"Why can't you see the beauty of this place?","chinese":"你怎么就看不出这个地方的美呢？"},
+      {"id":"the-way-it-works","startMs":3550,"endMs":5530,"speaker":"普罗格","english":"The way it works.","chinese":"它运转的方式。"},
+      {"id":"how-perfect","startMs":5800,"endMs":8700,"speaker":"普罗格","english":"How… how perfect it is.","chinese":"它有多……多么完美。"},
+      {"id":"i-dont-see","startMs":9080,"endMs":11590,"speaker":"伊莫","english":"No, Proog, I don't see.","chinese":"不，普罗格，我看不出来。"},
+      {"id":"nothing-there","startMs":11710,"endMs":14940,"speaker":"伊莫","english":"I don't see because there's nothing there.","chinese":"我看不出来，因为那里根本什么都没有。"},
+      {"id":"trust-my-life","startMs":16110,"endMs":19890,"speaker":"伊莫","english":"And why should I trust my life to something that isn't there?","chinese":"我为什么要把自己的性命托付给一样根本不存在的东西？","tip":"在 my life 后稍顿，再接 to something that isn't there。"},
+      {"id":"can-you-tell-me","startMs":20250,"endMs":21650,"speaker":"伊莫","english":"Well, can you tell me that?","chinese":"那你能告诉我为什么吗？"}
+    ]
+  },
+  {
+    "id": "sita-contract-call",
+    "level": "cet6",
+    "medium": "animation",
+    "difficulty": "intermediate",
+    "title": "在电话里聊工作续约",
+    "film": "Sita Sings the Blues",
+    "category": "跨国通话 · 动画长片",
+    "description": "一通电话聊到异地工作和合同延期。练习自然语速下报近况、表达惊讶和追问。",
+    "durationMs": 26210,
+    "video": "sita-contract-call.mp4",
+    "poster": "sita-contract-call.jpg",
+    "source": {
+      "page": "https://www.sitasingstheblues.com/",
+      "credit": "Nina Paley | sitasingstheblues.com",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "excerpt": "24:48.770–25:14.980"
+    },
+    "cues": [
+      {"id":"hello","startMs":120,"endMs":1110,"speaker":"妮娜","english":"Hello?","chinese":"喂？"},
+      {"id":"its-me","startMs":1280,"endMs":2160,"speaker":"戴夫","english":"It's me.","chinese":"是我。"},
+      {"id":"where-are-you","startMs":2250,"endMs":4370,"speaker":"妮娜","english":"Dave! Where are you?","chinese":"戴夫！你在哪儿？"},
+      {"id":"at-home","startMs":4510,"endMs":7030,"speaker":"戴夫","english":"Trivandrum, silly. At home.","chinese":"在特里凡得琅啊，小傻瓜。在家里呢。"},
+      {"id":"home-phone","startMs":7340,"endMs":8860,"speaker":"妮娜","english":"You have a home phone?","chinese":"你家里装电话了？"},
+      {"id":"of-course","startMs":8970,"endMs":10060,"speaker":"戴夫","english":"Of course.","chinese":"当然。"},
+      {"id":"been-gone","startMs":10260,"endMs":13580,"speaker":"妮娜","english":"You've been gone a month and you never emailed me your phone number.","chinese":"你都走了一个月了，一直没把电话号码发给我。","tip":"先练 You've been gone a month，再接后半句。"},
+      {"id":"i-didnt","startMs":13590,"endMs":14610,"speaker":"戴夫","english":"I didn't?","chinese":"我没发吗？"},
+      {"id":"good-news","startMs":15130,"endMs":17170,"speaker":"戴夫","english":"Well, I have some good news.","chinese":"对了，我有个好消息。"},
+      {"id":"extended-contract","startMs":17440,"endMs":20430,"speaker":"戴夫","english":"They've extended my contract another year!","chinese":"他们给我续签了一年！","tip":"extend my contract 是‘延长我的合同’，another year 说明延长了一年。"},
+      {"id":"be-back","startMs":20550,"endMs":24230,"speaker":"妮娜","english":"What? Another year? You said you'd be back in six months!","chinese":"什么？再待一年？你说过半年就回来！","tip":"you'd be back 是 you would be back 的缩写。"},
+      {"id":"like-it-here","startMs":24440,"endMs":26120,"speaker":"戴夫","english":"But I like it here.","chinese":"可是我喜欢这里。"}
+    ]
+  },
+  {
+    "id": "valkaama-why-i-write",
+    "level": "cet6",
+    "medium": "live-action",
+    "difficulty": "intermediate",
+    "title": "解释自己为什么写作",
+    "film": "Valkaama",
+    "category": "爱好与自我表达 · 真人公路片",
+    "description": "两个人谈到写作是否应当追求名气。练习说明个人动机和承接别人的话。",
+    "durationMs": 20790,
+    "video": "valkaama-why-i-write.mp4",
+    "poster": "valkaama-why-i-write.jpg",
+    "source": {
+      "page": "https://www.valkaama.com/index.php?page=valkaama",
+      "credit": "Tim Baumann / Valkaama Open Source Movie Project · Music: Michael Georgi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "excerpt": "02:06.940–02:27.730"
+    },
+    "cues": [
+      {"id":"line-01","startMs":70,"endMs":4930,"speaker":"拉塞","english":"I'm not one of those people who writes to become famous and make big money.","chinese":"我不是那种为了出名和赚大钱才写作的人。"},
+      {"id":"line-02","startMs":5900,"endMs":9290,"speaker":"鲁娜","english":"So why are you writing so much?","chinese":"那你为什么还写这么多呢？"},
+      {"id":"line-03","startMs":11780,"endMs":15590,"speaker":"拉塞","english":"Writing and poetry are simply a part of me.","chinese":"写作和诗歌就是我的一部分。","tip":"在 Writing and poetry 后停一拍，再说出你想强调的内容。"},
+      {"id":"line-04","startMs":15600,"endMs":18030,"speaker":"鲁娜","english":"As well as traveling, I know.","chinese":"还有旅行，我知道。"},
+      {"id":"line-05","startMs":18270,"endMs":20640,"speaker":"鲁娜","english":"You already mentioned that.","chinese":"你已经提过了。"}
+    ]
+  },
+  {
+    "id": "sita-piece-together-the-story",
+    "level": "cet6",
+    "medium": "animation",
+    "difficulty": "advanced",
+    "title": "把故事里的线索拼起来",
+    "film": "Sita Sings the Blues",
+    "category": "讨论与复述 · 动画长片",
+    "description": "讲述者互相补充故事的细节，也在听不明白的地方及时追问。",
+    "durationMs": 31240,
+    "video": "sita-piece-together-the-story.mp4",
+    "poster": "sita-piece-together-the-story.jpg",
+    "source": {
+      "page": "https://www.sitasingstheblues.com/",
+      "credit": "Nina Paley | sitasingstheblues.com",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "excerpt": "22:03.060–22:34.300"
+    },
+    "cues": [
+      {"id":"line-01","startMs":70,"endMs":2140,"speaker":"讲述者甲","english":"But you know what Sita does then?","chinese":"但你知道悉多后来做了什么吗？"},
+      {"id":"line-02","startMs":2170,"endMs":4490,"speaker":"讲述者甲","english":"How she is able to tell these people where she—","chinese":"她是怎么让大家知道自己在哪儿的——"},
+      {"id":"line-03","startMs":4500,"endMs":8050,"speaker":"讲述者乙","english":"She drops her jewelry along the way, right?","chinese":"她一路扔下自己的首饰，对吧？"},
+      {"id":"line-04","startMs":8070,"endMs":12740,"speaker":"讲述者乙","english":"And that's how they were able to find her. It went all the way up to Lanka.","chinese":"所以他们才能找到她。线索一路通到了楞伽。"},
+      {"id":"line-05","startMs":13590,"endMs":15930,"speaker":"讲述者丙","english":"How many times did she drop the jewelry?","chinese":"她扔了几次首饰？"},
+      {"id":"line-06","startMs":15940,"endMs":18570,"speaker":"讲述者乙","english":"She was wearing a whole lot of jewelry in the forest.","chinese":"她在树林里戴着好多首饰。"},
+      {"id":"line-07","startMs":18700,"endMs":25570,"speaker":"讲述者甲","english":"I mean, no, remember, she's not wearing any jewelry 'cause she left everything before she left Ayodhya and she came—","chinese":"不是，你记得吗，她没戴首饰，因为她离开阿逾陀之前就把那些东西都留下了，她过来的时候——","tip":"先用 I mean, no 纠正，再用 'cause 补上理由。"},
+      {"id":"line-08","startMs":25580,"endMs":26430,"speaker":"讲述者丙","english":"Oh, she left everything?","chinese":"哦，她把东西都留下了？"},
+      {"id":"line-09","startMs":26470,"endMs":29460,"speaker":"讲述者甲","english":"Right, she just came in her Sanyasi clothes.","chinese":"对，她只穿了苦行者的衣服。"},
+      {"id":"line-10","startMs":29490,"endMs":30980,"speaker":"讲述者乙","english":"Don't challenge these stories.","chinese":"别跟这些故事较真了。"}
+    ]
+  },
+  {
+    "id": "cosmos-product-pitch",
+    "level": "cet6",
+    "medium": "animation",
+    "difficulty": "advanced",
+    "title": "销售员介绍一件新产品",
+    "film": "Cosmos Laundromat",
+    "category": "产品介绍 · 奇幻动画",
+    "description": "维克托先说使用体验，再讲产品功能。练习推介语气和连续列举卖点。",
+    "durationMs": 23740,
+    "video": "cosmos-product-pitch.mp4",
+    "poster": "cosmos-product-pitch.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm",
+      "credit": "(CC) Blender Foundation | gooseberry.blender.org",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "excerpt": "04:30.070–04:53.810"
+    },
+    "cues": [
+      {"id":"line-01","startMs":10,"endMs":2260,"speaker":"维克托","english":"Ah, you will not regret this.","chinese":"啊，你一定不会后悔。"},
+      {"id":"line-02","startMs":2550,"endMs":5130,"speaker":"维克托","english":"The adventures you will have…","chinese":"想想你就要经历的冒险……"},
+      {"id":"line-03","startMs":5560,"endMs":8110,"speaker":"维克托","english":"All the lives you've ever wanted…","chinese":"你以前想过的种种人生……"},
+      {"id":"line-04","startMs":8850,"endMs":11010,"speaker":"维克托","english":"All you've been missing…","chinese":"还有你一直错过的一切……"},
+      {"id":"line-05","startMs":11580,"endMs":16080,"speaker":"维克托","english":"Here. This is the best product we have in store.","chinese":"给你。这是我们店里最好的产品。","tip":"we have in store 修饰 the best product，可以先把后半段单独读顺。"},
+      {"id":"line-06","startMs":16090,"endMs":23630,"speaker":"维克托","english":"Variable spin speed, excellent tumble performance, in one handy device. Squeaky clean!","chinese":"可调转速、出色的翻滚性能，都在这一台方便的设备里。洗得干干净净！"}
+    ]
+  },
+  {
+    "id": "morevna-leave-the-keys",
+    "level": "cet6",
+    "medium": "animation",
+    "difficulty": "advanced",
+    "title": "留钥匙时交代注意事项",
+    "film": "Morevna",
+    "category": "借住与交代 · 科幻动画",
+    "description": "玛丽娅留下钥匙并快速说明使用限制。练习条件、允许和禁止的表达。",
+    "durationMs": 14770,
+    "video": "morevna-leave-the-keys.mp4",
+    "poster": "morevna-leave-the-keys.jpg",
+    "source": {
+      "page": "https://morevnaproject.org/anime/episode-3/",
+      "credit": "Morevna Project | morevnaproject.org",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "excerpt": "02:36.170–02:50.940"
+    },
+    "cues": [
+      {"id":"line-01","startMs":10,"endMs":4820,"speaker":"玛丽娅","english":"In case of a power outage, turn on the electric generator and don't forget to restart the air defense system.","chinese":"万一停电，就打开发电机，别忘了重启防御系统。","tip":"先读 in case of a power outage，再分别练两个指令。"},
+      {"id":"line-02","startMs":5290,"endMs":7750,"speaker":"玛丽娅","english":"Here are the keys to all the doors in the mansion.","chinese":"这是宅邸里所有门的钥匙。"},
+      {"id":"line-03","startMs":7850,"endMs":12210,"speaker":"玛丽娅","english":"Feel free to go anywhere, but don't touch this key and don't unlock the door.","chinese":"你想去哪儿都行，但别碰这把钥匙，也别打开那扇门。"},
+      {"id":"line-04","startMs":12220,"endMs":13360,"speaker":"伊万","english":"But why?","chinese":"可为什么？"},
+      {"id":"line-05","startMs":13380,"endMs":14680,"speaker":"玛丽娅","english":"Just don't!","chinese":"听我的，别开！"}
+    ]
+  },
+  {
+    "id": "tears-calling-action",
+    "level": "cet6",
+    "medium": "live-action",
+    "difficulty": "intermediate",
+    "title": "喊开拍后临场道歉",
+    "film": "Tears of Steel",
+    "category": "拍摄现场 · 科幻真人短片",
+    "description": "倒数、系统播报和演员的现场回应接连出现。练习听懂短促指令和临场道歉。",
+    "durationMs": 11460,
+    "video": "tears-calling-action.mp4",
+    "poster": "tears-calling-action.jpg",
+    "source": {
+      "page": "https://mango.blender.org/production/tears-of-steel-download-watch/",
+      "credit": "(CC) Blender Foundation | mango.blender.org",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "excerpt": "04:53.160–05:04.620"
+    },
+    "cues": [
+      {"id":"line-01","startMs":110,"endMs":1960,"speaker":"负责人","english":"And… action!","chinese":"好……开拍！"},
+      {"id":"line-02","startMs":3520,"endMs":5600,"speaker":"系统","english":"Memory overwrite in progress!","chinese":"正在覆盖记忆！"},
+      {"id":"line-03","startMs":6040,"endMs":7890,"speaker":"西莉娅","english":"You're a jerk, Thom!","chinese":"托姆，你真够讨厌的！"},
+      {"id":"line-04","startMs":8830,"endMs":11330,"speaker":"演员","english":"Oh! Sorry, sorry.","chinese":"哎！不好意思，不好意思。","tip":"sorry 连说两次，第二次更轻，试着模仿节奏。"}
+    ]
+  },
+  {
+    "id": "princess-may-i-come-in",
+    "level": "cet6",
+    "medium": "live-action",
+    "difficulty": "intermediate",
+    "title": "请求进门解释误会",
+    "film": "The Little Princess",
+    "category": "登门致歉 · 经典真人电影",
+    "description": "克鲁上尉登门解释一场误会。练习礼貌开场、请求允许和道歉。",
+    "durationMs": 28220,
+    "video": "princess-may-i-come-in.mp4",
+    "poster": "princess-may-i-come-in.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:The_Little_Princess_(1939).webm",
+      "credit": "Walter Lang / 20th Century-Fox · 1939",
+      "license": "公有领域（美国）",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:The_Little_Princess_(1939).webm#Licensing",
+      "excerpt": "04:17.420–04:45.640"
+    },
+    "cues": [
+      {"id":"line-01","startMs":110,"endMs":3060,"speaker":"克鲁上尉","english":"Just a moment. You are Miss Minchin?","chinese":"请等一下。您是明钦小姐吗？"},
+      {"id":"line-02","startMs":3270,"endMs":4190,"speaker":"明钦小姐","english":"I am.","chinese":"我是。"},
+      {"id":"line-03","startMs":4200,"endMs":7960,"speaker":"克鲁上尉","english":"I'm Captain Crewe. I fear I've caused you no end of inconvenience.","chinese":"我是克鲁上尉。恐怕我给您添了不少麻烦。"},
+      {"id":"line-04","startMs":8070,"endMs":10410,"speaker":"明钦小姐","english":"You most certainly have, Captain Crewe.","chinese":"您确实添了不少麻烦，克鲁上尉。"},
+      {"id":"line-05","startMs":10510,"endMs":12110,"speaker":"克鲁上尉","english":"May I step inside and explain?","chinese":"我可以进去解释一下吗？","tip":"May I …? 可以用来正式、礼貌地征求同意。"},
+      {"id":"line-06","startMs":12230,"endMs":13360,"speaker":"明钦小姐","english":"Come in.","chinese":"请进。"},
+      {"id":"line-07","startMs":13860,"endMs":14820,"speaker":"克鲁上尉","english":"Wait here with the pony.","chinese":"你和小马在这里等着。"},
+      {"id":"line-08","startMs":14830,"endMs":15900,"speaker":"车夫","english":"Righto, governor.","chinese":"好嘞，先生。"},
+      {"id":"line-09","startMs":17390,"endMs":21140,"speaker":"克鲁上尉","english":"I'm terribly sorry. I had no intention of having the pony delivered inside your house.","chinese":"我非常抱歉。我没打算让人把小马送进您家里。"},
+      {"id":"line-10","startMs":21140,"endMs":23370,"speaker":"明钦小姐","english":"There are a number of things beside the pony.","chinese":"麻烦事还不止这匹小马。"},
+      {"id":"line-11","startMs":23380,"endMs":26080,"speaker":"明钦小姐","english":"Parcels have been arriving here, collect, for your daughter for hours.","chinese":"这几个小时一直有人送来您女儿的包裹，还要我们付运费。"},
+      {"id":"line-12","startMs":26090,"endMs":28140,"speaker":"明钦小姐","english":"Follow me, please.","chinese":"请跟我来。"}
+    ]
+  },
+  {
+    "id": "princess-request-for-a-favor",
+    "level": "cet6",
+    "medium": "live-action",
+    "difficulty": "advanced",
+    "title": "请求帮忙时先说清理由",
+    "film": "The Little Princess",
+    "category": "请求与说明 · 经典真人电影",
+    "description": "萨拉想为即将离开的老师做点事，先告诉校长自己为什么这样想。",
+    "durationMs": 29560,
+    "video": "princess-request-for-a-favor.mp4",
+    "poster": "princess-request-for-a-favor.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:The_Little_Princess_(1939).webm",
+      "credit": "Walter Lang / 20th Century-Fox · 1939",
+      "license": "公有领域（美国）",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:The_Little_Princess_(1939).webm#Licensing",
+      "excerpt": "28:18.300–28:47.860"
+    },
+    "cues": [
+      {"id":"line-01","startMs":90,"endMs":2890,"speaker":"萨拉","english":"Miss Minchin, I wanted to ask you something.","chinese":"明钦小姐，我想问您一件事。"},
+      {"id":"line-02","startMs":2910,"endMs":5730,"speaker":"明钦小姐","english":"Oh, it's you. What do you want, dear?","chinese":"哦，是你。亲爱的，你想问什么？"},
+      {"id":"line-03","startMs":5820,"endMs":7610,"speaker":"萨拉","english":"I want to ask you a big favor.","chinese":"我想请您帮个大忙。"},
+      {"id":"line-04","startMs":7620,"endMs":8130,"speaker":"明钦小姐","english":"Yes?","chinese":"什么事？"},
+      {"id":"line-05","startMs":8150,"endMs":11260,"speaker":"萨拉","english":"Mr. Geoffrey's leaving today for the war.","chinese":"杰弗里先生今天要出发去前线。"},
+      {"id":"line-06","startMs":11270,"endMs":13140,"speaker":"萨拉","english":"He's been so very nice to me.","chinese":"他一直对我很好。"},
+      {"id":"line-07","startMs":13150,"endMs":18610,"speaker":"萨拉","english":"I thought I ought to fill my social obligations by doing something for him. That's what you teach us, isn't it?","chinese":"我想我应该尽一点人情，为他做点什么。这是您教我们的，对吗？"},
+      {"id":"line-08","startMs":18620,"endMs":21720,"speaker":"萨拉","english":"When someone shows you a kindness, you show them one in return.","chinese":"别人对你好，你也应该回报他的善意。","tip":"in return 表示“作为回报”，注意前后两处 show 的搭配。"},
+      {"id":"line-09","startMs":22400,"endMs":27150,"speaker":"明钦小姐","english":"Doing something for Mr. Geoffrey scarcely comes under the rules of social obligations.","chinese":"为杰弗里先生做点什么，恐怕还算不上礼节义务。"},
+      {"id":"line-10","startMs":27160,"endMs":29500,"speaker":"明钦小姐","english":"But what is it you want to do for him?","chinese":"不过，你具体想为他做些什么？"}
+    ]
+  },
+  {
+    "id": "princess-invite-someone-to-tea",
+    "level": "cet6",
+    "medium": "live-action",
+    "difficulty": "intermediate",
+    "title": "征求同意后邀请客人喝茶",
+    "film": "The Little Princess",
+    "category": "邀请与许可 · 经典真人电影",
+    "description": "萨拉想邀请老师来喝茶。练习礼貌请求、附带条件地同意和表达感谢。",
+    "durationMs": 18110,
+    "video": "princess-invite-someone-to-tea.mp4",
+    "poster": "princess-invite-someone-to-tea.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:The_Little_Princess_(1939).webm",
+      "credit": "Walter Lang / 20th Century-Fox · 1939",
+      "license": "公有领域（美国）",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:The_Little_Princess_(1939).webm#Licensing",
+      "excerpt": "28:47.870–29:05.980"
+    },
+    "cues": [
+      {"id":"line-01","startMs":90,"endMs":1520,"speaker":"萨拉","english":"May I have him for tea?","chinese":"我能请他来喝茶吗？"},
+      {"id":"line-02","startMs":1530,"endMs":2880,"speaker":"明钦小姐","english":"Here, at the school?","chinese":"在这里，在学校里？"},
+      {"id":"line-03","startMs":2890,"endMs":6190,"speaker":"萨拉","english":"Oh, couldn't I, please, since he's going away to war?","chinese":"拜托，可以吗？他马上就要去前线了。"},
+      {"id":"line-04","startMs":6530,"endMs":9890,"speaker":"明钦小姐","english":"I suppose it would be permissible, since he was one of the teachers.","chinese":"他曾经是我们的老师，我想可以破例。"},
+      {"id":"line-05","startMs":10070,"endMs":13110,"speaker":"明钦小姐","english":"You need not mention it to the other young ladies, however.","chinese":"不过，你不用跟其他同学提起这件事。","tip":"need not mention 表示“不必提起”，however 在句末引出附带条件。"},
+      {"id":"line-06","startMs":13130,"endMs":15540,"speaker":"萨拉","english":"No, Miss Minchin. Thank you, Miss Minchin!","chinese":"我不会说的，明钦小姐。谢谢您！"},
+      {"id":"line-07","startMs":16260,"endMs":18040,"speaker":"萨拉","english":"Oh, thank you, Miss Minchin!","chinese":"哦，太谢谢您了，明钦小姐！"}
+    ]
+  },
+  {
+    "id": "love-painting-feedback",
+    "level": "cet6",
+    "medium": "live-action",
+    "difficulty": "intermediate",
+    "title": "评价一幅画并解释为什么停笔",
+    "film": "Love Affair",
+    "category": "艺术与评价 · 经典真人电影",
+    "description": "特丽欣赏一幅画，奶奶告诉她画家很有才华，同时也对自己很挑剔。",
+    "durationMs": 30580,
+    "video": "love-painting-feedback.mp4",
+    "poster": "love-painting-feedback.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:Love_Affair_(1939)_by_Leo_McCarey.webm",
+      "credit": "Leo McCarey / RKO Radio Pictures · 1939",
+      "license": "公有领域（美国）",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Love_Affair_(1939)_by_Leo_McCarey.webm#Licensing",
+      "excerpt": "25:03.100–25:33.680"
+    },
+    "cues": [
+      {"id":"line-01","startMs":100,"endMs":2100,"speaker":"奶奶","english":"You like it?","chinese":"你喜欢它吗？"},
+      {"id":"line-02","startMs":2660,"endMs":5440,"speaker":"特丽","english":"Yes, it's charming. Who did that?","chinese":"喜欢，这画很迷人。是谁画的？"},
+      {"id":"line-03","startMs":5810,"endMs":6740,"speaker":"奶奶","english":"Michel.","chinese":"米歇尔。"},
+      {"id":"line-04","startMs":7410,"endMs":8370,"speaker":"特丽","english":"Michel?","chinese":"米歇尔？"},
+      {"id":"line-05","startMs":8380,"endMs":11580,"speaker":"奶奶","english":"He painted it for me.","chinese":"他是为我画的。"},
+      {"id":"line-06","startMs":13190,"endMs":14670,"speaker":"特丽","english":"Why, it's good!","chinese":"哎呀，画得真好！"},
+      {"id":"line-07","startMs":14680,"endMs":16780,"speaker":"奶奶","english":"He's very talented.","chinese":"他很有天分。"},
+      {"id":"line-08","startMs":17050,"endMs":20970,"speaker":"特丽","english":"Oh, forgive me. You see, I wouldn't have any way of knowing.","chinese":"哦，请原谅。我实在没办法事先知道。"},
+      {"id":"line-09","startMs":21300,"endMs":24600,"speaker":"奶奶","english":"Unfortunately, he is also very critical.","chinese":"可惜，他对自己也特别挑剔。"},
+      {"id":"line-10","startMs":24610,"endMs":29020,"speaker":"奶奶","english":"As a result, he hasn't done anything since.","chinese":"所以从那以后，他就没再画过。","tip":"As a result 用来引出前一句造成的结果。"},
+      {"id":"line-11","startMs":29100,"endMs":30450,"speaker":"特丽","english":"What a pity.","chinese":"真可惜。"}
+    ]
+  },
+  {
+    "id": "love-laugh-about-childhood",
+    "level": "cet6",
+    "medium": "live-action",
+    "difficulty": "advanced",
+    "title": "用童年趣事打破尴尬",
+    "film": "Love Affair",
+    "category": "回忆与幽默 · 经典真人电影",
+    "description": "三个人聊起小时候闹别扭的样子。练习讲过去的习惯、追问和开友善的玩笑。",
+    "durationMs": 31100,
+    "video": "love-laugh-about-childhood.mp4",
+    "poster": "love-laugh-about-childhood.jpg",
+    "source": {
+      "page": "https://commons.wikimedia.org/wiki/File:Love_Affair_(1939)_by_Leo_McCarey.webm",
+      "credit": "Leo McCarey / RKO Radio Pictures · 1939",
+      "license": "公有领域（美国）",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Love_Affair_(1939)_by_Leo_McCarey.webm#Licensing",
+      "excerpt": "26:53.570–27:24.670"
+    },
+    "cues": [
+      {"id":"line-01","startMs":110,"endMs":4400,"speaker":"米歇尔","english":"Well, I saw Emile's entire family. Seven daughters.","chinese":"我见到了埃米尔全家。他有七个女儿。"},
+      {"id":"line-02","startMs":4420,"endMs":7850,"speaker":"米歇尔","english":"I congratulated him, and I had a nice talk with his wife.","chinese":"我向他道了贺，又和他妻子聊了一会儿。"},
+      {"id":"line-03","startMs":7860,"endMs":9730,"speaker":"米歇尔","english":"How have you two girls been getting along?","chinese":"你们俩聊得怎么样？"},
+      {"id":"line-04","startMs":9750,"endMs":10960,"speaker":"特丽","english":"You'd be surprised.","chinese":"说出来你会吃惊的。"},
+      {"id":"line-05","startMs":11020,"endMs":13390,"speaker":"米歇尔、特丽","english":"I bet she did all the talking. Mm-hmm.","chinese":"我敢说一直都是她在讲。嗯。"},
+      {"id":"line-06","startMs":13420,"endMs":20080,"speaker":"特丽","english":"She told me that when you were a little boy, if you didn't get your own way, you used to lie on the floor and kick and get red in the face.","chinese":"她说你小时候只要不如意，就会躺在地上踢腿，气到满脸通红。","tip":"used to 表示过去的习惯，get your own way 是“如自己所愿”。"},
+      {"id":"line-07","startMs":21390,"endMs":22920,"speaker":"米歇尔","english":"And what did you say?","chinese":"你是怎么回答的？"},
+      {"id":"line-08","startMs":23950,"endMs":26470,"speaker":"特丽","english":"Well, I said you didn't do that anymore.","chinese":"我说你现在已经不那样了。"},
+      {"id":"line-09","startMs":26480,"endMs":31000,"speaker":"特丽","english":"Now if you don't get your own way, you just get embarrassed.","chinese":"现在事情不如你的意，你只会觉得尴尬。"}
+    ]
+  },
+  {
+    "id": "valkaama-didnt-mean-to-offend",
+    "level": "cet6",
+    "medium": "live-action",
+    "difficulty": "intermediate",
+    "title": "解释自己没有冒犯的意思",
+    "film": "Valkaama",
+    "category": "化解误会 · 真人公路片",
+    "description": "随口说出的评价引起了误会，鲁娜试着缓和气氛。练习表达印象和为措辞道歉。",
+    "durationMs": 17190,
+    "video": "valkaama-didnt-mean-to-offend.mp4",
+    "poster": "valkaama-didnt-mean-to-offend.jpg",
+    "source": {
+      "page": "https://www.valkaama.com/index.php?page=valkaama",
+      "credit": "Tim Baumann / Valkaama Open Source Movie Project · Music: Michael Georgi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "excerpt": "02:28.650–02:45.840"
+    },
+    "cues": [
+      {"id":"line-01","startMs":100,"endMs":4630,"speaker":"鲁娜","english":"You know, I think you are quite strange.","chinese":"你知道吗，我觉得你挺特别的。"},
+      {"id":"line-02","startMs":4900,"endMs":9160,"speaker":"鲁娜","english":"Sometimes I get the impression that you are living in a different world.","chinese":"有时我觉得你像是活在另一个世界。"},
+      {"id":"line-03","startMs":9170,"endMs":11260,"speaker":"拉塞","english":"I don't expect you to understand me.","chinese":"我也没指望你能理解我。"},
+      {"id":"line-04","startMs":11550,"endMs":13270,"speaker":"拉塞","english":"Not many people do.","chinese":"能理解我的人不多。"},
+      {"id":"line-05","startMs":13280,"endMs":17080,"speaker":"鲁娜","english":"I'm sorry. I didn't mean for you to take it personally.","chinese":"对不起。我没想让你觉得那是在针对你。","tip":"take it personally 表示把某句话当成对自己的批评。"}
+    ]
+  },
+  {
+    "id": "valkaama-when-are-you-leaving",
+    "level": "cet6",
+    "medium": "live-action",
+    "difficulty": "advanced",
+    "title": "把模糊的离开时间问清楚",
+    "film": "Valkaama",
+    "category": "计划与反问 · 真人公路片",
+    "description": "拉塞说自己很快要走，鲁娜追问究竟是几天后，语气随回答发生变化。",
+    "durationMs": 22480,
+    "video": "valkaama-when-are-you-leaving.mp4",
+    "poster": "valkaama-when-are-you-leaving.jpg",
+    "source": {
+      "page": "https://www.valkaama.com/index.php?page=valkaama",
+      "credit": "Tim Baumann / Valkaama Open Source Movie Project · Music: Michael Georgi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "excerpt": "10:44.520–11:07.000"
+    },
+    "cues": [
+      {"id":"line-01","startMs":100,"endMs":8140,"speaker":"拉塞","english":"I'm talking about that I'm going to say farewell to the two of you quite soon.","chinese":"我说的是，很快我就要和你们俩道别了。"},
+      {"id":"line-02","startMs":9430,"endMs":14180,"speaker":"鲁娜","english":"What does it mean, quite soon?","chinese":"很快是什么意思？"},
+      {"id":"line-03","startMs":15490,"endMs":17280,"speaker":"拉塞","english":"Within a few days.","chinese":"这几天内。"},
+      {"id":"line-04","startMs":17980,"endMs":19180,"speaker":"鲁娜","english":"In a few days.","chinese":"过几天啊。"},
+      {"id":"line-05","startMs":19850,"endMs":22410,"speaker":"鲁娜","english":"Of course! It's not a problem, is it?","chinese":"当然了！这有什么问题，是吧？","tip":"听同一个人如何先复述时间，再用 is it? 表达不满。"}
+    ]
+  }
+]

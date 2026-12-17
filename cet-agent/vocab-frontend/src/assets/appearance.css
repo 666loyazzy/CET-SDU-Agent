@@ -1,0 +1,817 @@
+/* Taste + Garden + Hallmark · app redesign, original module layout retained.
+   Warm-paper study surfaces; immersive realtime stages only where state warrants them. */
+@font-face {
+  font-family: CET Manrope;
+  src: url('./fonts/Manrope.ttf') format('truetype');
+  font-display: swap;
+  font-weight: 200 800;
+}
+:root {
+  --cet-font: 'CET Manrope', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --cet-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  --cet-serif: Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif;
+  --cet-brand: #164d43;
+  --cet-brand-2: #347569;
+  --cet-brand-deep: #123b33;
+  --cet-brand-fg: #fffdf5;
+  --cet-brand-tint: #e6eee4;
+  --cet-brand-tint-2: #cfdfd1;
+  --cet-ink: #22372e;
+  --cet-text: #47544a;
+  --cet-muted: #64705f;
+  --cet-body-bg: #f5f3ec;
+  --cet-surface: #fffef9;
+  --cet-surface-2: #eeeee4;
+  --cet-line: #dcded1;
+  --cet-card-bg: #fffef9;
+  --cet-card-border: #dcdfd2;
+  --cet-input-bg: #fcfbf5;
+  --cet-input-border: #cdd2c4;
+  --cet-input-text: #22372e;
+  --cet-play-bg: #fffef9;
+  --cet-play-fg: #203d31;
+  --cet-play-fg-dim: #c3cbba;
+  --cet-play-fg-hit: #218970;
+  --cet-shadow: 0 8px 28px -18px #294c3938, 0 1px 2px #294c3909;
+  --cet-shadow-hover: 0 14px 28px -15px #294c3940;
+  --flow-active: #b5782c;
+  --flow-active-tint: #faf1dd;
+  --flow-line: #bfcfbe;
+  --flow-done: #258363;
+  --flow-done-tint: #e8f3e6;
+  --flow-error: #b84f47;
+  --flow-error-tint: #fff0e8;
+  --flow-warning: #976d2a;
+  --flow-warning-tint: #f9efd9;
+}
+:root[data-theme='dark'] {
+  --cet-brand: #a5d4b8;
+  --cet-brand-2: #bbdec4;
+  --cet-brand-deep: #d4e8d5;
+  --cet-brand-fg: #15392c;
+  --cet-brand-tint: #2b4433;
+  --cet-brand-tint-2: #3c5540;
+  --cet-ink: #e3e8da;
+  --cet-text: #c9d1c1;
+  --cet-muted: #a0b29d;
+  --cet-body-bg: #15251d;
+  --cet-surface: #203328;
+  --cet-surface-2: #293e2e;
+  --cet-line: #3b503b;
+  --cet-card-bg: #203328;
+  --cet-card-border: #3b503b;
+  --cet-input-bg: #1b2c21;
+  --cet-input-border: #50654b;
+  --cet-input-text: #e3e8da;
+  --cet-play-bg: #203328;
+  --cet-play-fg: #dfebd8;
+  --cet-play-fg-dim: #647760;
+  --cet-play-fg-hit: #b4e6c4;
+  --flow-active: #e4bd75;
+  --flow-active-tint: #4c4228;
+  --flow-line: #4d674b;
+  --flow-done: #9dd3ac;
+  --flow-done-tint: #2e4832;
+  --flow-error: #f0aaa1;
+  --flow-error-tint: #533d30;
+  --flow-warning: #e0be7d;
+  --flow-warning-tint: #4a432c;
+}
+html,
+body {
+  overflow-x: clip;
+  background: var(--cet-body-bg);
+  color: var(--cet-text);
+  font-family: var(--cet-font);
+}
+#app {
+  font-family: var(--cet-font);
+}
+#app button,
+#app input,
+#app textarea,
+#app select {
+  font-family: inherit;
+}
+#app button {
+  touch-action: manipulation;
+}
+#app button:not(:disabled) {
+  transition:
+    background-color 0.18s,
+    border-color 0.18s,
+    box-shadow 0.18s,
+    transform 0.18s;
+}
+#app button:not(:disabled):active {
+  transform: translateY(1px);
+}
+#app button:disabled {
+  cursor: not-allowed;
+}
+#app :focus-visible {
+  outline: 2px solid var(--cet-brand);
+  outline-offset: 4px;
+}
+#app .cet-topnav {
+  background: var(--cet-surface);
+  border-bottom: 1px solid var(--cet-line);
+  box-shadow: 0 2px 16px #18382b05;
+}
+#app .cet-brand-icon {
+  background: var(--cet-brand);
+  box-shadow:
+    inset 0 1px #ffffff40,
+    0 3px 0 #0d3129;
+  border-radius: 9px;
+  transform: rotate(-4deg);
+}
+#app .cet-nav-link {
+  color: var(--cet-muted);
+  font-weight: 550;
+  border-radius: 7px;
+}
+#app .cet-nav-link.active {
+  color: var(--cet-brand-deep);
+  background: var(--cet-brand-tint);
+  box-shadow: inset 0 -2px var(--cet-brand);
+}
+#app .cet-nav-link:hover {
+  color: var(--cet-brand-deep);
+  background: var(--cet-brand-tint);
+}
+#app .vocab-tabs {
+  background: var(--cet-surface);
+  border-color: var(--cet-line);
+}
+#app .vocab-tab {
+  border-radius: 0;
+  font-weight: 550;
+}
+#app .vocab-tab.active {
+  color: var(--cet-brand-deep);
+  background: transparent;
+  border-bottom-color: var(--cet-brand);
+}
+#app .vocab-tab:hover {
+  background: var(--cet-surface-2);
+}
+/* A quiet typing desk, with motion local to the word rather than the entire page. */
+#app .typing .typing-title {
+  color: var(--cet-ink);
+  font-size: 18px;
+  letter-spacing: -0.03em;
+}
+#app .typing .typing-controls {
+  padding: 12px 16px;
+  background: var(--cet-surface);
+  border: 1px solid var(--cet-line);
+  border-radius: 12px;
+  box-sizing: border-box;
+  box-shadow: var(--cet-shadow);
+}
+#app .typing .mode-btns,
+#app .typing .list-select {
+  box-shadow: none;
+}
+#app .typing .mode-btn {
+  min-height: 34px;
+}
+#app .typing .playground {
+  background: var(--cet-surface);
+  border: 1px solid var(--cet-line);
+  padding: 24px 32px 28px;
+  border-radius: 18px;
+  box-shadow: var(--cet-shadow);
+}
+#app .typing .practice-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--cet-muted);
+}
+#app .typing .practice-caption span:first-child {
+  font-size: 14px;
+  color: var(--cet-ink);
+  font-weight: 600;
+}
+#app .typing .practice-progress {
+  height: 3px;
+  margin-top: 18px;
+  background: var(--cet-line);
+  overflow: hidden;
+  border-radius: 2px;
+}
+#app .typing .practice-progress span {
+  height: 100%;
+  display: block;
+  background: var(--cet-brand);
+}
+#app .typing .word-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  min-height: 190px;
+}
+#app .typing .word-row {
+  min-height: 0;
+  letter-spacing: 3px;
+  min-width: 0;
+}
+#app .typing .char {
+  font-family: var(--cet-mono);
+  font-size: clamp(36px, 5.4vw, 66px);
+  font-weight: 500;
+  min-width: 0;
+  position: relative;
+  padding-bottom: 8px;
+  color: var(--cet-play-fg);
+}
+#app .typing .char.audio_char,
+#app .typing .char.equal_char,
+#app .typing .char.reserve_char {
+  color: var(--cet-play-fg-hit);
+}
+#app .typing .char.current-char::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  height: 3px;
+  left: 2px;
+  right: 5px;
+  background: var(--cet-brand);
+}
+#app .typing .word-listen {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border: 1px solid var(--cet-line);
+  border-radius: 50%;
+  background: var(--cet-surface);
+  color: var(--cet-brand);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 3px 0 var(--cet-line);
+}
+#app .typing .word-listen svg {
+  width: 19px;
+  height: 19px;
+}
+#app .typing .word-listen:hover:not(:disabled) {
+  background: var(--cet-brand-tint);
+  border-color: var(--cet-brand);
+}
+#app .typing .word-listen:disabled {
+  opacity: 0.45;
+}
+#app .typing .practice-hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--cet-muted);
+  font-size: 12px;
+}
+#app .typing kbd {
+  font: 11px var(--cet-mono);
+  border: 1px solid var(--cet-line);
+  border-bottom-width: 2px;
+  background: var(--cet-surface-2);
+  padding: 3px 6px;
+  border-radius: 4px;
+}
+#app .typing .skill-row {
+  margin-top: 24px;
+}
+#app .typing .skill-input {
+  padding: 11px 12px;
+  background: var(--cet-input-bg);
+  border: 1px solid var(--cet-input-border);
+  border-radius: 8px;
+}
+#app .typing .skill-input:focus {
+  border-color: var(--cet-brand);
+  box-shadow: 0 0 0 3px var(--cet-brand-tint);
+}
+#app .typing .explain-card {
+  background: var(--cet-surface);
+  border: 1px solid var(--cet-line);
+  padding: 24px 32px;
+  border-radius: 18px;
+  gap: 16px;
+  box-shadow: var(--cet-shadow);
+}
+#app .typing .explain-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--cet-line);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--cet-ink);
+}
+#app .typing .explain-heading small {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--cet-muted);
+}
+#app .typing .explain-value.primary {
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--cet-ink);
+}
+#app .typing .explain-value {
+  line-height: 1.85;
+  font-size: 15px;
+}
+#app .typing .mark-actions {
+  border-top-style: solid;
+  padding-top: 16px;
+}
+#app .typing .keyboard-card {
+  box-shadow: var(--cet-shadow);
+  border-color: var(--cet-line);
+  border-radius: 16px;
+}
+/* Dictation: a large, tactile prompt and a deliberate answer line. */
+#app .dictation .card {
+  padding: 40px;
+  border-radius: 20px;
+  border: 1px solid var(--cet-line);
+  box-shadow:
+    0 6px 0 -2px var(--cet-body-bg),
+    0 7px 0 -2px var(--cet-line),
+    var(--cet-shadow);
+  position: relative;
+}
+#app .dictation .direction {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--cet-muted);
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--cet-line);
+}
+#app .dictation .prompt {
+  font-family: var(--cet-serif);
+  font-size: clamp(26px, 3vw, 38px);
+  line-height: 1.5;
+  padding: 24px 0;
+  color: var(--cet-ink);
+}
+#app .dictation .answer-row {
+  background: var(--cet-input-bg);
+  border: 0;
+  border-bottom: 2px solid var(--cet-input-border);
+  border-radius: 0;
+  padding: 10px 4px;
+}
+#app .dictation .answer-row:focus-within {
+  border-color: var(--cet-brand);
+  box-shadow: 0 5px 0 -3px var(--cet-brand-tint);
+}
+#app .dictation .verdict {
+  border-radius: 12px;
+  padding: 22px;
+  animation: study-reveal 0.3s ease-out;
+}
+#app .dictation .verdict-answer .value {
+  font-size: 22px;
+}
+/* Wordbook: familiar study plan, refined list rhythm and tactile cards. */
+#app .library-head h1 {
+  color: var(--cet-ink);
+  letter-spacing: -0.03em;
+}
+#app .library-head .summary {
+  border-radius: 14px;
+  background: var(--cet-brand);
+  color: var(--cet-brand-fg);
+  box-shadow: 0 8px 24px -15px #123b3388;
+}
+#app .collection-switch button {
+  border-radius: 12px;
+  padding-block: 16px;
+  box-shadow: var(--cet-shadow);
+}
+#app .collection-switch button.active {
+  background: var(--cet-brand-tint);
+  border-color: var(--cet-brand);
+  box-shadow: inset 0 -3px var(--cet-brand);
+}
+#app .plan-panel {
+  border-radius: 18px;
+  box-shadow: var(--cet-shadow);
+  border-top: 3px solid var(--cet-brand);
+}
+#app .plan-settings {
+  border-radius: 12px;
+}
+#app .daily-word-row {
+  border-radius: 10px;
+  box-shadow: 0 3px 0 -1px var(--cet-line);
+  padding-block: 18px;
+  transition:
+    box-shadow 0.2s,
+    border-color 0.2s;
+}
+#app .daily-word-row:hover {
+  box-shadow: var(--cet-shadow-hover);
+  border-color: var(--cet-input-border);
+}
+#app .daily-word-row.revealed {
+  background: var(--cet-surface);
+}
+#app .daily-word-row.marked {
+  border-color: var(--flow-warning);
+}
+#app .word-card {
+  border-radius: 16px;
+  border-top: 3px solid var(--cet-brand-tint-2);
+  box-shadow: var(--cet-shadow);
+  padding: 24px;
+}
+#app .word-card:hover {
+  border-top-color: var(--cet-brand);
+  box-shadow: var(--cet-shadow-hover);
+}
+#app .story-builder,
+#app .day-complete-panel {
+  border-radius: 18px;
+  box-shadow: var(--cet-shadow);
+}
+#app .definition-dialog,
+#app .mastery-dialog,
+#app .add-word-dialog,
+#app .plan-day-picker-dialog {
+  box-shadow: 0 28px 90px #142d2740;
+  border-radius: 18px;
+}
+/* Existing conversation, input and result geometry stays intact. */
+#app .chat-wrap,
+#app .writing-wrap {
+  background: var(--cet-body-bg);
+}
+#app .chat-wrap .sub-header {
+  border-bottom-color: var(--cet-line);
+}
+#app .chat-wrap .empty {
+  position: relative;
+  padding: 48px 24px;
+}
+#app .chat-wrap .empty::before {
+  content: 'Aa';
+  display: grid;
+  place-items: center;
+  margin: 0 auto 28px;
+  width: 72px;
+  height: 84px;
+  font: italic 32px var(--cet-serif);
+  color: var(--cet-brand);
+  border: 1px solid var(--cet-input-border);
+  border-radius: 8px 18px 18px 8px;
+  box-shadow:
+    4px 3px 0 var(--cet-brand-tint),
+    5px 4px 0 var(--cet-input-border);
+  transform: rotate(-7deg);
+  background: var(--cet-surface);
+}
+#app .chat-wrap .empty > p:first-of-type {
+  color: var(--cet-ink);
+  font-size: clamp(23px, 3vw, 32px);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+#app .chat-wrap .empty-sub {
+  font-size: 15px;
+  line-height: 1.8;
+}
+#app .chat-wrap .bubble {
+  padding: 20px 24px;
+  border-radius: 16px;
+  line-height: 1.85;
+  box-shadow: var(--cet-shadow);
+}
+#app .chat-wrap .row.user .bubble {
+  background: var(--cet-brand-tint);
+}
+#app .chat-wrap .composer {
+  background: var(--cet-body-bg);
+  border-color: transparent;
+}
+#app .chat-wrap .composer-form textarea {
+  background: var(--cet-surface);
+  border: 1px solid var(--cet-input-border);
+  border-radius: 14px;
+  box-shadow: var(--cet-shadow);
+  padding: 18px;
+  font-size: 15px;
+}
+#app .chat-wrap .composer-form textarea:focus {
+  border-color: var(--cet-brand);
+}
+#app .writing-page {
+  max-width: 1180px;
+  transition: none;
+}
+#app .writing-page.wide {
+  max-width: 1400px;
+}
+#app .writing-page .writing-layout:not(.has-result) {
+  max-width: 880px;
+  margin-inline: auto;
+}
+#app .writing-page .essay-input {
+  font-size: 17px;
+  line-height: 2;
+  padding: 26px;
+  background: var(--cet-surface);
+  font-family: var(--cet-serif);
+}
+#app .writing-page .panel {
+  border-color: var(--cet-line);
+  border-radius: 18px;
+  box-shadow: var(--cet-shadow);
+}
+#app .writing-page textarea:focus,
+#app .writing-page select:focus {
+  border-color: var(--cet-brand);
+}
+#app .pronunciation-page .practice-card,
+#app .pronunciation-page .record-card,
+#app .pronunciation-page .grade-panel {
+  border-color: var(--cet-line);
+  box-shadow: var(--cet-shadow);
+  border-radius: 18px;
+}
+#app .pronunciation-page .practice-card {
+  background: var(--cet-surface);
+}
+#app .pronunciation-page .category-button.selected {
+  box-shadow: inset 0 -3px var(--cet-brand);
+}
+#app .pronunciation-page .exercise-options button.active {
+  background: var(--cet-brand);
+  border-color: var(--cet-brand);
+  color: var(--cet-brand-fg);
+}
+#app .pronunciation-page .page-tabs button[aria-selected='true'] {
+  border-color: var(--cet-brand);
+  color: var(--cet-brand-deep);
+}
+/* Listening desk: material library on the left, a clearly framed player. */
+#app .lis-hero h1 {
+  font-size: 32px;
+  letter-spacing: -0.035em;
+}
+#app .lis-kicker {
+  font-size: 10px;
+  letter-spacing: 0.16em;
+}
+#app .lis-toolbar {
+  border-radius: 14px;
+  box-shadow: var(--cet-shadow);
+  border: 1px solid var(--cet-line);
+}
+#app .lis-sidebar {
+  border-radius: 14px;
+  background: var(--cet-surface);
+  border: 1px solid var(--cet-line);
+  padding: 12px;
+}
+#app .lis-library-heading {
+  padding: 12px 8px 18px;
+  border-bottom: 1px solid var(--cet-line);
+}
+#app .lis-passage-item {
+  border-radius: 8px;
+  margin-block: 8px;
+  padding: 16px 12px;
+}
+#app .lis-passage-item.active {
+  border-left: 3px solid var(--cet-brand);
+  background: var(--cet-brand-tint);
+}
+#app .lis-player-card {
+  border-radius: 18px;
+  border: 1px solid var(--cet-input-border);
+  box-shadow:
+    0 5px 0 -2px var(--cet-line),
+    var(--cet-shadow);
+  padding: 26px;
+}
+#app .lis-question {
+  border-radius: 14px;
+  border: 1px solid var(--cet-line);
+  padding: 22px;
+  margin-block: 16px;
+  background: var(--cet-surface);
+}
+#app .lis-option {
+  border-radius: 7px;
+  line-height: 1.7;
+  padding: 12px 14px;
+}
+#app .lis-analysis-panel {
+  border-radius: 14px;
+  border-left: 3px solid var(--cet-brand);
+}
+/* Digital human remains the speaking stage; the surrounding controls become lighter. */
+#app .sp-topic-card {
+  background: var(--cet-surface);
+  border: 1px solid var(--cet-line);
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: var(--cet-shadow);
+}
+#app .sp-topic-card:hover {
+  border-color: var(--cet-brand);
+  box-shadow: var(--cet-shadow-hover);
+}
+#app .sp-topic-title {
+  font-size: 18px;
+  letter-spacing: -0.02em;
+}
+#app .sp-topic-scene {
+  line-height: 1.8;
+}
+#app .sp-topic-role {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--cet-line);
+}
+#app .sp-mic-btn {
+  box-shadow:
+    0 4px 0 #15392c,
+    0 10px 24px #163f3533;
+}
+#app .sp-mic-btn.recording {
+  outline: 2px solid var(--flow-error);
+  outline-offset: 8px;
+  animation: record-halo 1.5s ease-in-out infinite;
+}
+#app .sp-history-drawer {
+  box-shadow: -15px 0 50px #163f3515;
+}
+#app .sp-turn {
+  border-radius: 12px;
+  line-height: 1.8;
+}
+/* Exam papers and timer stay functional, with typographic hierarchy over decoration. */
+#app .exam-hero h1 {
+  font-size: 32px;
+  letter-spacing: -0.03em;
+}
+#app .exam-page .launch-card {
+  padding: 44px 36px;
+  border-radius: 18px;
+  border-top: 4px solid var(--cet-brand);
+  box-shadow:
+    0 6px 0 -2px var(--cet-body-bg),
+    0 7px 0 -2px var(--cet-line),
+    var(--cet-shadow);
+}
+#app .exam-page .launch-icon {
+  font-size: 35px;
+}
+#app .exam-page .launch-card h2 {
+  font-size: 27px;
+  letter-spacing: -0.03em;
+}
+#app .exam-page .pool-state {
+  border-radius: 10px;
+  padding: 16px;
+}
+#app .exam-page .paper-card {
+  border-radius: 16px;
+  box-shadow: var(--cet-shadow);
+  padding: 30px;
+}
+#app .exam-page .timer-panel {
+  border-radius: 16px;
+  border-top: 3px solid var(--cet-brand);
+}
+#app .exam-page .timer-value {
+  font-family: var(--cet-mono);
+  font-size: 32px;
+}
+#app .exam-page .answer-editor {
+  font: 17px/1.9 var(--cet-serif);
+  padding: 22px;
+}
+@keyframes study-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes record-halo {
+  50% {
+    outline-offset: 13px;
+    outline-color: transparent;
+  }
+}
+@media (max-width: 900px) {
+  :root {
+    --cet-nav-h: 100px;
+  }
+  #app .cet-topnav-inner {
+    flex-wrap: wrap;
+    gap: 8px;
+    align-content: center;
+  }
+  #app .cet-nav-links {
+    order: 3;
+    width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 5px;
+    margin-left: 0;
+  }
+  #app .cet-nav-link {
+    flex-shrink: 0;
+  }
+  #app .cet-nav-right {
+    margin-left: auto;
+  }
+  #app .cet-nav-spacer {
+    display: none;
+  }
+}
+@media (max-width: 700px) {
+  #app .typing .playground,
+  #app .typing .explain-card {
+    padding: 20px 16px;
+  }
+  #app .typing .word-stage {
+    min-height: 145px;
+    gap: 12px;
+  }
+  #app .typing .practice-hint {
+    gap: 5px;
+    font-size: 11px;
+  }
+  #app .typing .explain-heading small {
+    display: none;
+  }
+  #app .typing .explain-value.primary {
+    font-size: 17px;
+  }
+  #app .typing .word-row {
+    letter-spacing: 1px;
+  }
+  #app .dictation .card {
+    padding: 24px 20px;
+  }
+  #app .dictation .answer-row input {
+    min-width: 0;
+  }
+  #app .exam-page .launch-card,
+  #app .exam-page .paper-card {
+    padding: 26px 20px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #app *,
+  #app *::before,
+  #app *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+#app .pronunciation-page .category-button.selected .category-icon{background:var(--cet-brand);color:var(--cet-brand-fg);box-shadow:0 3px 0 var(--cet-brand-deep)}
+#app .pronunciation-page input[type='checkbox']{accent-color:var(--cet-brand)}
+#app .library-head .summary strong,#app .library-head .summary span{color:var(--cet-brand-fg)}
+#app .library-head .summary span{opacity:.78}
+/* Legacy exam and speaking controls use the same study palette. */
+:root{--cet-card:var(--cet-surface);--cet-border:var(--cet-line);--cet-text-muted:var(--cet-muted)}
+#app .exam-page .eyebrow{color:var(--cet-brand)!important}
+#app .exam-page .primary-btn,#app .exam-page .mode-tabs button.active,#app .exam-page .reading-tabs button.active{background:var(--cet-brand);border-color:var(--cet-brand);color:var(--cet-brand-fg)}
+#app .exam-page .launch-icon,#app .exam-page .transition-icon{background:var(--cet-brand-tint);color:var(--cet-brand)}
+#app .exam-page .launch-card>p,#app .exam-page .rule-grid span,#app .exam-page .result-grid span{color:var(--cet-muted)}
+#app .exam-page .pool-state{background:var(--cet-surface-2);color:var(--cet-text)}
+#app .exam-page .pool-state.ready{background:var(--flow-done-tint);color:var(--flow-done)}
+#app .exam-page .pool-state.building{background:var(--flow-warning-tint);color:var(--flow-warning)}
+#app .exam-page .rule-grid div,#app .exam-page .result-grid div,#app .exam-page .instructions,#app .exam-page .reading-passage,#app .exam-page .translation-source{background:var(--cet-surface-2)}
+#app .exam-page .rule-grid strong,#app .exam-page .result-grid strong,#app .exam-page .section-heading span{color:var(--cet-brand)}
+#app .exam-page .instructions{border-left-color:var(--cet-brand)}
+#app .exam-page .timer-panel{background:#173e32}.exam-page .phase-chip{background:#38614c}
+#app .exam-page .option-row.selected,#app .exam-page .option-row:hover{background:var(--cet-brand-tint);border-color:var(--cet-input-border)}
+#app .sp-mic-btn{background:var(--cet-brand);color:var(--cet-brand-fg);border:1px solid #ffffff55;border-radius:28px;padding:13px 24px}
+#app .sp-mic-btn:hover:not(:disabled){background:var(--cet-brand-2)}
+#app .sp-mic-btn.recording{background:var(--flow-error)}
+#app .sp-tab.active{background:var(--cet-brand);color:var(--cet-brand-fg);box-shadow:0 3px 7px #123b3322}
+@media(max-width:900px){#app .cet-nav-links{scrollbar-width:none}#app .cet-nav-links::-webkit-scrollbar{display:none}}

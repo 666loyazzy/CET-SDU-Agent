@@ -1,0 +1,478 @@
+/* Rhine Lab • measurement surfaces, training sessions and learning records */
+html[data-rhine] #app :is(.cosmos, .sp-shell, .pronunciation-page, .progress-page, .letter-page) {
+  --rl-graph: color-mix(in srgb, var(--rl-ink) 5%, transparent);
+  --instrument-grid: linear-gradient(var(--rl-graph) 1px, transparent 1px),
+             linear-gradient(90deg, var(--rl-graph) 1px, transparent 1px);
+  --rl-scale: repeating-linear-gradient(90deg, var(--rl-strong-line) 0 1px, transparent 1px 8px);
+  color: var(--rl-ink) !important;
+  font-family: var(--rl-sans);
+}
+html[data-rhine] #app :is(.sp-mode-tabs, .sp-topic-picker, .sp-scene-banner, .sp-history-drawer, .sp-mic-panel,
+    .sp-drawer-handle, .sp-turn-body, .shadow-library-card, .shadow-exercise, .shadow-transcript,
+    .shadow-deck, .word-stage, .word-comparison, .word-history, .word-memory, .word-review,
+    .word-report, .progress-orbit, .prediction, .orbit-controls, .letter-page .paper,
+    .letter-page .planner),
+html[data-rhine] #app .pronunciation-page :is(.practice-card, .record-card, .dashboard, .coach-panel,
+    .grade-panel, .chart-box, .history-panel, .memory-card, .syllable-panel, .evidence-panel),
+html[data-rhine] #app .progress-page :is(.card, .kpi),
+html[data-rhine] #app .cosmos :is(aside, dialog, dialog header) {
+  background: var(--rl-panel) !important;
+  color: var(--rl-ink) !important;
+  border: 1px solid var(--rl-line) !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+html[data-rhine] #app :is(.progress-page, .letter-page, .pronunciation-page, .sp-shell, .cosmos)
+    :is(button, .exercise-badge, .service-status, .sidebar-tip, .history-item, .session-tag,
+    .word-chip, .cell, .bit, .chip, .wr-section, .shadow-mark, .shadow-line, .shadow-library-difficulty,
+    .shadow-library-open, .stamp, .orbit-detail a) {
+  border-radius: 2px !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+html[data-rhine] #app :is(.record-time, .instrument-time, .sp-drawer-count, .shadow-elapsed, .shadow-line-time,
+    .orbit-value strong, .orbit-dimensions strong, .letter-page .official strong,
+    .orbit-value, .orbit-facts dd, .score-line, .word-pagination span, .session-when, .session-score,
+    .kpi-value, .wr-score, .dateline, .timing .sum, .time-row input) {
+  font-family: var(--rl-mono) !important;
+  font-variant-numeric: tabular-nums;
+}
+html[data-rhine] #app :is(.cosmos .space, .progress-orbit .orbit-visual,
+    .pronunciation-page .word-stage, .pronunciation-page .record-center) {
+  background: var(--instrument-grid), var(--rl-panel) !important;
+  background-size: 24px 24px !important;
+  border-color: var(--rl-line) !important;
+  border-radius: 2px !important;
+}
+html[data-rhine] #app :is(.sp-picker-header, .progress-orbit .orbit-heading, .shadow-library-heading,
+    .letter-page .letterhead, .cosmos > header) {
+  padding-bottom: 14px;
+  background: var(--rl-stripe) left bottom / 108px 3px no-repeat !important;
+}
+
+/* Oral practice. Keep the character stage and the video viewport unobstructed. */
+html[data-rhine] #app .sp-shell {
+  --sp-light: var(--rl-panel);
+  --sp-glass: var(--rl-panel);
+  --sp-line: var(--rl-line);
+  --sp-shadow: transparent;
+  --sp-blue-light: var(--rl-orange);
+  --sp-blue-dark: var(--rl-link);
+  --sp-blue-tint: var(--rl-tint);
+  --sp-error: var(--rl-error);
+  --sp-error-tint: var(--rl-panel);
+}
+html[data-rhine] #app .sp-shell .sp-stage-wrap:not(.sp-follow) {
+  background: var(--instrument-grid), var(--rl-bg) !important;
+  background-size: 36px 36px !important;
+}
+html[data-rhine] #app .sp-shell .sp-stage {
+  inset: 80px 0 0;
+  height: auto;
+}
+html[data-rhine] #app .sp-shell .sp-stage-wrap:has(.sp-topic-picker) .sp-stage { visibility: hidden; }
+html[data-rhine] #app .sp-shell .sp-stage-wrap:has(.sp-scene-banner) .sp-stage { top: 164px; }
+html[data-rhine] #app .sp-shell :is(.sp-picker-header, .sp-drawer-title, .sp-scene-title, .sp-topic-title) {
+  color: var(--rl-ink) !important;
+  font-weight: 750;
+}
+html[data-rhine] #app .sp-shell :is(.sp-scene-desc, .sp-picker-level-hint, .sp-topic-role, .sp-topic-scene,
+    .sp-drawer-empty, .sp-drawer-count, .sp-turn-label) { color: var(--rl-muted) !important; }
+html[data-rhine] #app .sp-shell :is(.sp-tab, .sp-topic-card, .sp-end-btn, .sp-retry),
+html[data-rhine] #app .cosmos button:not(.term) {
+  border: 1px solid var(--rl-line) !important;
+  background: var(--rl-raised) !important;
+  color: var(--rl-text) !important;
+}
+html[data-rhine] #app .sp-shell .sp-mic-btn,
+html[data-rhine] #app .sp-shell .sp-turn-user .sp-turn-body,
+html[data-rhine] #app .cosmos button.action {
+  background: var(--rl-ink) !important;
+  color: var(--rl-panel) !important;
+  border-color: var(--rl-ink) !important;
+}
+html[data-rhine] #app .sp-shell .sp-mic-btn.recording {
+  background: var(--rl-error) !important;
+  border-color: var(--rl-error) !important;
+  color: var(--rl-panel) !important;
+  animation: none !important;
+}
+html[data-rhine] #app .sp-shell .sp-mic-btn.processing {
+  background: var(--rl-raised) !important;
+  color: var(--rl-link) !important;
+}
+html[data-rhine] #app .sp-shell :is(.sp-err, .sp-topic-empty) {
+  color: var(--rl-error) !important;
+  background: var(--rl-panel) !important;
+}
+html[data-rhine] #app .sp-shell .sp-cursor { color: var(--rl-link) !important; }
+html[data-rhine] #app .sp-shell .sp-drawer-handle-dot { background: var(--rl-orange); }
+html[data-rhine] #app .sp-shell .sp-turn-assistant .sp-turn-body { border-left: 3px solid var(--rl-teal) !important; }
+html[data-rhine] #app .sp-shell .shadow-screen { background: #171c1b !important; border-radius: 2px; }
+html[data-rhine] #app .sp-shell .shadow-captions { background: none; }
+html[data-rhine] #app .sp-shell .shadow-captions span { background: #1a201ff5; color: #f4eee2; border-radius: 1px; }
+html[data-rhine] #app .sp-shell .shadow-line[aria-current=true] { border-left: 3px solid var(--rl-orange) !important; }
+
+/* Constellation map. Position and zoom are set directly on the button by sky.js. */
+html[data-rhine] #app .cosmos {
+  background: transparent !important;
+  text-shadow: none !important;
+}
+html[data-rhine] #app .cosmos .nebula,
+html[data-rhine] #app .cosmos aside::before,
+html[data-rhine] #app .cosmos .term::before { display: none !important; }
+html[data-rhine] #app .cosmos .tools input {
+  color: var(--rl-ink) !important;
+  border-color: var(--rl-line) !important;
+  background-color: var(--rl-raised) !important;
+}
+html[data-rhine] #app .cosmos :is(.list, .foot) { border-color: var(--rl-line) !important; }
+html[data-rhine] #app .cosmos :is(.list, .answers) button { font-family: var(--rl-sans); }
+html[data-rhine] #app .cosmos .space {
+  border: 1px solid var(--rl-line);
+  box-shadow: none !important;
+}
+html[data-rhine] #app .cosmos .space .dust { mix-blend-mode: normal; pointer-events:none; }
+html[data-rhine] #app .cosmos .space .control { bottom:16px; left:16px; gap:4px; }
+html[data-rhine] #app .cosmos .space .control button { padding: 6px 10px; min-width:34px; font-size:14px; }
+html[data-rhine] #app .cosmos .space .control button:hover { border-color:var(--rl-orange) !important; }
+.sky-key, .sky-zoom {
+  position:absolute; display:flex; align-items:center; gap:18px;
+  font: 12px/1.5 var(--rl-sans); color:var(--rl-muted); pointer-events:none;
+}
+.sky-key { top:17px; left:20px; }
+.sky-key span { display:flex; align-items:center; gap:7px; }
+.sky-key span::before {
+  content:'';width:8px;height:8px;box-sizing:border-box;
+  border:1.5px solid var(--rl-ok);background:var(--rl-panel);
+}
+.sky-key span + span::before { transform:rotate(45deg); border-color:var(--rl-warning); }
+.sky-key b, .sky-zoom { font-family:var(--rl-mono);font-variant-numeric:tabular-nums; }
+.sky-key b { color:var(--rl-ink); }
+.sky-zoom { bottom:20px; right:20px; letter-spacing:.08em; font-size:11px; }
+html[data-rhine] #app .cosmos .space .core { top:calc(50% + 38px); }
+@media(max-width:560px) {
+  .sky-key { top:13px;left:15px;gap:12px;font-size:11px; }
+  .sky-zoom { bottom:17px;right:15px; }
+  html[data-rhine] #app .cosmos .space .control { bottom:12px;left:12px; }
+}
+html[data-rhine] #app .cosmos .space .term {
+  background: transparent !important;
+  color: var(--rl-ink) !important;
+  border: 0 !important;
+  font-family: var(--rl-sans) !important;
+  padding: 14px 0 0 !important;
+  transition: none !important;
+  min-width: 0;
+}
+html[data-rhine] #app .cosmos .space .term span {
+  background: var(--rl-raised) !important;
+  border: 1px solid var(--rl-line) !important;
+  color: var(--rl-ink) !important;
+  font-weight: 600;
+  border-radius: 1px !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+}
+html[data-rhine] #app .cosmos .space .term:is([aria-pressed=true], :hover, :focus-visible) span {
+  background: var(--rl-ink) !important;
+  color: var(--rl-panel) !important;
+  border-color: var(--rl-orange) !important;
+}
+html[data-rhine] #app .cosmos .space .term[aria-pressed=true] span {
+  box-shadow: inset 3px 0 var(--rl-orange) !important;
+  padding-inline: 11px;
+}
+html[data-rhine] #app .cosmos .space .term:focus-visible span {
+  outline: 2px solid var(--rl-link); outline-offset:2px;
+}
+html[data-rhine] #app .cosmos .core {
+  text-shadow: none;
+  background: var(--rl-panel);
+  padding: 3px 6px;
+  color: var(--rl-ink);
+  border-bottom: 2px solid var(--rl-orange);
+}
+html[data-rhine] #app .cosmos :is(header span, .line span, .tips, .origin, .reference, .list small) {
+  color: var(--rl-muted) !important;
+}
+html[data-rhine] #app .cosmos :is(.line b, .quote strong, .reference span, .eyebrow, .sourcepara b, mark strong, .art-link) {
+  color: var(--rl-link) !important;
+}
+html[data-rhine] #app .cosmos :is(.note, .quote, .question, .sourcepara, h1, h2) {
+  font-family: var(--rl-sans) !important;
+  color: var(--rl-text) !important;
+  border-color: var(--rl-line) !important;
+  scrollbar-color: var(--rl-strong-line) transparent;
+}
+html[data-rhine] #app .cosmos .question { background: var(--rl-raised) !important; }
+html[data-rhine] #app .cosmos dialog { inset: 0; margin: auto; }
+html[data-rhine] #app .cosmos mark {
+  background: color-mix(in srgb, var(--rl-gold) 30%, var(--rl-panel));
+  color: var(--rl-ink);
+}
+html[data-rhine] #app .cosmos dialog::backdrop { background: rgb(18 22 21 / 55%); backdrop-filter: none; }
+
+
+/* Recording deck, word trainer, comparison and report */
+html[data-rhine] #app .pronunciation-page {
+  --speech-paper: var(--rl-panel);
+  --speech-ink: var(--rl-ink);
+  --speech-blue: var(--rl-link);
+  --speech-muted: var(--rl-muted);
+  --speech-line: var(--rl-line);
+  --speech-soft: var(--rl-raised);
+  --speech-tint: var(--rl-tint);
+  --speech-error: var(--rl-error);
+  --speech-warning: var(--rl-link);
+  color-scheme: inherit !important;
+}
+html[data-rhine] #app .word-trainer {
+  --word-paper: var(--rl-panel);
+  --word-ink: var(--rl-ink);
+  --word-blue: var(--rl-link);
+  --word-muted: var(--rl-muted);
+  --word-line: var(--rl-line);
+  --word-soft: var(--rl-raised);
+  --word-light: var(--rl-raised);
+  --word-glow: var(--rl-tint);
+  --word-error: var(--rl-error);
+  color-scheme: inherit !important;
+}
+html[data-rhine] #app .pronunciation-page .page-tabs {
+  gap: 4px;
+  border: 1px solid var(--rl-line);
+}
+html[data-rhine] #app .pronunciation-page .page-tabs button { padding-inline: 16px; }
+html[data-rhine] #app .word-trainer .word-picker {
+  max-height: 181px;
+  padding: 4px;
+  scrollbar-color: var(--rl-strong-line) transparent;
+}
+html[data-rhine] #app .word-trainer .word-picker button {
+  line-height: 1.3;
+  background-color: var(--rl-panel);
+}
+html[data-rhine] #app .pronunciation-page :is(.service-status, .page-tabs, .category-button, .category-icon,
+    .record-card .microphone-orbit, .play-clip, .word-navigation button, .word-phones span, .word-primary,
+    .syllable-grid button, .coach-panel .answer, .coach-panel .question, .comparison-picker, .result-overview,
+    .word-workflow, .metric-grid article, .changes > div, .total, .alignment-warning, .message.notice) {
+  color: var(--rl-text) !important;
+  border-color: var(--rl-line) !important;
+  background: var(--rl-raised) !important;
+  box-shadow: none !important;
+}
+html[data-rhine] #app .pronunciation-page :is(.category-icon, .metric-grid article, .total, .changes > div,
+    .page-tabs, .word-workflow, .component-grid article, .result-overview, .comparison-picker, .message,
+    .alignment-warning, .word-phones span, .answer, .question, .chart-switch, .viz-tabs, .experiment) {
+  border-radius: 2px !important;
+}
+html[data-rhine] #app .pronunciation-page :is(.category-arrow, .empty-state > span) { color: var(--rl-muted) !important; }
+html[data-rhine] #app .pronunciation-page .empty-state { border-color: var(--rl-line) !important; }
+html[data-rhine] #app .pronunciation-page .orbit-halo { background: none; }
+html[data-rhine] #app .pronunciation-page .word-stage::before { background: none; border: none; }
+html[data-rhine] #app .pronunciation-page .microphone-art > img { filter: grayscale(.8) sepia(.2); }
+html[data-rhine] #app .pronunciation-page :is(.orbit-track, .orbit-response),
+html[data-rhine] #app .pronunciation-page .microphone-orbit::after {
+  border-color: var(--rl-strong-line) !important;
+  box-shadow: none !important;
+}
+html[data-rhine] #app .pronunciation-page .orbit-track-two { border-style: dashed; }
+html[data-rhine] #app .pronunciation-page .is-recording .orbit-response { border-color: var(--rl-orange) !important; }
+html[data-rhine] #app .pronunciation-page :is(.mic-button, .word-mic, .primary, .send, .word-submit) {
+  background: var(--rl-ink) !important;
+  border: 1px solid var(--rl-ink) !important;
+  color: var(--rl-panel) !important;
+}
+html[data-rhine] #app .pronunciation-page :is(.mic-button.stop, .is-recording .word-mic) {
+  color: var(--rl-panel) !important;
+  background: var(--rl-error) !important;
+  border-color: var(--rl-error) !important;
+}
+html[data-rhine] #app .pronunciation-page :is(.message.error, .coach-panel .error) {
+  color: var(--rl-error) !important;
+  background: var(--rl-panel) !important;
+  border-color: var(--rl-error) !important;
+}
+html[data-rhine] #app .pronunciation-page :is(.reason, .alignment-warning, .workflow li[data-status=running],
+    .word-workflow li[data-status=running], .word-workflow li[data-status=processing]) {
+  color: var(--rl-link) !important;
+  border-inline-start: 2px solid var(--rl-orange) !important;
+}
+html[data-rhine] #app .pronunciation-page :is(.grade-panel, .dashboard) :is(td, th) {
+  color: var(--rl-text) !important;
+  background: var(--rl-panel) !important;
+  border-color: var(--rl-line) !important;
+}
+html[data-rhine] #app .pronunciation-page :is(.grade-panel, .dashboard) th {
+  background: var(--rl-raised) !important;
+  font-family: var(--rl-mono);
+}
+html[data-rhine] #app .pronunciation-page :is(.dashboard .badge, .experiment b) {
+  color: var(--rl-ok) !important;
+  background: var(--rl-raised) !important;
+}
+html[data-rhine] #app .pronunciation-page :is(.grade-panel, .dashboard) tr.selected td {
+  background: var(--rl-tint) !important;
+}
+html[data-rhine] #app .pronunciation-page :is(.grade-panel, .dashboard) tr.selected td:first-child {
+  box-shadow: inset 3px 0 var(--rl-orange);
+}
+html[data-rhine] #app .pronunciation-page .grade-panel .meter i {
+  background: var(--rl-link) !important;
+}
+html[data-rhine] #app .pronunciation-page .chart-box .legend span::before { background: var(--rl-link) !important; }
+html[data-rhine] #app .pronunciation-page .chart-box .legend .reference::before { background: var(--rl-ok) !important; }
+html[data-rhine] #app .pronunciation-page .dashboard .legend { color: var(--rl-link) !important; }
+html[data-rhine] #app .pronunciation-page .dashboard .target { color: var(--rl-ok) !important; }
+html[data-rhine] #app .pronunciation-page :is(.dashboard, .grade-panel) :is(circle:where(:not(.donut-base, .donut-value)), .bar) { fill: var(--rl-teal); }
+html[data-rhine] #app .pronunciation-page .dashboard .deviation { fill: var(--rl-gold); }
+html[data-rhine] #app .pronunciation-page :is(.dashboard, .grade-panel) .current {
+  fill: var(--rl-link);
+  stroke: var(--rl-panel);
+}
+html[data-rhine] #app .pronunciation-page :is(.dashboard, .grade-panel) .radar-value {
+  stroke: var(--rl-link);
+  fill: color-mix(in srgb, var(--rl-orange) 22%, transparent);
+}
+html[data-rhine] #app .pronunciation-page .dashboard .radar-target {
+  stroke: var(--rl-ok);
+  fill: color-mix(in srgb, var(--rl-teal) 10%, transparent);
+}
+html[data-rhine] #app .pronunciation-page :is(.trend-line, .own-line, .grade-line) { stroke: var(--rl-link); }
+html[data-rhine] #app .pronunciation-page :is(.reference-line, .wr-reference-line, .energy-line, .donut-value,
+    .chart-box path[stroke="#7694bd"]) { stroke: var(--rl-ok); }
+html[data-rhine] #app .pronunciation-page .wr-legend span:last-child::before { border-color: var(--rl-ok); }
+html[data-rhine] #app .pronunciation-page :is(.voice-aurora, .voice-replay) {
+  background: #1a201f !important;
+  border: 1px solid var(--rl-strong-line) !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+  color: #e3e1d9 !important;
+}
+html[data-rhine] #app .voice-aurora::before { display: none !important; }
+html[data-rhine] #app .aurora-readings {
+  background: #1a201ff2;
+  border-top: 1px solid #495554;
+}
+html[data-rhine] #app :is(.voice-aurora, .voice-replay) canvas {
+  filter: grayscale(1) sepia(.62) hue-rotate(116deg);
+}
+html[data-rhine] #app :is(.aurora-readings, .aurora-readings b, .replay-rail, .voice-replay span, .replay-rail small) {
+  color: #e3e1d9 !important;
+  font-family: var(--rl-mono);
+  text-shadow: none !important;
+}
+html[data-rhine] #app .aurora-readings svg { color: var(--rl-teal) !important; }
+html[data-rhine] #app .aurora-readings span + span svg { color: var(--rl-gold) !important; }
+html[data-rhine] #app .voice-replay .replay-rail > button {
+  background: #e3e1d9 !important;
+  color: #1a201f !important;
+  fill: currentColor !important;
+}
+html[data-rhine] #app .voice-replay .replay-rail > input[type=range] { accent-color: var(--rl-orange); }
+
+
+/* Records, scores and letter */
+html[data-rhine] #app .progress-page {
+  --progress-stage-0: var(--rl-bg);
+  --progress-stage-1: color-mix(in srgb, var(--rl-teal) 12%, var(--rl-panel));
+  --progress-stage-2: color-mix(in srgb, var(--rl-teal) 23%, var(--rl-panel));
+  --progress-stage-3: color-mix(in srgb, var(--rl-teal) 36%, var(--rl-panel));
+  --progress-stage-4: color-mix(in srgb, var(--rl-teal) 51%, var(--rl-panel));
+  --progress-stage-5: var(--rl-ok);
+  --progress-stage-6: var(--rl-ink);
+  --progress-shadow: transparent;
+  --progress-light: var(--rl-panel);
+}
+html[data-rhine] #app .progress-orbit {
+  --orbit-blue: var(--rl-teal);
+  --orbit-accent: var(--rl-link);
+  --orbit-wire: var(--rl-line);
+  --orbit-paper: var(--rl-panel);
+  --orbit-ink: var(--rl-ink);
+  --orbit-muted: var(--rl-muted);
+  --orbit-selected: var(--rl-tint);
+  --orbit-light: var(--rl-panel);
+  --orbit-reflection: var(--rl-raised);
+}
+html[data-rhine] #app .progress-page :is(.letter-link, .harbor-progress, .weak-row, .weak-cta, .mod-tabs, .range-tabs, .kpi-row,
+    .session-row, .word-chip, .legend-swatch, .orbit-workspace, .orbit-detail, .orbit-dimensions, .prediction-result),
+html[data-rhine] #app .letter-page :is(.segments, .timing, .official, .notice, .time-row input) {
+  border-radius: 2px !important;
+  box-shadow: none !important;
+}
+html[data-rhine] #app .progress-page .kpi-row { border: 0; background: transparent; }
+html[data-rhine] #app .progress-page .prediction-evidence dd:not(.evidence-note) { font-family: var(--rl-mono); }
+html[data-rhine] #app .progress-page .orbit-stage canvas { filter: grayscale(.82) sepia(.18) brightness(.88); }
+html[data-rhine] #app .progress-page .kpi {
+  background: var(--rl-scale) top 8px right 8px / 41px 5px no-repeat, var(--rl-panel) !important;
+  border-top: 2px solid var(--rl-strong-line) !important;
+}
+html[data-rhine] #app .progress-page .kpi:first-child { border-top-color: var(--rl-orange) !important; }
+html[data-rhine] #app .progress-page :is(.tick-label, .axis-label) { fill: var(--rl-muted); font-family: var(--rl-mono); }
+html[data-rhine] #app .progress-page .bar:not(.empty) { fill: var(--rl-teal); }
+html[data-rhine] #app .progress-page .bar:not(.empty):hover { fill: var(--rl-ok); }
+html[data-rhine] #app .progress-page .legend-bar { background: var(--rl-teal); }
+html[data-rhine] #app .progress-page .legend-line { background: var(--rl-link); }
+html[data-rhine] #app .progress-page .rate-line { stroke: var(--rl-link); stroke-width: 2; }
+html[data-rhine] #app .progress-page .rate-dot { fill: var(--rl-link); }
+html[data-rhine] #app .progress-page .cell { color: var(--rl-ink) !important; font-family: var(--rl-mono); }
+html[data-rhine] #app .progress-page :is(.cell[style*="stage-5"], .cell[style*="stage-6"]) { color: var(--rl-panel) !important; }
+html[data-rhine] #app .progress-page .cell-due { outline: 2px solid var(--rl-orange); outline-offset: -2px; }
+html[data-rhine] #app .letter-page .stamp { color: var(--rl-link); --flow-active: var(--rl-gold); }
+html[data-rhine] #app .letter-page :is(.segments span:nth-child(1), .time-row:nth-of-type(2)) { --tone: var(--rl-orange); }
+html[data-rhine] #app .letter-page :is(.segments span:nth-child(2), .time-row:nth-of-type(3)) { --tone: var(--rl-gold); }
+html[data-rhine] #app .letter-page :is(.segments span:nth-child(3), .time-row:nth-of-type(4)) { --tone: var(--rl-teal); }
+html[data-rhine] #app .letter-page :is(.segments span:nth-child(4), .time-row:nth-of-type(5)) { --tone: var(--rl-strong-line); }
+
+/* Shared states across the instruments */
+html[data-rhine] #app .sp-shell .sp-tab.active,
+html[data-rhine] #app .cosmos button:not(.term)[aria-pressed=true],
+html[data-rhine] #app .pronunciation-page :is(.category-button.selected, .exercise-options .active, button[aria-selected=true],
+    button[aria-pressed=true], button[aria-checked=true], .history-item.selected),
+html[data-rhine] #app .progress-page :is(.range-tabs .active, .mod-tabs .active, .orbit-dimensions button[aria-pressed=true]) {
+  background: var(--rl-tint) !important;
+  color: var(--rl-link) !important;
+  border-color: var(--rl-line) !important;
+  box-shadow: inset 3px 0 var(--rl-orange) !important;
+}
+html[data-rhine] #app :is(.cosmos, .pronunciation-page, .sp-shell, .progress-page, .letter-page)
+    button:not(.term):hover:not(:disabled) {
+  border-color: var(--rl-orange) !important;
+  outline: 1px solid var(--rl-orange);
+  outline-offset: -1px;
+}
+@media (max-width: 720px) {
+  html[data-rhine] #app .sp-shell .sp-stage-wrap:has(.sp-scene-banner) .sp-stage { top: 212px; }
+  html[data-rhine] #app .sp-shell .sp-topic-picker {
+    left: 12px;
+    width: calc(100% - 64px);
+    transform: none;
+  }
+  html[data-rhine] #app .pronunciation-page .page-tabs { gap: 0; }
+  html[data-rhine] #app .pronunciation-page .page-tabs button {
+    flex: 1 0 auto;
+    font-size: clamp(13px, 3.7vw, 15px);
+    padding-inline: 5px;
+  }
+  html[data-rhine] #app .pronunciation-page .page-tabs span { margin-left: 2px; padding-inline: 2px; }
+  html[data-rhine] #app .cosmos .types { margin-bottom: 12px; }
+}
+
+
+html[data-rhine] #app :is(.cosmos,.progress-page,.pronunciation-page) h1 {
+  font:800 clamp(23px,2.5vw,34px)/1.25 var(--rl-sans);
+  letter-spacing:-.025em;
+}
+html[data-rhine] #app :is(.cosmos,.progress-page,.pronunciation-page) h1::before {
+  display:block;
+  margin-bottom:7px;
+  color:var(--rl-link);
+  font:600 11px/1.3 var(--rl-mono);
+  letter-spacing:.13em;
+}
+html[data-rhine] #app .cosmos h1::before {content:"SYNONYM MAP";}
+html[data-rhine] #app .progress-page h1::before {content:"STUDY PROGRESS";}
+html[data-rhine] #app .pronunciation-page h1::before {content:"PRONUNCIATION";}

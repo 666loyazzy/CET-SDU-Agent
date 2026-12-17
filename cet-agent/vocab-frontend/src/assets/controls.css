@@ -1,0 +1,69 @@
+#app :where(.calendar-link, .exam-letter, .station .submit, .station .copy, .refresh-btn, .primary-btn,
+  .word-primary, .vqa-primary, .lis-reveal-btn, .submit-reading, .btn.primary, .submit-answer, .study-plan,
+  .essay-studio .sample, .essay-studio .verify, .essay-studio .primary, .essay-studio .run, .essay-studio .manual button[type=submit],
+  .skill-market .primary, .skill-market .install, .skill-market .soft, .skill-market .outline, .skill-market .reset-teaching,
+  .skill-market .activate, .skill-market .switcher, .skill-market .ghost, .skill-market .extras, .skill-market .trial,
+  .essay-studio .studio-actions button, .essay-studio .choose-frame, .essay-studio .export button,
+  .cosmos .foot button, .lookup-word-button, .writing-page .restore-draft, .chat-wrap .reset-btn,
+  .letter-page .actions button, .writing-page .form-foot button, .chat-wrap .composer-form button,
+  .coach .next, .method-inline button, .method-plan header button, .pronunciation-page button.primary,
+  .sp-shell .sp-mic-btn:not(.recording), .art-link, a[download]) {
+  --art: url('./controls/ivory.webp');
+  --plate-size: 104% 226%;
+  --plate-fg: #152f58;
+  --plate-bg: #f2f2f1;
+  background:var(--plate-bg) var(--art) center / var(--plate-size) no-repeat !important;
+  color:var(--plate-fg) !important;
+  border:1px solid #768fb74a !important;
+  box-shadow:0 1px 2px #162e551c, inset 0 -1px #15356721 !important;
+  border-radius:11px !important;
+  font-weight:600;
+  text-decoration:none;
+  text-shadow:none;
+  transition:box-shadow .18s ease,transform .18s ease,filter .18s ease;
+}
+#app :is(.exam-clock .exam-letter, .station .submit, .primary-btn, .word-primary, .vqa-primary,
+  .lis-reveal-btn.lis-submit-btn, .submit-reading, .btn.primary, .submit-answer, .study-plan,
+  .essay-studio .primary, .skill-market .primary, .skill-market .install, .letter-page .actions .write,
+  .writing-page .form-foot button, .chat-wrap .composer-form button, .coach .next,
+  .pronunciation-page button.primary, .sp-shell .sp-mic-btn:not(.recording)) {
+  --art:url('./controls/blue.webp');
+  --plate-size:101% 255%;
+  --plate-fg:white;
+  --plate-bg:#12348a;
+}
+#app .essay-studio .studio-actions .run, #app .essay-studio .library .run {
+  --art:url('./controls/ivory.webp');
+  --plate-fg:#fff;
+  --plate-bg:#04774a;
+  background-blend-mode:multiply;
+}
+#app :is(.calendar-link,.art-link,a[download]) {
+  display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:34px; padding:6px 13px;
+  font:600 14px/1.4 var(--cet-font); vertical-align:middle; overflow-wrap:anywhere;
+}
+#app .exam-caption .calendar-link { padding:3px 15px 3px 8px; }
+#app .skill-market :is(.extras,.activate) { padding:6px 12px; }
+#app .market-head .ghost { padding-inline:12px; }
+#app .skill-market .extras span { color:#435879; }
+#app .skill-market .reset-teaching { padding-inline:12px; }
+#app .skill-market .switcher:not(.unavailable), #app .essay-studio .choose-frame {
+  --art:url('./controls/blue.webp');
+  --plate-size:101% 255%;
+  --plate-fg:white;
+  --plate-bg:#12348a;
+}
+#app .exam-clock .exam-letter img { margin-left:-2px; }
+#app :is(.calendar-link,.exam-letter,.art-link,a[download],.primary-btn,.station .submit,.coach .next,.vqa-primary,.run,.install):hover:not(:disabled) {
+  filter:brightness(1.06); transform:translateY(-1px);
+}
+#app :is(.art-link,.calendar-link,.exam-letter,a[download]):focus-visible { outline:3px solid var(--cet-brand); outline-offset:3px; }
+#app :is(.art-link,.calendar-link,.exam-letter,a[download]):active { transform:translateY(1px); }
+#app .cosmos aside a.art-link { color:#152f58 !important; }
+#app :is(.coach footer,.official,.cosmos aside) .art-link { margin-block:5px; }
+@media(prefers-reduced-motion:reduce) {
+  #app :is(.calendar-link,.exam-letter,.art-link,a[download]):hover, #app .exam-clock a img { transform:none; transition:none; }
+}
+@media(forced-colors:active) {
+  #app :is(button,a) { background-image:none !important; forced-color-adjust:auto; }
+}

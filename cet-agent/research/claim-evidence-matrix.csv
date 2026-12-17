@@ -1,0 +1,6 @@
+claim_id,section,claim,source_ids,evidence_location,status,notes
+C1,skills,Public English coaching skills support compact stress-marked shadowing drills but do not establish objective acoustic grades,S1,Pronunciation / Speaking,inferred,Use organization ideas only; author a project-specific evidence-bound skill
+C2,assessment,Accuracy and completeness are distinct from prosody and require outputs absent from a text-only prosody baseline,S2,Result parameters / Scripted assessment results,reported,Keep phoneme accuracy and omitted-word assessment unavailable
+C3,assessment,Pronunciation labels exist separately at phone word and utterance levels,S3,The scoring metric,reported,Do not relabel local reference similarity as corpus-calibrated human accuracy
+C4,resynthesis,Pitch and relative-duration manipulation can produce a same-speaker prosody example without replacing mispronounced phonemes,S4;S5,DurationTier semantics / overlap-add command,inferred,Local PSOLA scope is pitch timing and bounded relative energy; no voice-cloning claim
+C5,harness,Immutable numerical grades and schema/evidence checks can prevent a text model from writing its own scores,S6,backend/pronunciation_harness.py and tests/test_pronunciation_score_harness.py,derived,Engineering design and executable tests; not a claim of semantic perfection

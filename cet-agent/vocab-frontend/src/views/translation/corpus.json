@@ -1,0 +1,1733 @@
+[
+  {
+    "id": "cet4-202512-2",
+    "book": "cet4",
+    "year": 2025,
+    "month": 12,
+    "set": 2,
+    "page": 9,
+    "file": "2025.12四级真题第2套【可复制可检索】.pdf",
+    "title": "城市漫步",
+    "sentences": [
+      {
+        "zh": "近年来，“城市漫步(city walk)”在中国的年轻人中悄然兴起，已成为一种旅游新潮流。",
+        "focus": "悄然兴起",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "从人数变化入手，说越来越多的年轻人开始这样旅游。",
+            "hint": "have started taking city walks",
+            "en": "In recent years, more and more young people in China have started taking city walks, making them a new travel trend.",
+            "reason": "用 start taking 表示开始参加，人数增加写出了兴起，但没有直接写出“悄然”。",
+            "grammar": "主语是 more and more young people，表示近年的变化要用复数形式 have started。",
+            "aliases": [
+              "have started going on city walks",
+              "have begun taking city walks"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把兴起想成逐渐流行，再加一个表示不声不响的副词。",
+            "hint": "have quietly become popular",
+            "en": "In recent years, city walks have quietly become popular among young people in China, emerging as a new travel trend.",
+            "reason": "become popular 表示流行起来，quietly 补出没有引起太多注意的过程。",
+            "grammar": "popular 后用 among 引出人群，among young people in China 表示在中国年轻人中。",
+            "aliases": [
+              "have quietly grown popular",
+              "quietly became popular"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "把新做法的兴起想成逐渐获得认可，同时保留悄然的语气。",
+            "hint": "have quietly gained traction",
+            "en": "In recent years, city walks have quietly gained traction among young people in China and become a new travel trend.",
+            "reason": "gain traction 常指新事物逐渐被接受并开始流行，quietly 写出这个过程并不张扬。",
+            "grammar": "have quietly gained traction 中，副词放在助动词 have 和过去分词 gained 之间。",
+            "aliases": [
+              "have quietly gained ground",
+              "have quietly taken hold"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "与传统旅游不同，城市漫步不追求在短时间内游览尽可能多的景点，而是随意行走或按照主题路线漫步在城市的大街小巷。",
+        "focus": "随意行走",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "把随意拆成想去哪儿就去哪儿，让读者看出路线很自由。",
+            "hint": "go wherever they like",
+            "en": "Unlike people on conventional tours, city walkers do not try to visit as many sights as possible in a short time. As they explore the city’s streets and alleys, they go wherever they like or follow a themed route.",
+            "reason": "go wherever they like 说清了路线由自己决定，步行的意思要靠前面的 city walkers 补足。",
+            "grammar": "wherever they like 是地点从句，主语 they 放在动词 like 前面。",
+            "aliases": [
+              "go wherever they want",
+              "walk wherever they like"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "用日常说法写四处走走，再加一个副词交代不受限制。",
+            "hint": "walk around freely",
+            "en": "Unlike people on conventional tours, city walkers do not try to visit as many sights as possible in a short time. They walk around freely in the city’s streets and alleys or follow a themed route.",
+            "reason": "walk around 表示四处走走，freely 交代不受固定路线的限制。",
+            "grammar": "walk around freely 和 follow a themed route 由 or 连接，两个动词都用原形。",
+            "aliases": [
+              "walk freely",
+              "walk about freely"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "选一个自带闲逛意味的动词，再强调可以随心所欲。",
+            "hint": "wander at will",
+            "en": "Unlike people on conventional tours, city walkers do not try to visit as many sights as possible in a short time. They wander at will through the city’s streets and alleys or follow a themed route.",
+            "reason": "wander 写出没有明确目的地的漫步，at will 进一步突出随心而行。",
+            "grammar": "wander at will 后接 through the city’s streets and alleys，介词 through 交代穿行的空间。",
+            "aliases": [
+              "roam at will",
+              "wander freely"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "漫步者品尝地道小吃，欣赏特色建筑，了解当地生活方式。",
+        "focus": "地道小吃",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "不直接翻地道，想想当地人平时会吃什么样的小吃。",
+            "hint": "the snacks local people eat",
+            "en": "City walkers try the snacks local people eat, admire distinctive buildings and learn about the local way of life.",
+            "reason": "用当地人自己吃的小吃来解释“地道”，但日常吃的东西未必都有正宗的地方风味。",
+            "grammar": "the snacks local people eat 中，snacks 是 eat 的宾语，所以可以省略关系代词 that。",
+            "aliases": [
+              "the snacks that local people eat",
+              "snacks people there eat"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把地道理解为能代表当地特色，用一个常见形容词修饰小吃。",
+            "hint": "typical local snacks",
+            "en": "City walkers try typical local snacks, admire distinctive buildings and learn about the local way of life.",
+            "reason": "typical local snacks 突出具有代表性的当地小吃，对做法和风味是否正宗强调较少。",
+            "grammar": "在 typical local snacks 中，两个形容词都放在复数名词 snacks 前面。",
+            "aliases": [
+              "snacks typical of the area",
+              "snacks typical of the region"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "强调小吃的做法和风味都正宗，保留它与当地的联系。",
+            "hint": "authentic local snacks",
+            "en": "City walkers sample authentic local snacks, admire distinctive buildings and learn about the local way of life.",
+            "reason": "authentic 强调风味正宗，和 local snacks 连用能同时交代地域与地道程度。",
+            "grammar": "sample authentic local snacks 中，sample 作及物动词，后面直接接品尝的食物。",
+            "aliases": [
+              "genuine local snacks",
+              "authentic regional snacks"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "他们还用相机或手机记录城市的风景和人物。",
+        "focus": "城市的风景",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "把风景换成眼睛看到的样子，用一句话说出城市看起来怎样。",
+            "hint": "what the city looks like",
+            "en": "They also use cameras or mobile phones to record what the city looks like and to photograph the people there.",
+            "reason": "what the city looks like 解释了城市的外观，比“风景”少了一点欣赏景色的意味。",
+            "grammar": "what the city looks like 作 record 的宾语，从句用陈述语序，主语 the city 在 looks 前面。",
+            "aliases": [
+              "how the city looks",
+              "what the place looks like"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把城市里能看到的景色合成一个整体，用常见的风景名词。",
+            "hint": "the scenery in the city",
+            "en": "They also use cameras or mobile phones to photograph the scenery in the city and the people there.",
+            "reason": "scenery 泛指一个地方的景色，in the city 说明拍摄地点，不特指城市建筑。",
+            "grammar": "the scenery in the city 中，scenery 是不可数名词，不能在词尾加 s。",
+            "aliases": [
+              "views of the city",
+              "the scenery around the city"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "把建筑、街道构成的城市景观压缩成一个专指城市风貌的名词。",
+            "hint": "the cityscape",
+            "en": "They also use cameras or mobile phones to capture the cityscape and the people they see.",
+            "reason": "cityscape 指城市整体呈现的视觉景观，特别适合描写照片里的建筑和街道。",
+            "grammar": "在 capture the cityscape and the people they see 中，and 并列两个宾语，都由 capture 支配。",
+            "aliases": [
+              "the urban landscape",
+              "urban scenery"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "这种旅游方式能让城市漫步者更深入了解城市的历史与文化。",
+        "focus": "更深入了解",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "先用学到更多来解释深入，把历史和文化放在了解的内容里。",
+            "hint": "learn more about",
+            "en": "Exploring a city this way helps walkers learn more about its history and culture.",
+            "reason": "learn more about 表示了解到更多信息，能传达进步，但没有明确区分知识的数量和理解的深度。",
+            "grammar": "helps walkers learn more about 中，help 后接人再接动词原形 learn。",
+            "aliases": [
+              "find out more about",
+              "get to know more about"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把了解写成能够获得的理解，用比较级说明这种理解更深。",
+            "hint": "gain a deeper understanding of",
+            "en": "Exploring a city this way helps walkers gain a deeper understanding of its history and culture.",
+            "reason": "gain a deeper understanding of 明确说出理解程度加深，适合说明学习和体验的收获。",
+            "grammar": "a deeper understanding of 中要保留冠词 a，理解的对象接在 of 后面。",
+            "aliases": [
+              "get a deeper understanding of",
+              "develop a deeper understanding of"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "从看到表面写到看懂背后的内涵，突出对历史文化的洞察。",
+            "hint": "gain deeper insight into",
+            "en": "Exploring a city this way helps walkers gain deeper insight into its history and culture.",
+            "reason": "gain insight into 指看懂事物的内在含义，deeper 突出城市漫步带来的更深体会。",
+            "grammar": "在 gain deeper insight into 中，insight 表示抽象的洞察力，后面用介词 into。",
+            "aliases": [
+              "gain a deeper insight into",
+              "gain deeper insights into"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cet4-202512-1",
+    "book": "cet4",
+    "year": 2025,
+    "month": 12,
+    "set": 1,
+    "page": 9,
+    "file": "2025.12四级真题第1套【可复制可检索】.pdf",
+    "title": "民营经济",
+    "sentences": [
+      {
+        "zh": "近年来，中国政府高度重视民营经济(private economy)的发展，出台了一系列政策支持民营企业。",
+        "focus": "高度重视",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "先说政府认为这件事非常重要，再补出具体要发展什么。",
+            "hint": "has considered it very important",
+            "en": "In recent years, the Chinese government has considered it very important to develop the private economy. It has introduced a series of policies to support private firms.",
+            "reason": "consider it very important 把重视解释成认为很重要，表达直接，对实际投入的关注强调较少。",
+            "grammar": "在 considered it very important to develop 中，it 是形式宾语，真正的内容由 to develop 引出。",
+            "aliases": [
+              "has thought it very important",
+              "has seen it as very important"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把重视想成给予关注，用表示特别的词加强关注程度。",
+            "hint": "has paid special attention to",
+            "en": "In recent years, the Chinese government has paid special attention to the development of the private economy and introduced a series of policies to support private firms.",
+            "reason": "pay special attention to 说明政府特别关注这件事，侧重关注程度。",
+            "grammar": "paid special attention to 里的 to 是介词，后面可以接名词短语 the development of the private economy。",
+            "aliases": [
+              "has paid close attention to",
+              "has given special attention to"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "用正式搭配表达把发展民营经济看作具有重大意义的事。",
+            "hint": "has attached great importance to",
+            "en": "In recent years, the Chinese government has attached great importance to developing the private economy and introduced a series of policies to support private firms.",
+            "reason": "attach great importance to 强调赋予某事很高的地位，符合政策说明的正式语气。",
+            "grammar": "在 attached great importance to developing 中，to 是介词，后面的动词要用 developing。",
+            "aliases": [
+              "has placed great emphasis on",
+              "has attached considerable importance to"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "截至2025年3月底，全国民营企业数量超过5700万家，占企业总量的92.3%。",
+        "focus": "占企业总量",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "先把所有企业作为范围，再说明其中多少是民营企业。",
+            "hint": "Of all the companies in China",
+            "en": "By the end of March 2025, China had more than 57 million private companies. Of all the companies in China, 92.3% were privately owned.",
+            "reason": "用 of all 限定统计范围，再说其中的百分比，避开专门表示占比的动词，代价是重复提到企业。",
+            "grammar": "92.3% were privately owned 中，百分比指复数 companies，谓语要用 were。",
+            "aliases": [
+              "of all the firms in China",
+              "of all the businesses in China"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把占比想成许多民营企业合起来构成整体的某个比例。",
+            "hint": "made up",
+            "en": "By the end of March 2025, China had more than 57 million private companies. They made up 92.3% of all companies nationwide.",
+            "reason": "make up 表示部分构成整体，后面直接写百分比和统计范围。",
+            "grammar": "在 made up 92.3% of all companies 中，百分比紧跟动词短语，of 后面才是总量。",
+            "aliases": [
+              "make up",
+              "making up"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "用统计报道里常见的占比搭配，把比例和全国企业总量连起来。",
+            "hint": "accounted for",
+            "en": "At the end of March 2025, China’s private firms numbered more than 57 million and accounted for 92.3% of all firms nationwide.",
+            "reason": "account for 是数据说明中表示所占比例的固定搭配，明确指出民营企业在全部企业中的份额。",
+            "grammar": "numbered 和 accounted for 都说明当时的情况，两个并列谓语都用一般过去时。",
+            "aliases": [
+              "account for",
+              "accounting for"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "民营企业不仅数量稳步增长，质量和结构也在不断提升。",
+        "focus": "稳步增长",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "先说民营企业越来越多，把数量上升的趋势写出来。",
+            "hint": "more and more private firms",
+            "en": "There are more and more private firms, and their quality and structure keep improving too.",
+            "reason": "more and more 直接说数量越来越多，但没有明确说明增长是否平稳。",
+            "grammar": "There are more and more private firms 中，firms 是复数，所以用 are。",
+            "aliases": [
+              "more and more private companies",
+              "more and more private businesses"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把增长和速度分开写，先说数量上升，再说步子很平稳。",
+            "hint": "has risen at an even pace",
+            "en": "The number of private firms has risen at an even pace, and their quality and structure have also continued to improve.",
+            "reason": "rise at an even pace 把增长写成以平稳的步调上升，说明数量和速度两方面的变化。",
+            "grammar": "The number of private firms 的中心词是单数 number，所以后面用 has risen。",
+            "aliases": [
+              "has grown at an even pace",
+              "has risen at a steady pace"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "让一个副词直接说明企业数量的增长平稳而持续。",
+            "hint": "has grown steadily",
+            "en": "The number of private firms has grown steadily, and their quality and structure have continued to improve as well.",
+            "reason": "grow steadily 同时交代增长方向与平稳程度，避免把“稳步”理解为单纯增速很快。",
+            "grammar": "has grown steadily 中，grow 的过去分词是 grown，steadily 作副词修饰增长过程。",
+            "aliases": [
+              "has risen steadily",
+              "has increased steadily"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "民营企业的研发投入不断增加，在新一代信息技术、人工智能等领域发展迅速。",
+        "focus": "研发投入",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "把投入说成企业花的钱，再补出这笔钱用来做研究和开发。",
+            "hint": "money private firms spend on research and development",
+            "en": "The amount of money private firms spend on research and development keeps rising. These firms are advancing rapidly in fields such as next-generation information technology and artificial intelligence.",
+            "reason": "用 money 和 spend on 把投入解释成花在研发上的钱，意思清楚，但用词偏日常。",
+            "grammar": "The amount of money 是主语的核心，后面的 private firms spend on 修饰 money，主句谓语用单数 keeps。",
+            "aliases": [
+              "money spent on research and development",
+              "money companies spend on research and development"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "从企业为未来发展而投资的角度，把研发写成投入的方向。",
+            "hint": "investment in research and development",
+            "en": "Private firms are increasing their investment in research and development and making rapid advances in fields such as next-generation information technology and artificial intelligence.",
+            "reason": "investment in research and development 把研发投入看成企业的投资，突出投入的用途。",
+            "grammar": "在 investment in research and development 中，名词 investment 后接介词 in 来说明投资方向。",
+            "aliases": [
+              "investments in research and development",
+              "investing in research and development"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "把研发经费当作企业财务支出的一项，选用正式的名词搭配。",
+            "hint": "expenditure on research and development",
+            "en": "Private firms’ expenditure on research and development continues to rise. These firms are making rapid advances in fields such as next-generation information technology and artificial intelligence.",
+            "reason": "expenditure on research and development 是描述企业研发经费的正式说法，强调实际支出的金额。",
+            "grammar": "Private firms’ expenditure 的中心词 expenditure 表示总体支出，后面用单数 continues。",
+            "aliases": [
+              "research and development expenditure",
+              "research and development outlays"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "民营企业核心竞争力的增强为中国经济的高质量发展提供了有力支撑。",
+        "focus": "核心竞争力",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "把核心解释成企业最擅长的事，再说它在这方面参与竞争的能力。",
+            "hint": "ability to compete in what they do best",
+            "en": "Private firms have improved their ability to compete in what they do best. This has given a strong boost to high-quality economic development in China.",
+            "reason": "用 ability to compete 解释竞争力，what they do best 说明擅长之处，对企业独特优势的概括稍弱。",
+            "grammar": "在 ability to compete in what they do best 中，to compete 修饰 ability，what 从句作 in 的宾语。",
+            "aliases": [
+              "ability to compete in their main areas of business",
+              "ability to compete in their main fields"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把竞争力想成企业比别人强的地方，再点明这些优势很关键。",
+            "hint": "key competitive advantages",
+            "en": "As private firms have strengthened their key competitive advantages, they have given a strong boost to high-quality economic development in China.",
+            "reason": "key competitive advantages 突出企业参与竞争时的关键优势，侧重已具备的长处。",
+            "grammar": "在 their key competitive advantages 中，两个形容词修饰复数名词 advantages，前面用 their 限定。",
+            "aliases": [
+              "main competitive advantages",
+              "key competitive strengths"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "用经济领域的抽象名词概括竞争能力，再限定为最核心的部分。",
+            "hint": "core competitiveness",
+            "en": "Gains in the core competitiveness of private firms have done much to support high-quality economic development in China.",
+            "reason": "core competitiveness 是对企业核心竞争能力的整体概括，适合讨论企业发展与经济增长的关系。",
+            "grammar": "Gains in the core competitiveness of private firms 的中心词是复数 Gains，谓语用 have done。",
+            "aliases": [
+              "core competitive capabilities",
+              "core competitive capacity"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cet4-202506-2",
+    "book": "cet4",
+    "year": 2025,
+    "month": 6,
+    "set": 2,
+    "page": 7,
+    "file": "cet4_2025_06_2.pdf",
+    "title": "冰雪旅游",
+    "sentences": [
+      {
+        "zh": "近年来，中国东北地区正在大力开发冰雪资源。",
+        "focus": "大力开发",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "把大力解释成下功夫，再把开发说成设法利用当地的冰雪。",
+            "hint": "working hard to make use of",
+            "en": "In recent years, people in Northeast China have been working hard to make use of the region’s ice and snow.",
+            "reason": "work hard to make use of 把重点放在努力利用，容易写出，但开发新用途的意味弱一些。",
+            "grammar": "have been working hard to make use of 中，been 后用 working，表示近年一直在努力。",
+            "aliases": [
+              "working hard to use",
+              "trying hard to make use of"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把大力写成付出很大努力，再用常见动词说出开发资源。",
+            "hint": "made a major effort to develop",
+            "en": "In recent years, Northeast China has made a major effort to develop its ice and snow resources.",
+            "reason": "make a major effort to develop 把投入的力度和开发的目标分别写清。",
+            "grammar": "made a major effort to develop 中，effort 是单数可数名词，要保留冠词 a。",
+            "aliases": [
+              "made great efforts to develop",
+              "made a great effort to develop"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "让表示力度的副词直接修饰开发，突出行动有力且仍在持续。",
+            "hint": "vigorously developing",
+            "en": "In recent years, Northeast China has been vigorously developing its ice and snow resources.",
+            "reason": "vigorously 表示积极有力地推进，直接修饰 developing，能紧凑地表达开发的力度。",
+            "grammar": "在 has been vigorously developing 中，副词 vigorously 放在 been 和 developing 之间。",
+            "aliases": [
+              "vigorously develop",
+              "vigorously developed"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "例如，哈尔滨利用丰富的冰雪资源打造了极具地方特色的“冰雪大世界”，让游客在欣赏冰雪之美的同时也能体验当地独特的民俗文化。",
+        "focus": "极具地方特色",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "先想这个地方特别在哪里，再说乐园把这些特点展示了出来。",
+            "hint": "shows what makes the city special",
+            "en": "For example, Harbin has used its abundant ice and snow to create Ice and Snow World, a park that shows what makes the city special. Visitors can enjoy the beauty of the ice and snow while experiencing the area’s unique folk traditions.",
+            "reason": "用 what makes the city special 解释地方特色，能说清独特之处，但没有直接强调特色很浓。",
+            "grammar": "what makes the city special 中，what 作主语，makes 后接宾语 the city 和形容词 special。",
+            "aliases": [
+              "shows what makes Harbin special",
+              "shows what is special about the city"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把乐园想成充满本地特色的地方，用表示充满的搭配修饰它。",
+            "hint": "full of local character",
+            "en": "For example, Harbin has used its abundant ice and snow to create Ice and Snow World, a park full of local character. Visitors can enjoy the beauty of the ice and snow while experiencing the area’s unique folk traditions.",
+            "reason": "full of 表示充满，local character 指一个地方独有的风貌，两者合起来突出地方特色浓厚。",
+            "grammar": "a park full of local character 中，形容词短语 full of local character 放在名词 park 后面作定语。",
+            "aliases": [
+              "rich in local character",
+              "full of local charm"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "把地方特色想成一眼就能辨认的本地风情，用风味作比喻。",
+            "hint": "a distinctly local flavor",
+            "en": "For example, Harbin has used its abundant ice and snow to create Ice and Snow World, an attraction with a distinctly local flavor. Visitors can enjoy the beauty of the ice and snow while experiencing the area’s unique folk traditions.",
+            "reason": "local flavor 在这里比喻当地的独特风情，distinctly 强调这种风情十分鲜明。",
+            "grammar": "在 a distinctly local flavor 中，副词 distinctly 修饰形容词 local，整个短语由 with 引出。",
+            "aliases": [
+              "a distinctly local flavour",
+              "a distinctive regional flavor"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "如今，曾令人畏惧的冰天雪地正吸引着四面八方的游客，成为深受欢迎的旅游胜地。",
+        "focus": "曾令人畏惧",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "从人当时的感受入手，说这里的冰雪过去会让人感到害怕。",
+            "hint": "once made people feel afraid",
+            "en": "The land of ice and snow that once made people feel afraid now attracts visitors from far and wide and has become a popular tourist destination.",
+            "reason": "make people feel afraid 把令人畏惧拆成几个常用词，once 保留时间对比，语气比较直接。",
+            "grammar": "在 made people feel afraid 中，make 的过去式 made 后接宾语 people，再接动词原形 feel。",
+            "aliases": [
+              "used to make people feel afraid",
+              "once made people afraid"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "用一个表示使人害怕的常用动词，把过去的感受写进从句。",
+            "hint": "once frightened people",
+            "en": "The region’s landscape of ice and snow, which once frightened people, now draws visitors from far and wide and has become a popular tourist destination.",
+            "reason": "frighten 是使人害怕的及物动词，once 表明这种感受发生在过去。",
+            "grammar": "在 which once frightened people 中，which 指代前面的 landscape，从句用一般过去时。",
+            "aliases": [
+              "used to frighten people",
+              "once scared people"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "把曾经令人望而生畏压缩成一个修饰语，放在冰雪景观前面。",
+            "hint": "once-daunting",
+            "en": "The region’s once-daunting expanses of ice and snow now attract visitors from far and wide and have become popular tourist destinations.",
+            "reason": "daunting 指让人望而生畏、心生退意，配合 once 能突出人们对冰雪的感受今昔不同。",
+            "grammar": "once-daunting 放在 expanses 前作复合修饰语，主语中心词 expanses 是复数，谓语用 attract。",
+            "aliases": [
+              "formerly daunting",
+              "once considered daunting"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "冰雪旅游业正为当地的经济发展做出越来越大的贡献。",
+        "focus": "越来越大的贡献",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "把贡献拆成帮了什么忙，再说冰雪旅游能帮的忙越来越多。",
+            "hint": "doing more and more to help",
+            "en": "Tourism centered on ice and snow is doing more and more to help the local economy grow.",
+            "reason": "do more and more to help 直说帮助越来越多，容易表达，但语气比正式的经济报道更口语化。",
+            "grammar": "help the local economy grow 中，help 后面接宾语 the local economy，再接动词原形 grow。",
+            "aliases": [
+              "doing more and more to support",
+              "helping more and more"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把贡献理解为发挥作用，再用表示增长的词说明作用在扩大。",
+            "hint": "playing a growing role in",
+            "en": "Ice and snow tourism is playing a growing role in local economic development.",
+            "reason": "play a growing role in 表示发挥越来越大的作用，正面贡献的含义由经济发展的语境体现。",
+            "grammar": "playing a growing role in 中，role 是单数可数名词，后面用介词 in 引出作用所在的领域。",
+            "aliases": [
+              "playing an ever larger role in",
+              "playing a greater and greater role in"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "直接用贡献作名词，写出它对地方经济发展的重要性不断提高。",
+            "hint": "making an increasingly important contribution to",
+            "en": "Ice and snow tourism is making an increasingly important contribution to local economic development.",
+            "reason": "make a contribution to 明确表达积极贡献，increasingly important 突出它对当地经济的作用正不断增强。",
+            "grammar": "making an increasingly important contribution to 中，increasingly 以元音音素开头，前面用 an。",
+            "aliases": [
+              "making an ever greater contribution to",
+              "making an increasingly significant contribution to"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cet4-202406-1",
+    "book": "cet4",
+    "year": 2024,
+    "month": 6,
+    "set": 1,
+    "page": 9,
+    "file": "2024年06月大学英语四级考试真题（第1套）.pdf",
+    "title": "四合院",
+    "sentences": [
+      {
+        "zh": "四合院（siheyuan）是中国一种传统的住宅建筑，其特点是房屋建造在一个院子的四周，将院子合围在中间。",
+        "focus": "将院子合围在中间",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "想象自己站在院子里，向四面看都有房屋。",
+            "hint": "on all four sides of a yard",
+            "en": "A siheyuan is a traditional Chinese home with buildings on all four sides of a yard in the middle.",
+            "reason": "用 on all four sides of 说清四面都有房屋。读者能想象布局，但看不出房屋是否连成一圈。",
+            "grammar": "four 后用复数 sides，院子只有一个，写 a yard。",
+            "aliases": [
+              "on every side of a yard",
+              "all around a yard"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把房屋当作主语，想一想它们围着什么。",
+            "hint": "surround a central courtyard",
+            "en": "A siheyuan is a traditional Chinese home in which buildings surround a central courtyard on all four sides.",
+            "reason": "surround 表示从四周围住，central 点明院子在中间，适合描述建筑布局。",
+            "grammar": "从句的主语是复数 buildings，要写 buildings surround，动词不加 s。",
+            "aliases": [
+              "surround the central courtyard",
+              "surround a courtyard"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "把四面房屋看作院落的边界，突出合围的效果。",
+            "hint": "enclose a central courtyard",
+            "en": "A siheyuan is a traditional Chinese residential compound whose buildings enclose a central courtyard on all four sides.",
+            "reason": "enclose 强调四周形成边界，比单纯说房屋在四面更能表现合围的空间关系。",
+            "grammar": "whose buildings 表示这座住宅里的房屋，先行词是建筑物也可以用 whose。",
+            "aliases": [
+              "enclose the central courtyard",
+              "enclosing a central courtyard"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "四合院通常冬暖夏凉，环境舒适，尤其适合大家庭居住。",
+        "focus": "尤其适合",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "先说这是个特别好的住处，再点明谁住在这里。",
+            "hint": "an especially good place for",
+            "en": "A siheyuan is usually warm in winter and cool in summer, so it is comfortable to live in and is an especially good place for large families.",
+            "reason": "an especially good place for 用熟词说明对谁特别好。意思容易懂，但对居住需求和房屋特点的契合说得较笼统。",
+            "grammar": "place 是可数名词，especially 开头是元音音素，前面要用 an。",
+            "aliases": [
+              "a very good place for",
+              "an especially good home for"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把适合谁写成形容词加介词，别忘了强调程度。",
+            "hint": "especially suitable for",
+            "en": "A siheyuan is usually warm in winter and cool in summer, making it a comfortable home that is especially suitable for large families.",
+            "reason": "suitable for 说明条件适合某类人，especially 保留了比一般家庭更适合的意思。",
+            "grammar": "that 指代单数 a comfortable home，所以写 that is especially suitable for。",
+            "aliases": [
+              "particularly suitable for",
+              "especially suitable as a home for"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "把住房条件和大家庭的居住需要联系起来，强调两者很相配。",
+            "hint": "particularly well suited to",
+            "en": "A siheyuan is usually warm in winter and cool in summer, and its comfortable living environment makes it particularly well suited to large families.",
+            "reason": "well suited to 强调条件与需要相配，particularly 进一步凸显大家庭是特别合适的居住者。",
+            "grammar": "makes it particularly well suited to 中，it 指四合院，suited 后用介词 to 引出家庭。",
+            "aliases": [
+              "especially well suited to",
+              "particularly well suited for"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "四合院在中国各地有多种类型，其中以北京的四合院最为典型。",
+        "focus": "最为典型",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "想成要给别人举例子，哪里的四合院是最好的例子。",
+            "hint": "the best examples",
+            "en": "There are many kinds of siheyuan across China, and the ones in Beijing are the best examples.",
+            "reason": "the best examples 用举例来说明典型性，但 best 也可能被理解成质量最好。",
+            "grammar": "the ones in Beijing 代指北京的四合院，后面要用 are 和复数 examples。",
+            "aliases": [
+              "the clearest examples",
+              "the best examples of this kind of home"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "找一个表示具有同类共同特点的形容词，再用最高级。",
+            "hint": "the most typical",
+            "en": "China has many types of siheyuan, and those in Beijing are the most typical.",
+            "reason": "typical 表示具有这一类事物的共同特点，the most typical 保留了最为典型的比较意味。",
+            "grammar": "those in Beijing 指多座四合院，谓语要写 are the most typical。",
+            "aliases": [
+              "the most typical examples",
+              "the most typical ones"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "从能否代表整个建筑类型来表达典型程度。",
+            "hint": "the most representative",
+            "en": "Of the many types of siheyuan found across China, those in Beijing are the most representative.",
+            "reason": "representative 强调能代表这一建筑类型的整体特征，避免把典型误解成质量好。",
+            "grammar": "Of the many types 给出最高级的比较范围，句子的主语是 those in Beijing。",
+            "aliases": [
+              "the most representative examples",
+              "the most representative of all"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "如今，随着现代城市的发展，传统的四合院已逐渐减少，但因其独特的建筑风格，四合院对中国文化的传承和中国历史的研究具有重要意义。",
+        "focus": "独特的建筑风格",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "不必硬想建筑术语，先说这些房子建得很特别。",
+            "hint": "the special way they are built",
+            "en": "Today, as modern cities grow, there are fewer and fewer traditional siheyuan, but the special way they are built makes them important for passing on Chinese culture and studying Chinese history.",
+            "reason": "the special way they are built 让人明白房屋有特别之处，但可能被理解为施工方式，建筑风格的意思较弱。",
+            "grammar": "主语中心词是单数 way，所以 they are built 后面接 makes，不能跟着 they 改成 make。",
+            "aliases": [
+              "the special way these homes are built",
+              "the special way the houses are built"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把建筑风格概括成房屋设计，再强调它与众不同。",
+            "hint": "their unique design",
+            "en": "As modern cities have grown, traditional siheyuan have gradually become less common, but their unique design makes them important for passing on Chinese culture and studying Chinese history.",
+            "reason": "unique design 简洁地说出设计独特，但 design 还可能包括功能和布局，范围比风格稍宽。",
+            "grammar": "for 后的 passing on 和 studying 并列，两个动词都要用动名词。",
+            "aliases": [
+              "their unusual design",
+              "the unique design of these homes"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "把风格作为中心词，用建筑领域的形容词限定它。",
+            "hint": "their distinctive architectural style",
+            "en": "Although traditional siheyuan have gradually declined in number as modern cities have developed, their distinctive architectural style makes them valuable for preserving Chinese culture and studying Chinese history.",
+            "reason": "distinctive 表示有鲜明的辨识度，architectural style 明确指建筑风格，不会被误读成施工方法。",
+            "grammar": "Although 引出让步从句，主句直接从 their distinctive architectural style 开始，不再加 but。",
+            "aliases": [
+              "their unique architectural style",
+              "their distinctive architecture"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cet6-202412-1",
+    "book": "cet6",
+    "year": 2024,
+    "month": 12,
+    "set": 1,
+    "page": 9,
+    "file": "2024.12六级真题第1套.pdf",
+    "title": "北斗卫星导航系统",
+    "sentences": [
+      {
+        "zh": "北斗（Beidou）卫星导航系统的成功研制是中国自改革开放以来取得的一项重大科技成就。",
+        "focus": "一项重大科技成就",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "把取得成就想成向前迈了一大步，再补上所属领域。",
+            "hint": "a big step forward in science and technology",
+            "en": "Since it began to reform and open up, China has taken a big step forward in science and technology by successfully developing the Beidou Satellite Navigation System.",
+            "reason": "a big step forward 用迈步来说明科技进步。它突出进展，但没有直接点明已经取得一项具体成果。",
+            "grammar": "since 引出的起点用过去式 began，主句用现在完成时 has taken。",
+            "aliases": [
+              "a big step forward",
+              "a large step forward"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "先说这是一项重大成果，再交代是哪个领域的成果。",
+            "hint": "major achievements in science and technology",
+            "en": "The successful development of the Beidou Satellite Navigation System is one of China's major achievements in science and technology since the start of reform and opening up.",
+            "reason": "major achievement 直接表达重大成就，in science and technology 交代成就所属的领域。",
+            "grammar": "one of 后面接复数名词，所以写 one of China's major achievements。",
+            "aliases": [
+              "a major achievement",
+              "an important achievement in science and technology"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "把重大成果看作科技发展历程中值得标记的一个节点。",
+            "hint": "a milestone in",
+            "en": "The successful development of the Beidou Satellite Navigation System marks a milestone in China's scientific and technological progress since the launch of reform and opening up.",
+            "reason": "milestone 突出具有标志性的一项成就，语气较强，但并不表示全球首创。",
+            "grammar": "marks a milestone 中的 marks 是及物动词，后面直接接宾语，不加介词。",
+            "aliases": [
+              "a major milestone in",
+              "a landmark in"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "研发人员经过不懈努力，攻克了一系列技术难题，北斗系统最终实现了全球覆盖和高精度定位，使中国成为世界上少数几个独立拥有全球卫星导航系统的国家之一。",
+        "focus": "高精度定位",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "先说能告诉用户自己在哪儿，再补充误差很小。",
+            "hint": "show users where they are with very little error",
+            "en": "The researchers kept working hard and solved one technical problem after another. Beidou now covers the whole world and can show users where they are with very little error. As a result, China has become one of the few countries in the world with a global satellite navigation system of its own.",
+            "reason": "where they are 交代位置，with very little error 说明误差很小。用日常语言能传达功能，但没有使用定位术语。",
+            "grammar": "show users where they are 中的间接问句用陈述语序，主语 they 在 are 前面。",
+            "aliases": [
+              "show where users are with very little error",
+              "tell people where they are with very little error"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "用一个动词说出找准位置的动作，再加表示准确程度的副词。",
+            "hint": "locate users very accurately",
+            "en": "Through tireless effort, the researchers solved a series of technical problems. Beidou eventually achieved worldwide coverage and could locate users very accurately. This made China one of the few countries in the world with a global satellite navigation system of its own.",
+            "reason": "locate users 表示确定用户的位置，very accurately 交代精度。这个表达适合向普通读者说明系统功能。",
+            "grammar": "could 后面接动词原形 locate，用副词 accurately 修饰定位动作。",
+            "aliases": [
+              "locate users with great accuracy",
+              "determine the location very accurately"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "把定位写成技术功能的名称，用复合形容词说明精度。",
+            "hint": "high-precision positioning",
+            "en": "Through tireless effort, the researchers overcame a series of technical challenges, ultimately enabling Beidou to provide global coverage and high-precision positioning. China thus became one of the few countries worldwide with a global satellite navigation system of its own.",
+            "reason": "high-precision positioning 是卫星导航领域的常用说法，概括了确定位置的功能和精度要求。",
+            "grammar": "provide 后并列两个名词短语 global coverage 和 high-precision positioning，复合定语 high-precision 要加连字符。",
+            "aliases": [
+              "high-accuracy positioning",
+              "precise positioning"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "北斗系统已广泛应用于交通运输、灾害救援、天气预报、公共安全等诸多领域。",
+        "focus": "灾害救援",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "从谁需要帮助来想，说出灾害发生后帮助受灾的人。",
+            "hint": "helping people after disasters",
+            "en": "Beidou is already widely used for moving people and goods, helping people after disasters, forecasting the weather and keeping the public safe.",
+            "reason": "helping people after disasters 能让人理解灾后帮助，但没有明确指出紧急救援行动。",
+            "grammar": "used for 后面列举用途时，moving、helping、forecasting 和 keeping 都用动名词。",
+            "aliases": [
+              "helping people hit by disasters",
+              "helping people after a disaster"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把救援看作一项具体工作，再补上灾害发生的背景。",
+            "hint": "rescue work after disasters",
+            "en": "Beidou is already widely used in many areas, including transportation, rescue work after disasters, weather forecasting and public safety.",
+            "reason": "rescue work 明确指营救工作，after disasters 补出场景。这种说法更侧重灾后的现场救援。",
+            "grammar": "rescue work after disasters 中的 work 指工作，不加复数词尾。",
+            "aliases": [
+              "rescue work after a disaster",
+              "rescue efforts after disasters"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "想想救灾这一公共事务的固定说法，把它压缩成名词短语。",
+            "hint": "disaster relief",
+            "en": "Beidou is already widely used in fields ranging from transportation and disaster relief to weather forecasting and public safety.",
+            "reason": "disaster relief 是救灾工作的常用统称，可以涵盖紧急救助和其他灾害援助，适合与其他应用领域并列。",
+            "grammar": "ranging from 与 to 搭配，前后列出的 transportation、disaster relief 等都用名词短语。",
+            "aliases": [
+              "disaster relief efforts",
+              "disaster relief operations"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "北斗系统现在已经在国际上得到广泛认可，开始为越来越多的国家和地区提供优质服务。",
+        "focus": "得到广泛认可",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "换成许多国家的人都已看到了这个系统的价值。",
+            "hint": "see the value of",
+            "en": "People in many countries now see the value of Beidou, and it has begun to offer high-quality services to more and more countries and regions.",
+            "reason": "see the value of 用看见价值来解释认可。前面的 many countries 表示范围广，但看出价值不一定等于正式认可。",
+            "grammar": "People in many countries 是复数主语，后面用 see，第二个分句的 it 指北斗系统。",
+            "aliases": [
+              "see its value",
+              "see how useful it is"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把认可换成被很多人接受，再交代接受的范围。",
+            "hint": "is now widely accepted",
+            "en": "Beidou is now widely accepted around the world and has started to provide high-quality services to more and more countries and regions.",
+            "reason": "widely accepted 表示被广泛接受，能传达认可的范围，但对成就获得肯定的强调略弱。",
+            "grammar": "is now widely accepted 和 has started 共用主语 Beidou，两个谓语形式可以不同。",
+            "aliases": [
+              "is widely accepted",
+              "has been widely accepted"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "把认可变成可以获得的名词，再明确范围遍及国际社会。",
+            "hint": "has gained widespread international recognition",
+            "en": "Beidou has gained widespread international recognition and has begun providing high-quality services to a growing number of countries and regions.",
+            "reason": "gain recognition 表示获得肯定，widespread international 同时交代认可程度和国际范围。",
+            "grammar": "recognition 在 has gained widespread international recognition 中是不可数名词，前面不加冠词。",
+            "aliases": [
+              "has earned widespread international recognition",
+              "has won broad international recognition"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cet6-202512-1",
+    "book": "cet6",
+    "year": 2025,
+    "month": 12,
+    "set": 1,
+    "page": 9,
+    "file": "2025.12六级真题第1套【可复制可检索，打印首选】.pdf",
+    "title": "尊老",
+    "sentences": [
+      {
+        "zh": "尊老是中华民族的传统美德，深深植根于中国人的思想和行为中，是人们普遍遵守的行为规范和社会准则。",
+        "focus": "深深植根于",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "把抽象的扎根想成人们平时想法和做法中很重要的一部分。",
+            "hint": "a big part of",
+            "en": "Respect for older people is a traditional Chinese virtue and a big part of how Chinese people think and act. It is a rule for how to behave and a social standard that most people follow.",
+            "reason": "a big part of 能说明尊老在思想和行为中很重要，但没有表现出根基深厚、难以改变的意味。",
+            "grammar": "of 后用 how Chinese people think and act，think 和 act 共用主语 Chinese people。",
+            "aliases": [
+              "a large part of",
+              "a very important part of"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "沿用树根扎进土里的比喻，想想根扎在哪里。",
+            "hint": "is deeply rooted in",
+            "en": "Respect for older people is a traditional Chinese virtue that is deeply rooted in the way Chinese people think and act. It is a standard of behavior and a social norm that people generally observe.",
+            "reason": "deeply rooted in 沿用扎根的比喻，既表示根基深，也能接思想和行为这类抽象内容。",
+            "grammar": "that 代指单数 a traditional Chinese virtue，后面写 is deeply rooted in。",
+            "aliases": [
+              "has deep roots in",
+              "is firmly rooted in"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "从一种观念已经融入日常思维和行为习惯来表达。",
+            "hint": "is deeply ingrained in",
+            "en": "Respect for older people, a traditional Chinese virtue, is deeply ingrained in how Chinese people think and behave. It is a widely observed standard of conduct and a social norm.",
+            "reason": "ingrained 常形容观念或习惯已经深入人心，deeply ingrained in 突出了尊老对日常思维和行为的持续影响。",
+            "grammar": "a traditional Chinese virtue 是同位语，主语中心词 Respect 为单数，谓语用 is，后面接 deeply ingrained in。",
+            "aliases": [
+              "is firmly ingrained in",
+              "is deeply embedded in"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "在当今的中国，这种美德得到广泛传承。",
+        "focus": "广泛传承",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "把传承拆成许多人把这种美德教给自己的孩子。",
+            "hint": "teach this virtue to their children",
+            "en": "In China today, many people teach this virtue to their children.",
+            "reason": "teach this virtue to their children 写出了上一辈教下一辈，many people 表示范围广，但把传承渠道缩小到了家庭教育。",
+            "grammar": "teach this virtue to their children 先写教的内容，再用 to 引出教给谁。",
+            "aliases": [
+              "teach their children this virtue",
+              "teach it to their children"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把美德想成可以由上一代传给下一代的东西。",
+            "hint": "is widely passed down",
+            "en": "In China today, this virtue is widely passed down from one generation to the next.",
+            "reason": "pass down 表示一代代传下去，widely 保留范围之广，不限定由谁来教。",
+            "grammar": "this virtue 是被传下来的内容，要用被动形式 is widely passed down。",
+            "aliases": [
+              "is widely passed on",
+              "is passed down from one generation to the next"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "从文化在不同世代间传播的角度来概括传承。",
+            "hint": "is transmitted from one generation to the next",
+            "en": "Throughout China today, this virtue is transmitted from one generation to the next.",
+            "reason": "transmit 可用于价值观和文化的代际传播。句首的 Throughout China 强调这种传承遍及全国。",
+            "grammar": "from one generation to the next 中的 the next 代指下一代，不要漏掉 the。",
+            "aliases": [
+              "is transmitted across generations",
+              "is transmitted between generations"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "社会各界积极营造敬老助老的社会氛围。",
+        "focus": "社会各界",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "把各界理解成来自不同背景的各种各样的人。",
+            "hint": "People of all kinds",
+            "en": "People of all kinds are working hard to create a society where everyone respects and helps older people.",
+            "reason": "people of all kinds 用熟词表达参与者很多样，但没有明确包括各行业和社会机构。",
+            "grammar": "People 是复数，写 People of all kinds are working，不能用 is。",
+            "aliases": [
+              "all kinds of people",
+              "people from many different backgrounds"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "想想不同职业和生活背景的人可以用什么常用说法统称。",
+            "hint": "People from all walks of life",
+            "en": "People from all walks of life are working to build a culture of respect and support for older people.",
+            "reason": "people from all walks of life 是概括各行各业人士的常用说法，突出不同背景的人共同参与。",
+            "grammar": "from all walks of life 中的 walks 要用复数，固定搭配里的 life 用单数。",
+            "aliases": [
+              "people in all walks of life",
+              "people from every walk of life"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "将参与者看成整个社会里的不同行业和组织。",
+            "hint": "All sectors of society",
+            "en": "All sectors of society are actively fostering a culture of respect and support for older people.",
+            "reason": "all sectors of society 既能指各行业，也能涵盖社会机构，适合描述全社会共同推动的行动。",
+            "grammar": "主语中心词是复数 sectors，尽管后面紧挨着 society，谓语仍用 are actively fostering。",
+            "aliases": [
+              "every sector of society",
+              "all sections of society"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "为老年人提供便利服务已成为社会共识，例如社区专门开设长者食堂，公共场所配置优先座位。",
+        "focus": "已成为社会共识",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "直接说现在大多数人都同意这件事，再说同意什么。",
+            "hint": "Most people now agree that",
+            "en": "Most people now agree that older people should be offered services that make daily life easier. For example, local communities have opened dining halls just for older people, and older people get first choice of certain seats in public places.",
+            "reason": "most people now agree that 用人作主语，把抽象的共识说成大家同意。它没有强调这是整个社会逐渐形成的共同看法。",
+            "grammar": "older people 是接受服务的人，用 should be offered，情态动词后保留 be。",
+            "aliases": [
+              "most people agree that",
+              "most people today agree that"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把大家都同意改成已存在一种普遍一致的看法。",
+            "hint": "There is now general agreement that",
+            "en": "There is now general agreement that services should be provided to make everyday life easier for older people. For example, communities have set up dining halls for seniors, and public places offer priority seating.",
+            "reason": "general agreement 表明人们普遍同意某项做法。句中的 now 说明这是目前已有的共识。",
+            "grammar": "agreement 在这里指意见一致，是不可数名词，句首写 There is now general agreement that。",
+            "aliases": [
+              "there is broad agreement that",
+              "there is general agreement that"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "把共识作为主语，突出这个共同看法已经在社会上形成。",
+            "hint": "A broad social consensus has emerged that",
+            "en": "A broad social consensus has emerged that older people should be provided with services tailored to their daily needs. For example, communities have established dedicated dining halls for seniors, and public places provide priority seating.",
+            "reason": "a broad social consensus 指广泛的社会共识，has emerged 交代了从形成到现在已经存在的状态。",
+            "grammar": "A broad social consensus 是单数，谓语用 has emerged，后面的 that 从句说明共识的内容。",
+            "aliases": [
+              "a social consensus has emerged that",
+              "a broad consensus has emerged that"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "政府还出台了一系列政策，为老年人的权益提供有力保障。",
+        "focus": "提供有力保障",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "想想这些政策能怎样帮助老人，把保障说成起到很大保护作用。",
+            "hint": "do a lot to protect",
+            "en": "The government has also brought in a series of policies that do a lot to protect the rights and interests of older people.",
+            "reason": "do a lot to protect 用熟词表达保护作用很大。语气较口语化，没有直接体现政策保障的制度性。",
+            "grammar": "that 指代复数 policies，因此用 do a lot to protect，不用 does。",
+            "aliases": [
+              "do much to protect",
+              "help a great deal to protect"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把保护写成名词，用程度词说明这种保护有多强。",
+            "hint": "provide strong protection for",
+            "en": "The government has also introduced a series of policies to provide strong protection for the rights and interests of older people.",
+            "reason": "provide strong protection for 直接说明政策提供了有力保护，for 后接受到保护的权益。",
+            "grammar": "to provide strong protection for 表示出台政策的目的，to 后用动词原形 provide。",
+            "aliases": [
+              "offer strong protection for",
+              "give strong protection to"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "想一个专门搭配权利和利益的动词，再强调保障效果。",
+            "hint": "effectively safeguard",
+            "en": "The government has also introduced a series of policies designed to effectively safeguard the rights and interests of older people.",
+            "reason": "safeguard 常与 rights and interests 搭配，表示维护权益免受侵害。effectively 突出保障的实效。",
+            "grammar": "designed to effectively safeguard 修饰前面的 policies，designed 是过去分词，表示政策旨在保护权益。",
+            "aliases": [
+              "safeguard",
+              "safeguarding"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "尊老是社会和谐与发展的重要基石，有助于培育良好的社会氛围，推动整个社会文明进步。",
+        "focus": "重要基石",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "先放下石头的比喻，直接说尊老对两件事很重要。",
+            "hint": "is very important for",
+            "en": "Respect for older people is very important for social harmony and development. It helps create a good social atmosphere and makes society as a whole more civilized.",
+            "reason": "is very important for 保留了重要性，但弱化了尊老是社会和谐与发展所依靠的基础这一层意思。",
+            "grammar": "主语中心词是单数 Respect，介词短语里的 older people 不决定谓语，所以写 is very important for。",
+            "aliases": [
+              "is very important to",
+              "matters a lot for"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "想想一座建筑靠什么支撑，把尊老写成社会发展的基础。",
+            "hint": "a key foundation for",
+            "en": "Respect for older people is a key foundation for social harmony and development. It helps create a positive social climate and encourages progress toward a more civilized society.",
+            "reason": "a key foundation for 把尊老说成重要基础，保留了支撑作用，for 后交代所支撑的目标。",
+            "grammar": "for 后的 social harmony and development 是并列的两个名词，共用介词 for。",
+            "aliases": [
+              "an important foundation for",
+              "a firm foundation for"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "保留建筑的比喻，选一个能直接表示关键支柱的名词。",
+            "hint": "a cornerstone of",
+            "en": "Respect for older people is a cornerstone of social harmony and development, helping to foster a positive social climate and promote progress toward a more civilized society.",
+            "reason": "cornerstone 本指建筑的基石，也常比喻不可或缺的基础。a 表示尊老是多项重要基础之一。",
+            "grammar": "helping 表示尊老带来的作用，后面的 foster 和 promote 并列，共用一个 to。",
+            "aliases": [
+              "one of the cornerstones of",
+              "a central pillar of"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cet6-202512-2",
+    "book": "cet6",
+    "year": 2025,
+    "month": 12,
+    "set": 2,
+    "page": 9,
+    "file": "2025.12六级真题第2套【可复制可检索，打印首选】.pdf",
+    "title": "自强自立",
+    "sentences": [
+      {
+        "zh": "中华民族崇尚自强自立的精神，这一精神深植于中国文化之中，是民族生存与发展的重要支撑。",
+        "focus": "自强自立",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "把这两个意思拆开，努力让自己变好，做事靠自己。",
+            "hint": "working to improve themselves and doing things on their own",
+            "en": "The Chinese people believe in working to improve themselves and doing things on their own. This spirit is deeply rooted in Chinese culture and is vital to the survival and development of the nation.",
+            "reason": "用 improve themselves 说自我提升，用 on their own 说靠自己。后半句容易让人想到独自做事，独立自主的意味稍弱。",
+            "grammar": "believe in 后接动名词，working 和 doing 要并列，不能把后者写成 do。",
+            "aliases": [
+              "trying to improve themselves and doing things on their own",
+              "working to improve themselves and doing things for themselves"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "想想人怎样不断进步，又怎样靠自己的力量站稳脚跟。",
+            "hint": "make progress and stand on their own feet",
+            "en": "The Chinese people value the determination to make progress and stand on their own feet. This spirit is deeply rooted in Chinese culture and is vital to the survival and development of the nation.",
+            "reason": "make progress 表示取得进步，stand on their own feet 是能独立生活、不依赖别人的常用说法。前者没有直接点出靠自己提升。",
+            "grammar": "to make progress and stand 中两个动词共用 to，stand 要用原形。",
+            "aliases": [
+              "make progress and stand on their own two feet",
+              "strive to improve and stand on their own feet"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "把提升自己与依靠自己分别压缩成两个并列的抽象名词。",
+            "hint": "self-improvement and self-reliance",
+            "en": "The Chinese people value the spirit of self-improvement and self-reliance. This spirit is deeply rooted in Chinese culture and is vital to the survival and development of the nation.",
+            "reason": "self-improvement 强调主动提升自己，self-reliance 强调依靠自己的力量。两个词分别对应自强和自立。",
+            "grammar": "the spirit of 后接两个并列名词，下一句用单数 This spirit is 承接。",
+            "aliases": [
+              "self-reliance and self-improvement",
+              "continual self-improvement and self-reliance"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "改革开放以来，中国在自强自立的征程上，持续加大科研投入，在信息技术、人工智能、航天工程等领域不断取得新突破。",
+        "focus": "加大科研投入",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "先把投入想成钱，写出往科学研究里放更多的钱。",
+            "hint": "put more money into scientific research",
+            "en": "Since the start of reform and opening up, China has continued to put more money into scientific research as it seeks to grow stronger through its own efforts. It has made one breakthrough after another in fields such as information technology, artificial intelligence and aerospace engineering.",
+            "reason": "put more money into 说明增加经费，has continued to 补出持续性，但没有涵盖人力、设备等投入。",
+            "grammar": "put more money into 后接资金的用途，scientific research 在这里不用复数。",
+            "aliases": [
+              "put more money into research",
+              "spend more money on scientific research"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "想到一笔用于科研的开支，再说明这笔开支增加了。",
+            "hint": "increase spending on scientific research",
+            "en": "Since the start of reform and opening up, China has continued to increase spending on scientific research in its pursuit of self-improvement and self-reliance. It has made one breakthrough after another in fields such as information technology, artificial intelligence and aerospace engineering.",
+            "reason": "spending on 表示某项用途的支出，increase 表明数额上升，比直说花更多钱正式，但更侧重经费数额。",
+            "grammar": "continued to 后用动词原形 increase，说明开支用途时用 spending on。",
+            "aliases": [
+              "increase research spending",
+              "raise spending on scientific research"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "把科研看成长期投资，用能表达扩大投入规模的搭配。",
+            "hint": "scale up investment in scientific research",
+            "en": "Since the start of reform and opening up, China has continued to scale up investment in scientific research in its pursuit of self-improvement and self-reliance. It has made one breakthrough after another in fields such as information technology, artificial intelligence and aerospace engineering.",
+            "reason": "scale up 强调扩大规模，investment in 突出对某个领域的长期投入，适合说明科研政策。",
+            "grammar": "scale up 的宾语是 investment，后面的 in scientific research 说明投资领域。",
+            "aliases": [
+              "step up investment in scientific research",
+              "boost investment in scientific research"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "5G网络覆盖全国，远程医疗发展迅速，电子支付的使用全球领先，嫦娥探月工程展现了航天领域引人注目的发展。",
+        "focus": "远程医疗",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "想象病人不用去医院，通过电话或视频接受诊疗。",
+            "hint": "medical care by phone or video",
+            "en": "China's 5G networks cover the whole country, and medical care by phone or video is developing rapidly. China leads the world in the use of electronic payments. The Chang'e lunar exploration program showcases China's remarkable progress in space technology.",
+            "reason": "medical care by phone or video 用熟悉的方式解释异地诊疗，容易理解，但没有涵盖远程监测等其他服务。",
+            "grammar": "medical care 是不可数名词，by phone or video 只说明方式，谓语仍用 is developing。",
+            "aliases": [
+              "medical care over the phone or by video",
+              "medical care over the internet"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "先写医疗服务，再用表示相隔很远的形容词修饰它。",
+            "hint": "remote medical care",
+            "en": "China's 5G networks cover the whole country, and remote medical care is developing rapidly. China leads the world in the use of electronic payments. The Chang'e lunar exploration program showcases China's remarkable progress in space technology.",
+            "reason": "remote medical care 表明就医双方不在同一地点，不限定电话或视频，比列举方式覆盖更广。",
+            "grammar": "remote 修饰 medical care，其中 care 是中心词，所以用 is developing rapidly。",
+            "aliases": [
+              "remote healthcare",
+              "medical care delivered remotely"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "回想医学领域中将远距离和医疗合为一词的专业术语。",
+            "hint": "telemedicine",
+            "en": "China's 5G networks cover the whole country, and telemedicine is developing rapidly. China leads the world in the use of electronic payments. The Chang'e lunar exploration program showcases China's remarkable progress in space technology.",
+            "reason": "telemedicine 专指借助通信技术提供的远程诊疗，用一个词同时交代了距离和服务性质。",
+            "grammar": "telemedicine 表示一类医疗服务，通常不可数，前面不加 a，后面用 is。",
+            "aliases": [
+              "telemedical care"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "自强自立精神成为推动国家现代化进程的强大动力，激励着中国人民为实现民族复兴(rejuvenation)的中国梦不断奋进。",
+        "focus": "不断奋进",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "先抓住不停下来的意思，再说人们一直在努力。",
+            "hint": "keep working hard",
+            "en": "The drive to grow stronger through one’s own efforts has become a powerful force behind China's modernization. It inspires the Chinese people to keep working hard to realize the Chinese Dream of national rejuvenation.",
+            "reason": "keep working hard 表达持续努力，能交代行动没有中断，但没有直接写出朝目标前进的方向感。",
+            "grammar": "keep 后用 working，后面的 to realize 表示努力的目的。",
+            "aliases": [
+              "go on working hard",
+              "continue to work hard"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把奋进想成朝着前方的目标持续迈步。",
+            "hint": "keep pushing forward",
+            "en": "The spirit of self-improvement and self-reliance has become a powerful force behind China's modernization. It inspires the Chinese people to keep pushing forward in pursuit of the Chinese Dream of national rejuvenation.",
+            "reason": "push forward 表示向前推进，加上 keep 体现持续性，适合写朝着共同目标前进。",
+            "grammar": "keep pushing forward 后用 in pursuit of 引出追求的目标，of 后接 the Chinese Dream。",
+            "aliases": [
+              "keep moving forward",
+              "continue to press ahead"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "选一个表示为目标奋斗的动词，再突出不知疲倦。",
+            "hint": "strive tirelessly",
+            "en": "The spirit of self-improvement and self-reliance has become a powerful force behind China's modernization. It inspires the Chinese people to strive tirelessly to realize the Chinese Dream of national rejuvenation.",
+            "reason": "strive 表示为达成目标而奋斗，tirelessly 强调不懈努力，能同时传达奋发和坚持。",
+            "grammar": "inspires the Chinese people to strive 中 to 后用原形，tirelessly 是修饰 strive 的副词。",
+            "aliases": [
+              "strive ceaselessly",
+              "strive unremittingly"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cet6-202406-2",
+    "book": "cet6",
+    "year": 2024,
+    "month": 6,
+    "set": 2,
+    "page": 8,
+    "file": "cet6-2024-06-2.pdf",
+    "title": "竹子",
+    "sentences": [
+      {
+        "zh": "中国盛产竹子，是最早开发利用竹资源的国家。",
+        "focus": "盛产竹子",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "先想象中国种了很多竹子，用最熟悉的数量说法。",
+            "hint": "grows a lot of bamboo",
+            "en": "China grows a lot of bamboo and was the first country to develop and make use of this resource.",
+            "reason": "grow a lot of bamboo 把盛产说成种得多，保留了数量信息，但没有明确强调竹子的产量。",
+            "grammar": "China 是单数主语，用 grows。后半句说过去最早开发利用，用 was。",
+            "aliases": [
+              "grow a lot of bamboo",
+              "grows lots of bamboo"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "从产量入手，用表示生产的动词搭配很大的数量。",
+            "hint": "produces large quantities of bamboo",
+            "en": "China produces large quantities of bamboo and was the first country to develop and make use of this resource.",
+            "reason": "produce 直接表示出产，large quantities of 强调产量大，适合介绍一国的资源和物产。",
+            "grammar": "large quantities of bamboo 中用复数的是 quantities，bamboo 表示竹这种资源，不加复数词尾。",
+            "aliases": [
+              "produce large quantities of bamboo",
+              "produces large amounts of bamboo"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "先点明中国出产竹子，再用表示丰盛的短语补足程度。",
+            "hint": "produces bamboo in abundance",
+            "en": "China produces bamboo in abundance and was the first country to develop and make use of this resource.",
+            "reason": "in abundance 表示数量丰足，放在 produces bamboo 后面，既写出产，也传达了一个“盛”字。",
+            "grammar": "produces 后先接宾语 bamboo，再接 in abundance。这个固定短语中不加冠词。",
+            "aliases": [
+              "produce bamboo in abundance",
+              "produces an abundance of bamboo"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "竹子在中国分布广泛，品种丰富。",
+        "focus": "分布广泛",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "不用想抽象的分布，直接说在中国很多地方都长着竹子。",
+            "hint": "grows in many parts of China",
+            "en": "Bamboo grows in many parts of China and comes in many varieties.",
+            "reason": "grow in many parts of China 说明许多地方都有竹子，容易写，但没有专门强调地域覆盖范围很广。",
+            "grammar": "Bamboo 在这里统称竹子，两个并列谓语要写成 grows 和 comes。",
+            "aliases": [
+              "grows in many places in China",
+              "grows in many areas of China"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "想象从一个地区走到另一个地区，沿途都能见到竹子。",
+            "hint": "can be found across China",
+            "en": "Bamboo can be found across China and comes in many varieties.",
+            "reason": "can be found 表示在某地能见到，across China 点出范围横跨中国各地，表达自然。",
+            "grammar": "竹子是被发现的对象，情态动词后用 be found，不能漏掉 be。",
+            "aliases": [
+              "is found across China",
+              "can be found throughout China"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "换成描述植物地理分布的术语，再加副词说明范围。",
+            "hint": "is widely distributed across China",
+            "en": "Bamboo is widely distributed across China and comes in many varieties.",
+            "reason": "widely distributed 是描述物种地理分布的常用搭配，强调覆盖范围广，不暗示每个地方竹子都很多。",
+            "grammar": "is widely distributed 中 widely 修饰 distributed，要用副词，不能用形容词 wide。",
+            "aliases": [
+              "is widely distributed in China",
+              "has a wide distribution in China"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "竹子实用性强，用于生产和生活的许多方面，如筷子、桌椅的制作和桥梁、房屋的建造。",
+        "focus": "实用性强",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "先不想抽象的实用性，直接说竹子特别有用。",
+            "hint": "very useful",
+            "en": "Bamboo is very useful in many areas of industry and everyday life. For example, people use it to make chopsticks, tables and chairs as well as to build bridges and houses.",
+            "reason": "very useful 抓住了很有用这个意思，但没有说明竹子的用途多，后面的例子可以补足这一点。",
+            "grammar": "useful 是形容词，Bamboo 后先加 is，再写 very useful。",
+            "aliases": [
+              "really useful",
+              "very helpful"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把实用性拆成许多具体用途，想想用途可以怎样计数。",
+            "hint": "has many practical uses",
+            "en": "Bamboo has many practical uses in industry and everyday life. For example, people use it to make chopsticks, tables and chairs as well as to build bridges and houses.",
+            "reason": "practical uses 指能解决实际问题的用途，many 进一步概括了制作器物和建造房屋等多种用法。",
+            "grammar": "uses 在这里是可数名词，many 后用复数。主语 Bamboo 是单数，谓语用 has。",
+            "aliases": [
+              "has a wide range of practical uses",
+              "has numerous practical uses"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "从小筷子到大桥都能用，找一个词概括材料的多用途。",
+            "hint": "a highly versatile material",
+            "en": "Bamboo is a highly versatile material used in many areas of industry and everyday life. For example, people use it to make chopsticks, tables and chairs as well as to build bridges and houses.",
+            "reason": "versatile 形容一种材料能用于许多不同场合，结合后面的器物和建筑，比笼统说有用更具体。",
+            "grammar": "a highly versatile material 的中心词是 material。后面的 used in 作后置定语，说明材料被用在哪里。",
+            "aliases": [
+              "a versatile material",
+              "highly versatile"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "中国人爱竹，自古以来就有无数文人以竹为主题，创作了绚丽多彩的文学和绘画作品。",
+        "focus": "绚丽多彩",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "先把作品种类很多写清楚，暂时放下色彩的比喻。",
+            "hint": "many different kinds of",
+            "en": "The Chinese people love bamboo. Since ancient times, countless scholars have created many different kinds of literary works and paintings on the theme of bamboo.",
+            "reason": "many different kinds of 写出种类多，但少了作品精彩绚丽、令人赞叹的意味。",
+            "grammar": "many 后用复数 kinds，of 后接并列的 literary works 和 paintings。",
+            "aliases": [
+              "many kinds of",
+              "all kinds of"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把多彩理解为作品形式丰富，用一个表示多样的名词。",
+            "hint": "a rich variety of",
+            "en": "The Chinese people love bamboo. Since ancient times, countless scholars have created a rich variety of literary works and paintings on the theme of bamboo.",
+            "reason": "a rich variety of 强调作品种类丰富，既适用于文学也适用于绘画，不会把多彩误解为只指颜色。",
+            "grammar": "a rich variety of 中 variety 用单数，后面的 literary works 和 paintings 都用复数。",
+            "aliases": [
+              "a wide variety of",
+              "a great variety of"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "既要表现作品繁多，也要写出让人目不暇接的赞叹感。",
+            "hint": "a dazzling array of",
+            "en": "The Chinese people love bamboo. Since ancient times, countless scholars have created a dazzling array of literary works and paintings on the theme of bamboo.",
+            "reason": "array 表示丰富多样的一系列事物，dazzling 又有令人赞叹的意思，能体现原文的赞美语气。",
+            "grammar": "冠词要看紧跟着它的词的读音。dazzling 以辅音开头，写 a dazzling array of，去掉形容词则写 an array of。",
+            "aliases": [
+              "a dazzling range of",
+              "a splendid array of"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "竹子主干(stem)笔直，象征正直的品格。",
+        "focus": "正直的品格",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "想象正直的人会怎样做事，直接说做对的事。",
+            "hint": "doing what is right",
+            "en": "The straight stem of bamboo symbolizes doing what is right.",
+            "reason": "doing what is right 用行为解释品格，意思容易理解，但没有明确点出这是一个人一贯的操守。",
+            "grammar": "symbolizes 后用动名词 doing，what is right 整体作 doing 的宾语。",
+            "aliases": [
+              "doing the right thing",
+              "always doing what is right"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "想想正直的人对人诚实，处事公平，把两点并列起来。",
+            "hint": "honesty and fairness",
+            "en": "The straight stem of bamboo symbolizes honesty and fairness.",
+            "reason": "honesty 和 fairness 分别表示诚实和公正，能解释正直的两个侧面，但没有突出坚守道德原则。",
+            "grammar": "honesty and fairness 是两个抽象名词，直接作 symbolizes 的宾语，不加冠词。",
+            "aliases": [
+              "honesty and a sense of fairness",
+              "being honest and fair"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "用一个品格名词概括诚实守正和坚持道德原则。",
+            "hint": "moral integrity",
+            "en": "The straight stem of bamboo symbolizes moral integrity.",
+            "reason": "integrity 指诚实守正、坚持原则的品格，moral 进一步点明这里说的是人的道德操守。",
+            "grammar": "The straight stem of bamboo 的中心词是单数 stem，谓语用 symbolizes。",
+            "aliases": [
+              "integrity",
+              "uprightness of character"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "竹子具有强大的生命力和适应能力，无论环境多么恶劣，都能够顽强生存，因而寓意坚韧不拔的精神。",
+        "focus": "坚韧不拔的精神",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "从逆境中仍能活下去，想到遇到困难也不放弃。",
+            "hint": "the spirit of never giving up",
+            "en": "Bamboo has great vitality and adapts well to its surroundings. It can survive even in the harshest conditions and thus symbolizes the spirit of never giving up.",
+            "reason": "never giving up 直接说绝不放弃，保留了坚持到底的意思，但语气比概括一种品格更口语化。",
+            "grammar": "the spirit of 后用动名词，否定词放在前面，写成 never giving up。",
+            "aliases": [
+              "never giving up",
+              "the spirit of never giving in"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "想到人在困境中仍然有继续走下去的决心。",
+            "hint": "the determination to keep going",
+            "en": "Bamboo has great vitality and adapts well to its surroundings. It can survive even in the harshest conditions and thus symbolizes the determination to keep going.",
+            "reason": "determination 突出决心，to keep going 说明坚持做下去，合起来能写出遇到困难仍不退缩。",
+            "grammar": "determination 后接 to keep 表示决心做什么，keep 后接动名词 going。",
+            "aliases": [
+              "determination to carry on",
+              "the determination to go on"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "用一个抽象名词概括面对逆境仍坚持不懈的品质。",
+            "hint": "tenacity",
+            "en": "Bamboo has great vitality and adapts well to its surroundings. It can survive even in the harshest conditions and thus symbolizes tenacity.",
+            "reason": "tenacity 指遇到阻力仍坚持不懈的品质，和竹子在恶劣环境中顽强生存的形象相呼应。",
+            "grammar": "tenacity 表示抽象品质，直接作 symbolizes 的宾语，前面不加 a。",
+            "aliases": [
+              "perseverance"
+            ]
+          }
+        ]
+      },
+      {
+        "zh": "几千年来，竹子一直被视为中华民族品格的象征。",
+        "focus": "中华民族品格",
+        "options": [
+          {
+            "method": "降级表达",
+            "idea": "先想想中国人是怎样的人，用一句大白话说出这个意思。",
+            "hint": "what the Chinese people are like",
+            "en": "For thousands of years, bamboo has been seen as a symbol of what the Chinese people are like.",
+            "reason": "what the Chinese people are like 用日常说法解释品格，含义较宽，没有突出民族共同的精神品质。",
+            "grammar": "of 后面接 what 引导的从句，主语 the Chinese people 放在 are 前面，不能用疑问句语序。",
+            "aliases": [
+              "what Chinese people are like"
+            ]
+          },
+          {
+            "method": "普通表达",
+            "idea": "把品格拆成种种品质，再说明这些品质是中国人共有的。",
+            "hint": "the qualities shared by the Chinese people",
+            "en": "For thousands of years, bamboo has been seen as a symbol of the qualities shared by the Chinese people.",
+            "reason": "qualities 指人的品质，shared by 强调这些品质为中国人所共有。这里侧重多种具体特点。",
+            "grammar": "shared by the Chinese people 修饰 qualities，表示品质被人们共有，不能写成 sharing。",
+            "aliases": [
+              "the shared qualities of the Chinese people",
+              "the qualities of the Chinese people"
+            ]
+          },
+          {
+            "method": "高级精准表达",
+            "idea": "想想民族性格的固定搭配，再说明是哪个民族的。",
+            "hint": "the Chinese national character",
+            "en": "For thousands of years, bamboo has been seen as a symbol of the Chinese national character.",
+            "reason": "national character 指一个民族整体的性格与精神特质，Chinese 限定民族，避免误写成某个人的个性。",
+            "grammar": "character 表示整体品格时用单数。For thousands of years 表示持续到现在，主句用 has been seen。",
+            "aliases": [
+              "Chinese national character",
+              "the national character of China"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

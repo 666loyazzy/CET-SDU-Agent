@@ -1,0 +1,179 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "jellyfish.a02442e31d2e.moc3",
+    "Textures": [
+      "textures/texture_00.a903adb8a7ad.webp",
+      "textures/texture_01.d2bcdeb1d926.webp"
+    ],
+    "Physics": "星月水母.physics3.json",
+    "DisplayInfo": "星月水母.cdi3.json",
+    "Motions": {
+      "Idle": [
+        {
+          "File": "Scene1.motion3.json"
+        }
+      ]
+    },
+    "Expressions": [
+      {
+        "Name": "星星眼",
+        "File": "星星眼.exp3.json"
+      },
+      {
+        "Name": "爱心眼",
+        "File": "爱心眼.exp3.json"
+      },
+      {
+        "Name": "白眼",
+        "File": "白眼.exp3.json"
+      },
+      {
+        "Name": "黑眼",
+        "File": "黑眼.exp3.json"
+      },
+      {
+        "Name": "眩晕",
+        "File": "眩晕.exp3.json"
+      },
+      {
+        "Name": "生气",
+        "File": "生气.exp3.json"
+      },
+      {
+        "Name": "脸红",
+        "File": "脸红.exp3.json"
+      },
+      {
+        "Name": "脸黑",
+        "File": "脸黑.exp3.json"
+      },
+      {
+        "Name": "哭哭",
+        "File": "哭哭.exp3.json"
+      },
+      {
+        "Name": "无语",
+        "File": "无语.exp3.json"
+      },
+      {
+        "Name": "吐舌",
+        "File": "吐舌.exp3.json"
+      },
+      {
+        "Name": "上牙",
+        "File": "上牙.exp3.json"
+      },
+      {
+        "Name": "ZZZ",
+        "File": "ZZZ.exp3.json"
+      },
+      {
+        "Name": "比心",
+        "File": "比心.exp3.json"
+      },
+      {
+        "Name": "手捧星",
+        "File": "手捧星.exp3.json"
+      },
+      {
+        "Name": "捂胸口",
+        "File": "捂胸口.exp3.json"
+      },
+      {
+        "Name": "祈祷",
+        "File": "祈祷.exp3.json"
+      },
+      {
+        "Name": "前倾",
+        "File": "前倾.exp3.json"
+      },
+      {
+        "Name": "飞头",
+        "File": "飞头.exp3.json"
+      },
+      {
+        "Name": "变小",
+        "File": "变小.exp3.json"
+      },
+      {
+        "Name": "光环",
+        "File": "光环.exp3.json"
+      },
+      {
+        "Name": "月亮",
+        "File": "月亮.exp3.json"
+      },
+      {
+        "Name": "珍珠",
+        "File": "珍珠.exp3.json"
+      },
+      {
+        "Name": "发夹",
+        "File": "发夹.exp3.json"
+      },
+      {
+        "Name": "碎发",
+        "File": "碎发.exp3.json"
+      },
+      {
+        "Name": "前发长度",
+        "File": "前发长度.exp3.json"
+      },
+      {
+        "Name": "后裙摆",
+        "File": "后裙摆.exp3.json"
+      },
+      {
+        "Name": "兽耳",
+        "File": "兽耳.exp3.json"
+      },
+      {
+        "Name": "鲨鱼",
+        "File": "鲨鱼.exp3.json"
+      },
+      {
+        "Name": "鲨鱼上牙",
+        "File": "鲨鱼上牙.exp3.json"
+      },
+      {
+        "Name": "鲨鱼尾巴",
+        "File": "鲨鱼尾巴.exp3.json"
+      },
+      {
+        "Name": "左水母",
+        "File": "左水母.exp3.json"
+      },
+      {
+        "Name": "右水母",
+        "File": "右水母.exp3.json"
+      },
+      {
+        "Name": "麦克风",
+        "File": "麦克风.exp3.json"
+      },
+      {
+        "Name": "游戏机",
+        "File": "游戏机.exp3.json"
+      }
+    ]
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthForm2",
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}
